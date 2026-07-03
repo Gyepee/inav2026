@@ -1,0 +1,64 @@
+{
+  "sample_unit": "curated matched cell that is exploratory HD-like in either learning or recall",
+  "hd_like_threshold": "occupancy-normalized MVL >= 0.3",
+  "marker_encoding": {
+    "shared_area_pt2": 72,
+    "shared_color": "#0072B2",
+    "outline_free_translucent": "P_same < 0.95",
+    "black_outline_high_opacity": "P_same >= 0.95"
+  },
+  "pairs": [
+    {
+      "subject": "ROS-1938",
+      "goal_port": 3,
+      "pair_label": "ROS-1938__scan9FSABQM4+scan9FSAVDQZ__lr",
+      "scan_learning": "scan9FSABQM4",
+      "scan_recall": "scan9FSAVDQZ",
+      "both_hd_like": 18,
+      "learning_only_hd_like": 8,
+      "recall_only_hd_like": 14,
+      "either_hd_like_total": 40,
+      "p_same_ge_095_among_either": 25
+    },
+    {
+      "subject": "ROS-2172",
+      "goal_port": 8,
+      "pair_label": "ROS-2172__scan9FY9XM9H+scan9FYAG8VR__lr",
+      "scan_learning": "scan9FY9XM9H",
+      "scan_recall": "scan9FYAG8VR",
+      "both_hd_like": 16,
+      "learning_only_hd_like": 7,
+      "recall_only_hd_like": 14,
+      "either_hd_like_total": 37,
+      "p_same_ge_095_among_either": 23
+    },
+    {
+      "subject": "ROS-2172",
+      "goal_port": 1,
+      "pair_label": "ROS-2172__scan9FYDY13E+scan9FYEJDJ6__lr",
+      "scan_learning": "scan9FYDY13E",
+      "scan_recall": "scan9FYEJDJ6",
+      "both_hd_like": 18,
+      "learning_only_hd_like": 7,
+      "recall_only_hd_like": 15,
+      "either_hd_like_total": 40,
+      "p_same_ge_095_among_either": 30
+    },
+    {
+      "subject": "ROS-2172",
+      "goal_port": 3,
+      "pair_label": "ROS-2172__scan9FYF7CZS+scan9FYFQA0R__lr",
+      "scan_learning": "scan9FYF7CZS",
+      "scan_recall": "scan9FYFQA0R",
+      "both_hd_like": 35,
+      "learning_only_hd_like": 16,
+      "recall_only_hd_like": 17,
+      "either_hd_like_total": 68,
+      "p_same_ge_095_among_either": 62
+    }
+  ],
+  "figure_id": "fig_f5_1b_ps100_curated_lr_hd_status_transitions",
+  "generated_at": "2026-06-24T21:18:35",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260624_194732_e637e774\\05_figure5_across_session_organization\\scripts\\make_ps100_figure5.py",
+  "minimum_font_size_pt": 18
+}

@@ -1,0 +1,3 @@
+# scan9FYAG8VR__top3_gallery
+
+This gallery shows the top 3 exploratory MVL candidates in `scan9FYAG8VR` (ROS-2172, recall). It is intended for visual browsing and appendix preparation, not final HD classification. Each row combines the corrected arena trajectory with high-amplitude peaks in the deconvolved calcium-activity trace and an occupancy-normalized amplitude tuning curve. Marker area encodes within-cell relative deconvolved-activity amplitude after 5th–95th percentile normalization and square-root compression; marker color encodes instantaneous head direction. No 3 cm/s speed filter was applied because pixel-to-cm calibration is not stored. See the individual cell JSON/MD files for exact values and limitations.

@@ -1,0 +1,35 @@
+{
+  "sample_unit": "CellReg matched cell nested within session pair",
+  "shown_pairs": [
+    {
+      "pair_label": "ROS-2172__scan9FYDY13E+scan9FYEJDJ6__lr",
+      "title": "Subject 2 | Session 1-2",
+      "subtitle": "Delta PD +5.3 deg | R 0.97 | n 18",
+      "n_hd_like_both": 18,
+      "n_hd_like_one_session_only": 22,
+      "n_non_hd_background_matches": 92,
+      "mean_delta_pd_deg": 5.282026134673012,
+      "resultant_R": 0.9694993153217142,
+      "median_abs_delta_pd_deg": 5.683333682476359
+    },
+    {
+      "pair_label": "ROS-2172__scan9FYEJDJ6+scan9FYFQA0R__rr",
+      "title": "Subject 2 | Session 2-3",
+      "subtitle": "Delta PD -11.7 deg | R 0.80 | n 33",
+      "n_hd_like_both": 33,
+      "n_hd_like_one_session_only": 32,
+      "n_non_hd_background_matches": 79,
+      "mean_delta_pd_deg": -11.675482723854865,
+      "resultant_R": 0.7973037471572036,
+      "median_abs_delta_pd_deg": 17.284855931382282
+    }
+  ],
+  "marker_encoding": {
+    "blue": "HD-like in both sessions",
+    "gray": "HD-like in one session only",
+    "pale_gray": "matched cells that are not HD-like in either session"
+  },
+  "figure_id": "fig_f5_stable_pd_alignment_examples",
+  "generated_at": "2026-06-25T21:47:49",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\scripts\\make_figure5_stable_and_outlier_pd.py"
+}

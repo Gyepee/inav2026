@@ -1,0 +1,52 @@
+{
+  "figure_id": "scan9FYF7CZS__rank01__roi0121",
+  "generated_at": "2026-06-24T15:45:00",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260624_143135_127dacf2\\03_figure3_hd_foundation\\scripts\\make_hd_candidate_gallery.py",
+  "data_source": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\aligned_datasets\\ROS-2172\\2026-01-28\\scan9FYF7CZS",
+  "subject": "ROS-2172",
+  "scan": "scan9FYF7CZS",
+  "role": "learning",
+  "cell_name": "neuron_121",
+  "roi_index": 121,
+  "rank_within_session": 1,
+  "mvl": 0.7580395597657505,
+  "pd_deg": 161.17796426349915,
+  "framewise_signal_mvl_v4": 0.7127832437103778,
+  "framewise_signal_pd_deg_v4": 161.7818099546747,
+  "n_valid_frames": 6561,
+  "n_valid_bins": 51,
+  "dt_s": 0.02800000000002001,
+  "candidate_passes_mvl_0_3": true,
+  "pose_likelihood_threshold": 0.6,
+  "speed_filter": null,
+  "speed_filter_reason": "Exploratory gallery; pixel-to-cm calibration unavailable",
+  "event_definition": {
+    "source": "deconvolved calcium-activity amplitude from spike_rate; not electrophysiological spikes",
+    "selection": "local peaks above within-cell quantile",
+    "quantile": 0.97,
+    "min_separation_frames": 4,
+    "marker_area_pt2": [
+      3.0,
+      90.0
+    ],
+    "amplitude_normalization_quantiles": [
+      0.05,
+      0.95
+    ],
+    "size_gamma": 0.5,
+    "head_direction_legend": "cyclic color wheel; 0 degrees at top; clockwise positive",
+    "event_threshold": 44.819940452575636,
+    "n_events": 82,
+    "event_amplitude_p05": 49.388457679748534,
+    "event_amplitude_p95": 327.3555175781251
+  },
+  "tuning": {
+    "n_angular_bins": 60,
+    "min_occupancy_frames_per_bin": 50,
+    "circular_smoothing_sigma_bins": 1.0,
+    "signal": "nonnegative deconvolved calcium-activity amplitude (spike_rate dataset)",
+    "primary_mvl_definition": "resultant of occupancy-normalized angular-bin deconvolved activity amplitudes; used for ranking and MVL>=0.3 threshold",
+    "secondary_mvl_definition": "framewise deconvolved-activity-weighted resultant reproduced from SpatialTuningExplorerV4",
+    "display_curve": "low-occupancy bins are circular-linearly interpolated and smoothed for display only; MVL excludes those bins"
+  }
+}

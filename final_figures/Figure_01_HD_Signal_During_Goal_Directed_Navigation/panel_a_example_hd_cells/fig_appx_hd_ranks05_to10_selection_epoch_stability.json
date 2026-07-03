@@ -1,0 +1,213 @@
+{
+  "source_data_path": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\aligned_datasets_ps100\\ROS-2172\\2026-01-27\\scan9FYEJDJ6",
+  "source_poster_cells_are_consecutive_ranks_5_to_10": true,
+  "ranking_basis": "curated ps100 iscell ROIs sorted by occupancy-normalized full-session MVL",
+  "epoch_definitions": {
+    "search_definition": "trial_start_time_s <= t < trigger_time_s",
+    "goal_navigation_definition": "trigger_time_s <= t <= reward_time_s",
+    "n_search_intervals": 45,
+    "n_goal_navigation_intervals": 46
+  },
+  "event_marker_rule": {
+    "quantile": 0.97,
+    "minimum_separation_frames": 4
+  },
+  "bottom_caption_text_embedded_in_figure": "A, Example cells were selected by curated iscell status and consecutive occupancy-normalized full-session MVL ranks 5-10. B, The exact poster cells and event counts are listed. C, The same poster cells show similar search and goal-navigation tuning. \nD, Search and goal-navigation epochs are defined from trial start, trigger-zone entry, and reward. E, Absolute PD differences remain small and all six cells have 60/60 valid bins in both epochs.",
+  "cells": [
+    {
+      "rank": 5,
+      "roi_index": 60,
+      "cell_name": "roi_0060",
+      "full_mvl": 0.6920776004848906,
+      "full_pd_deg": 64.24265356641912,
+      "full_valid_bins": 60,
+      "selected_event_count": 428,
+      "event_threshold": 39.823203277587815,
+      "search": {
+        "mvl": 0.6876674022047715,
+        "pd_deg": 68.69284962092544,
+        "n_valid_bins": 60
+      },
+      "goal_navigation": {
+        "mvl": 0.6923659199626763,
+        "pd_deg": 61.23337013086359,
+        "n_valid_bins": 60
+      },
+      "abs_delta_pd_deg": 7.459479490061852,
+      "both_epochs_60_of_60_valid_bins": true
+    },
+    {
+      "rank": 6,
+      "roi_index": 59,
+      "cell_name": "roi_0059",
+      "full_mvl": 0.6906051619914514,
+      "full_pd_deg": 144.59362241074996,
+      "full_valid_bins": 60,
+      "selected_event_count": 437,
+      "event_threshold": 40.49164196014379,
+      "search": {
+        "mvl": 0.6581026366933596,
+        "pd_deg": 145.37606161030556,
+        "n_valid_bins": 60
+      },
+      "goal_navigation": {
+        "mvl": 0.7056320796754584,
+        "pd_deg": 143.72671746169092,
+        "n_valid_bins": 60
+      },
+      "abs_delta_pd_deg": 1.649344148614631,
+      "both_epochs_60_of_60_valid_bins": true
+    },
+    {
+      "rank": 7,
+      "roi_index": 33,
+      "cell_name": "roi_0033",
+      "full_mvl": 0.6889913604062842,
+      "full_pd_deg": 186.82568438251437,
+      "full_valid_bins": 60,
+      "selected_event_count": 483,
+      "event_threshold": 59.15320552825921,
+      "search": {
+        "mvl": 0.672017778265845,
+        "pd_deg": 186.86843780643966,
+        "n_valid_bins": 60
+      },
+      "goal_navigation": {
+        "mvl": 0.7079385502200173,
+        "pd_deg": 189.2108968107655,
+        "n_valid_bins": 60
+      },
+      "abs_delta_pd_deg": 2.342459004325832,
+      "both_epochs_60_of_60_valid_bins": true
+    },
+    {
+      "rank": 8,
+      "roi_index": 68,
+      "cell_name": "roi_0068",
+      "full_mvl": 0.6779679590402137,
+      "full_pd_deg": 248.69270918020595,
+      "full_valid_bins": 60,
+      "selected_event_count": 480,
+      "event_threshold": 54.048630447387644,
+      "search": {
+        "mvl": 0.5862702513187102,
+        "pd_deg": 243.9785906876203,
+        "n_valid_bins": 60
+      },
+      "goal_navigation": {
+        "mvl": 0.7929556647143404,
+        "pd_deg": 251.20135502086748,
+        "n_valid_bins": 60
+      },
+      "abs_delta_pd_deg": 7.22276433324717,
+      "both_epochs_60_of_60_valid_bins": true
+    },
+    {
+      "rank": 9,
+      "roi_index": 54,
+      "cell_name": "roi_0054",
+      "full_mvl": 0.6767197558574539,
+      "full_pd_deg": 47.127365222851274,
+      "full_valid_bins": 60,
+      "selected_event_count": 469,
+      "event_threshold": 21.599107437133746,
+      "search": {
+        "mvl": 0.6172502931983125,
+        "pd_deg": 48.281647918287916,
+        "n_valid_bins": 60
+      },
+      "goal_navigation": {
+        "mvl": 0.7436087817182292,
+        "pd_deg": 46.694393721160566,
+        "n_valid_bins": 60
+      },
+      "abs_delta_pd_deg": 1.5872541971273506,
+      "both_epochs_60_of_60_valid_bins": true
+    },
+    {
+      "rank": 10,
+      "roi_index": 38,
+      "cell_name": "roi_0038",
+      "full_mvl": 0.6220940321525027,
+      "full_pd_deg": 89.74644064135511,
+      "full_valid_bins": 60,
+      "selected_event_count": 487,
+      "event_threshold": 24.91096811294553,
+      "search": {
+        "mvl": 0.5963052286538296,
+        "pd_deg": 93.44959168794341,
+        "n_valid_bins": 60
+      },
+      "goal_navigation": {
+        "mvl": 0.6744752699926365,
+        "pd_deg": 87.45482274371733,
+        "n_valid_bins": 60
+      },
+      "abs_delta_pd_deg": 5.994768944226081,
+      "both_epochs_60_of_60_valid_bins": true
+    }
+  ],
+  "all_full_session_bins_pass_criterion": true,
+  "all_epoch_bins_pass_criterion": true,
+  "figure_id": "fig_appx_hd_ranks05_to10_selection_epoch_stability",
+  "generated_at": "2026-07-03T14:10:34",
+  "generated_script_path": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_a_example_hd_cells\\scripts\\make_fig_appx_hd_ranks05_to10.py",
+  "source_poster_figure_json_path": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_a_example_hd_cells\\fig_hd_qc_cue_absent_ranks05_to10.json",
+  "exact_selected_cells_and_ranks": [
+    {
+      "rank": 5,
+      "roi_index": 60,
+      "cell_name": "roi_0060",
+      "mvl": 0.6920776004848906,
+      "pd_deg": 64.24265356641912,
+      "n_valid_bins": 60
+    },
+    {
+      "rank": 6,
+      "roi_index": 59,
+      "cell_name": "roi_0059",
+      "mvl": 0.6906051619914514,
+      "pd_deg": 144.59362241074996,
+      "n_valid_bins": 60
+    },
+    {
+      "rank": 7,
+      "roi_index": 33,
+      "cell_name": "roi_0033",
+      "mvl": 0.6889913604062842,
+      "pd_deg": 186.82568438251437,
+      "n_valid_bins": 60
+    },
+    {
+      "rank": 8,
+      "roi_index": 68,
+      "cell_name": "roi_0068",
+      "mvl": 0.6779679590402137,
+      "pd_deg": 248.69270918020595,
+      "n_valid_bins": 60
+    },
+    {
+      "rank": 9,
+      "roi_index": 54,
+      "cell_name": "roi_0054",
+      "mvl": 0.6767197558574539,
+      "pd_deg": 47.127365222851274,
+      "n_valid_bins": 60
+    },
+    {
+      "rank": 10,
+      "roi_index": 38,
+      "cell_name": "roi_0038",
+      "mvl": 0.6220940321525027,
+      "pd_deg": 89.74644064135511,
+      "n_valid_bins": 60
+    }
+  ],
+  "angular_bin_count": 60,
+  "minimum_occupancy_criterion_frames": 50,
+  "smoothing_display_rule": "display curves use circular Gaussian sigma=1 bin after circular interpolation; MVL/PD use observed occupancy-normalized bins with low-occupancy bins excluded",
+  "limitations": [
+    "These examples are best described as exploratory MVL-selected HD-like candidates until speed-gated Rayleigh or time-shift-shuffle validation is added.",
+    "No locomotion-speed gate is applied in these appendix recalculations."
+  ]
+}

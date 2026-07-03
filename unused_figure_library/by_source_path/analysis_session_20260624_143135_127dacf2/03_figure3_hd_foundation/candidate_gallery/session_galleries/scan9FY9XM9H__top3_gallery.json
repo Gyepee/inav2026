@@ -1,0 +1,16 @@
+{
+  "figure_id": "scan9FY9XM9H__top3_gallery",
+  "generated_at": "2026-06-24T15:44:48",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260624_143135_127dacf2\\03_figure3_hd_foundation\\scripts\\make_hd_candidate_gallery.py",
+  "data_source": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\aligned_datasets\\ROS-2172\\2026-01-19\\scan9FY9XM9H",
+  "subject": "ROS-2172",
+  "scan": "scan9FY9XM9H",
+  "role": "learning",
+  "selection": "top 3 exploratory all-valid-frame MVL candidates within session",
+  "candidate_figure_ids": [
+    "scan9FY9XM9H__rank01__roi0035",
+    "scan9FY9XM9H__rank02__roi0025",
+    "scan9FY9XM9H__rank03__roi0029"
+  ],
+  "final_hd_classification": false
+}

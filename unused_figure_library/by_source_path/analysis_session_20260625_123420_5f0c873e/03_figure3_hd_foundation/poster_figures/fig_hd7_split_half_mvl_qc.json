@@ -1,0 +1,14 @@
+{
+  "figure_id": "fig_hd7_split_half_mvl_qc",
+  "generated_at": "2026-06-25T13:06:34",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\scripts\\make_hd7_split_half_mvl_qc.py",
+  "data_source": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd4_split_half_cells.csv",
+  "point_unit": "cell-session observation",
+  "n_cell_session_observations": 412,
+  "mvl_threshold_reference": 0.3,
+  "median_first_half_mvl": 0.45271223021286366,
+  "median_second_half_mvl": 0.4347971704781524,
+  "median_abs_delta_mvl": 0.05493841040781347,
+  "display_color": "#6f6f6f",
+  "interpretation": "MVL is a tuning-strength QC measure; PD split-half consistency remains the primary stability metric."
+}

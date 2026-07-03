@@ -1,0 +1,36 @@
+{
+  "data_root": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\aligned_datasets",
+  "split_half": {
+    "n": 843,
+    "median_abs_delta_pd_deg": 16.414824401195347
+  },
+  "behavioral_epoch": {
+    "n": 843,
+    "median_abs_delta_pd_deg": 24.752117229565215
+  },
+  "limitations": [
+    "No calibrated 3 cm/s gate",
+    "No Rayleigh/shuffle criterion",
+    "Cells nested within sessions and subjects"
+  ],
+  "figure_id": "fig_hd4_within_session_stability_summary",
+  "generated_at": "2026-06-24T16:38:20",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260624_143135_127dacf2\\03_figure3_hd_foundation\\scripts\\make_hd_poster_figures.py",
+  "analysis_config": {
+    "angular_bins": 60,
+    "smoothing_sigma_bins": 1.0,
+    "minimum_occupancy_frames": 50,
+    "mvl_threshold": 0.3
+  },
+  "display_style": {
+    "minimum_font_size_pt": 18,
+    "panel_title_font_size_pt": 20,
+    "figure_title_font_size_pt": 24,
+    "font_family": "Arial",
+    "axis_linewidth_pt": 1.0,
+    "normal_linewidth_pt": 1.5,
+    "thick_linewidth_pt": 2.5,
+    "background": "white",
+    "grid": false
+  }
+}

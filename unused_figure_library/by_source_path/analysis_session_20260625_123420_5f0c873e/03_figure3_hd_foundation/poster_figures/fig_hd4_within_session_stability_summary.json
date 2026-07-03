@@ -1,0 +1,294 @@
+{
+  "data_root": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\aligned_datasets_ps100",
+  "roi_scope": "visually curated ps100 iscell maps supplied to CellReg",
+  "sessions_with_candidates": [
+    "scan9FSABQM4",
+    "scan9FSAVDQZ",
+    "scan9FY9XM9H",
+    "scan9FYAG8VR",
+    "scan9FYDY13E",
+    "scan9FYEJDJ6",
+    "scan9FYF7CZS",
+    "scan9FYFQA0R"
+  ],
+  "subject_display_labels": {
+    "ROS-1938": "Subject 1",
+    "ROS-2172": "Subject 2"
+  },
+  "x_axis": "cycle number within subject; learning/recall encoded by point color",
+  "role_colors": {
+    "learning": "#0072b2",
+    "recall": "#e06c00"
+  },
+  "globally_excluded_scans": {
+    "scan9FYB58IO": "ROS-2172 goal-4 learning; behavior ineligible and user-reported cable damage during imaging",
+    "scan9FYBLF7K": "ROS-2172 goal-4 recall; entire affected goal-4 cycle excluded"
+  },
+  "excluded_sessions_without_curated_map": [
+    "scan9FSEFUQ4",
+    "scan9FSF1ME6"
+  ],
+  "split_half": {
+    "point_unit": "cell-session observation",
+    "pooled_cell_session_median_abs_delta_pd_deg": 7.896320684656587,
+    "median_of_session_medians_abs_delta_pd_deg": 7.490963961331261,
+    "sessions": [
+      {
+        "scan": "scan9FSABQM4",
+        "subject": "ROS-1938",
+        "date": "2025-01-22",
+        "role": "learning",
+        "goal_port": 3,
+        "subject_label": "Subject 1",
+        "cycle_number_within_subject": 1,
+        "n_cell_session_observations": 41,
+        "median_abs_delta_pd_deg": 14.861081266748556,
+        "q25_abs_delta_pd_deg": 9.772876315200563,
+        "q75_abs_delta_pd_deg": 17.968243544680206,
+        "min_valid_bins": 60
+      },
+      {
+        "scan": "scan9FSAVDQZ",
+        "subject": "ROS-1938",
+        "date": "2025-01-23",
+        "role": "recall",
+        "goal_port": 3,
+        "subject_label": "Subject 1",
+        "cycle_number_within_subject": 1,
+        "n_cell_session_observations": 40,
+        "median_abs_delta_pd_deg": 5.5503822743088875,
+        "q25_abs_delta_pd_deg": 2.355247236465445,
+        "q75_abs_delta_pd_deg": 9.606773838993703,
+        "min_valid_bins": 60
+      },
+      {
+        "scan": "scan9FY9XM9H",
+        "subject": "ROS-2172",
+        "date": "2026-01-19",
+        "role": "learning",
+        "goal_port": 8,
+        "subject_label": "Subject 2",
+        "cycle_number_within_subject": 1,
+        "n_cell_session_observations": 49,
+        "median_abs_delta_pd_deg": 10.774836796226055,
+        "q25_abs_delta_pd_deg": 2.735482532066044,
+        "q75_abs_delta_pd_deg": 19.434402987081683,
+        "min_valid_bins": 56
+      },
+      {
+        "scan": "scan9FYAG8VR",
+        "subject": "ROS-2172",
+        "date": "2026-01-20",
+        "role": "recall",
+        "goal_port": 8,
+        "subject_label": "Subject 2",
+        "cycle_number_within_subject": 1,
+        "n_cell_session_observations": 52,
+        "median_abs_delta_pd_deg": 7.712861167245194,
+        "q25_abs_delta_pd_deg": 3.844955880644541,
+        "q75_abs_delta_pd_deg": 13.37836922782843,
+        "min_valid_bins": 60
+      },
+      {
+        "scan": "scan9FYDY13E",
+        "subject": "ROS-2172",
+        "date": "2026-01-26",
+        "role": "learning",
+        "goal_port": 1,
+        "subject_label": "Subject 2",
+        "cycle_number_within_subject": 2,
+        "n_cell_session_observations": 39,
+        "median_abs_delta_pd_deg": 5.763553885058542,
+        "q25_abs_delta_pd_deg": 3.450568437369867,
+        "q75_abs_delta_pd_deg": 9.02394815436844,
+        "min_valid_bins": 60
+      },
+      {
+        "scan": "scan9FYEJDJ6",
+        "subject": "ROS-2172",
+        "date": "2026-01-27",
+        "role": "recall",
+        "goal_port": 1,
+        "subject_label": "Subject 2",
+        "cycle_number_within_subject": 2,
+        "n_cell_session_observations": 57,
+        "median_abs_delta_pd_deg": 7.269066755417327,
+        "q25_abs_delta_pd_deg": 2.496021785454218,
+        "q75_abs_delta_pd_deg": 20.42999751126598,
+        "min_valid_bins": 60
+      },
+      {
+        "scan": "scan9FYF7CZS",
+        "subject": "ROS-2172",
+        "date": "2026-01-28",
+        "role": "learning",
+        "goal_port": 3,
+        "subject_label": "Subject 2",
+        "cycle_number_within_subject": 3,
+        "n_cell_session_observations": 65,
+        "median_abs_delta_pd_deg": 9.479839488447055,
+        "q25_abs_delta_pd_deg": 4.659759547978524,
+        "q75_abs_delta_pd_deg": 20.91622450745436,
+        "min_valid_bins": 59
+      },
+      {
+        "scan": "scan9FYFQA0R",
+        "subject": "ROS-2172",
+        "date": "2026-01-29",
+        "role": "recall",
+        "goal_port": 3,
+        "subject_label": "Subject 2",
+        "cycle_number_within_subject": 3,
+        "n_cell_session_observations": 69,
+        "median_abs_delta_pd_deg": 5.441619114857872,
+        "q25_abs_delta_pd_deg": 3.749036559157787,
+        "q75_abs_delta_pd_deg": 13.656526357913549,
+        "min_valid_bins": 59
+      }
+    ]
+  },
+  "behavioral_epoch": {
+    "point_unit": "cell-session observation",
+    "pooled_cell_session_median_abs_delta_pd_deg": 11.467125317367532,
+    "median_of_session_medians_abs_delta_pd_deg": 9.999397095860061,
+    "sessions": [
+      {
+        "scan": "scan9FSABQM4",
+        "subject": "ROS-1938",
+        "date": "2025-01-22",
+        "role": "learning",
+        "goal_port": 3,
+        "subject_label": "Subject 1",
+        "cycle_number_within_subject": 1,
+        "n_cell_session_observations": 41,
+        "median_abs_delta_pd_deg": 10.119667295725577,
+        "q25_abs_delta_pd_deg": 4.988282708096193,
+        "q75_abs_delta_pd_deg": 16.506680814307856,
+        "min_valid_bins": 52
+      },
+      {
+        "scan": "scan9FSAVDQZ",
+        "subject": "ROS-1938",
+        "date": "2025-01-23",
+        "role": "recall",
+        "goal_port": 3,
+        "subject_label": "Subject 1",
+        "cycle_number_within_subject": 1,
+        "n_cell_session_observations": 40,
+        "median_abs_delta_pd_deg": 6.323524191078263,
+        "q25_abs_delta_pd_deg": 3.457829971703987,
+        "q75_abs_delta_pd_deg": 11.219437676898025,
+        "min_valid_bins": 60
+      },
+      {
+        "scan": "scan9FY9XM9H",
+        "subject": "ROS-2172",
+        "date": "2026-01-19",
+        "role": "learning",
+        "goal_port": 8,
+        "subject_label": "Subject 2",
+        "cycle_number_within_subject": 1,
+        "n_cell_session_observations": 49,
+        "median_abs_delta_pd_deg": 30.007482204342864,
+        "q25_abs_delta_pd_deg": 11.605952919882952,
+        "q75_abs_delta_pd_deg": 46.14612383828222,
+        "min_valid_bins": 38
+      },
+      {
+        "scan": "scan9FYAG8VR",
+        "subject": "ROS-2172",
+        "date": "2026-01-20",
+        "role": "recall",
+        "goal_port": 8,
+        "subject_label": "Subject 2",
+        "cycle_number_within_subject": 1,
+        "n_cell_session_observations": 52,
+        "median_abs_delta_pd_deg": 7.974875507011404,
+        "q25_abs_delta_pd_deg": 5.198189546629187,
+        "q75_abs_delta_pd_deg": 19.10189918652256,
+        "min_valid_bins": 56
+      },
+      {
+        "scan": "scan9FYDY13E",
+        "subject": "ROS-2172",
+        "date": "2026-01-26",
+        "role": "learning",
+        "goal_port": 1,
+        "subject_label": "Subject 2",
+        "cycle_number_within_subject": 2,
+        "n_cell_session_observations": 39,
+        "median_abs_delta_pd_deg": 9.879126895994546,
+        "q25_abs_delta_pd_deg": 3.8223999864909786,
+        "q75_abs_delta_pd_deg": 14.108673412109425,
+        "min_valid_bins": 50
+      },
+      {
+        "scan": "scan9FYEJDJ6",
+        "subject": "ROS-2172",
+        "date": "2026-01-27",
+        "role": "recall",
+        "goal_port": 1,
+        "subject_label": "Subject 2",
+        "cycle_number_within_subject": 2,
+        "n_cell_session_observations": 57,
+        "median_abs_delta_pd_deg": 8.539548553492665,
+        "q25_abs_delta_pd_deg": 2.7301552320205644,
+        "q75_abs_delta_pd_deg": 19.096322277460843,
+        "min_valid_bins": 60
+      },
+      {
+        "scan": "scan9FYF7CZS",
+        "subject": "ROS-2172",
+        "date": "2026-01-28",
+        "role": "learning",
+        "goal_port": 3,
+        "subject_label": "Subject 2",
+        "cycle_number_within_subject": 3,
+        "n_cell_session_observations": 65,
+        "median_abs_delta_pd_deg": 33.55798146901782,
+        "q25_abs_delta_pd_deg": 7.758932287256158,
+        "q75_abs_delta_pd_deg": 65.57968898202608,
+        "min_valid_bins": 36
+      },
+      {
+        "scan": "scan9FYFQA0R",
+        "subject": "ROS-2172",
+        "date": "2026-01-29",
+        "role": "recall",
+        "goal_port": 3,
+        "subject_label": "Subject 2",
+        "cycle_number_within_subject": 3,
+        "n_cell_session_observations": 69,
+        "median_abs_delta_pd_deg": 18.034559394092923,
+        "q25_abs_delta_pd_deg": 7.29084530464587,
+        "q75_abs_delta_pd_deg": 68.06086458800377,
+        "min_valid_bins": 38
+      }
+    ]
+  },
+  "limitations": [
+    "No calibrated 3 cm/s gate",
+    "No Rayleigh/shuffle criterion",
+    "Cell-session observations nested within sessions and subjects"
+  ],
+  "figure_id": "fig_hd4_within_session_stability_summary",
+  "generated_at": "2026-06-25T20:09:37",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\scripts\\make_hd_poster_figures.py",
+  "analysis_config": {
+    "angular_bins": 60,
+    "smoothing_sigma_bins": 1.0,
+    "minimum_occupancy_frames": 50,
+    "mvl_threshold": 0.3
+  },
+  "display_style": {
+    "minimum_font_size_pt": 18,
+    "panel_title_font_size_pt": 20,
+    "figure_title_font_size_pt": 24,
+    "font_family": "Arial",
+    "axis_linewidth_pt": 1.5,
+    "normal_linewidth_pt": 2.0,
+    "thick_linewidth_pt": 3.5,
+    "background": "white",
+    "grid": false
+  }
+}

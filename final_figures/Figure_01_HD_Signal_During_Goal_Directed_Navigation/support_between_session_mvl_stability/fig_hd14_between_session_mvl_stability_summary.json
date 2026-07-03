@@ -1,0 +1,262 @@
+{
+  "figure_id": "fig_hd14_between_session_mvl_stability_summary",
+  "generated_at": "2026-06-29T19:03:35",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\scripts\\make_hd14_mvl_stability_distribution.py",
+  "data_sources": {
+    "split_half_cells": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd4_split_half_cells.csv",
+    "per_cell": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\ps100_curated_per_cell.csv",
+    "pair_summary": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\ps100_curated_pair_summary.csv"
+  },
+  "mvl_threshold": 0.3,
+  "p_same_threshold": 0.95,
+  "between_session_inclusion": "matched cells with MVL >= 0.30 in both sessions and pairwise P_same >= 0.95",
+  "globally_excluded_scans": {
+    "scan9FYB58IO": "ROS-2172 goal-4 learning; behavior ineligible and user-reported cable damage during imaging",
+    "scan9FYBLF7K": "ROS-2172 goal-4 recall; entire affected goal-4 cycle excluded"
+  },
+  "split_half": {
+    "point_unit": "HD-like cell-session observation",
+    "median_of_session_medians_abs_delta_mvl": 0.0538273570070652,
+    "sessions": [
+      {
+        "scan": "scan9FSABQM4",
+        "subject": "ROS-1938",
+        "subject_label": "Subject 1",
+        "role": "learning",
+        "goal_port": 3,
+        "cycle": 1,
+        "n_cell_session_observations": 41,
+        "median_abs_delta_mvl": 0.05503478280185892,
+        "q25_abs_delta_mvl": 0.02245800109114582,
+        "q75_abs_delta_mvl": 0.07463474573474721
+      },
+      {
+        "scan": "scan9FSAVDQZ",
+        "subject": "ROS-1938",
+        "subject_label": "Subject 1",
+        "role": "recall",
+        "goal_port": 3,
+        "cycle": 1,
+        "n_cell_session_observations": 40,
+        "median_abs_delta_mvl": 0.047505913350256584,
+        "q25_abs_delta_mvl": 0.018592032196204672,
+        "q75_abs_delta_mvl": 0.09112699492525311
+      },
+      {
+        "scan": "scan9FY9XM9H",
+        "subject": "ROS-2172",
+        "subject_label": "Subject 2",
+        "role": "learning",
+        "goal_port": 8,
+        "cycle": 1,
+        "n_cell_session_observations": 49,
+        "median_abs_delta_mvl": 0.05333581064685611,
+        "q25_abs_delta_mvl": 0.030378278653425406,
+        "q75_abs_delta_mvl": 0.09620043191379773
+      },
+      {
+        "scan": "scan9FYAG8VR",
+        "subject": "ROS-2172",
+        "subject_label": "Subject 2",
+        "role": "recall",
+        "goal_port": 8,
+        "cycle": 1,
+        "n_cell_session_observations": 52,
+        "median_abs_delta_mvl": 0.04313956368757646,
+        "q25_abs_delta_mvl": 0.01639442700197201,
+        "q75_abs_delta_mvl": 0.07583672989702286
+      },
+      {
+        "scan": "scan9FYDY13E",
+        "subject": "ROS-2172",
+        "subject_label": "Subject 2",
+        "role": "learning",
+        "goal_port": 1,
+        "cycle": 2,
+        "n_cell_session_observations": 39,
+        "median_abs_delta_mvl": 0.06665016739298091,
+        "q25_abs_delta_mvl": 0.02800261796781983,
+        "q75_abs_delta_mvl": 0.09421881531639537
+      },
+      {
+        "scan": "scan9FYEJDJ6",
+        "subject": "ROS-2172",
+        "subject_label": "Subject 2",
+        "role": "recall",
+        "goal_port": 1,
+        "cycle": 2,
+        "n_cell_session_observations": 57,
+        "median_abs_delta_mvl": 0.07976168945710793,
+        "q25_abs_delta_mvl": 0.03179069884308661,
+        "q75_abs_delta_mvl": 0.1247948452777824
+      },
+      {
+        "scan": "scan9FYF7CZS",
+        "subject": "ROS-2172",
+        "subject_label": "Subject 2",
+        "role": "learning",
+        "goal_port": 3,
+        "cycle": 3,
+        "n_cell_session_observations": 65,
+        "median_abs_delta_mvl": 0.054318903367274296,
+        "q25_abs_delta_mvl": 0.023680919828955815,
+        "q75_abs_delta_mvl": 0.09945860345316115
+      },
+      {
+        "scan": "scan9FYFQA0R",
+        "subject": "ROS-2172",
+        "subject_label": "Subject 2",
+        "role": "recall",
+        "goal_port": 3,
+        "cycle": 3,
+        "n_cell_session_observations": 69,
+        "median_abs_delta_mvl": 0.051693224677923255,
+        "q25_abs_delta_mvl": 0.02746593941241432,
+        "q75_abs_delta_mvl": 0.0995985728572652
+      }
+    ]
+  },
+  "between_session": {
+    "point_unit": "high-confidence CellReg matched identity, HD-like in both sessions",
+    "split_half_reference_median_abs_delta_mvl": 0.0538273570070652,
+    "median_of_pair_medians_abs_delta_mvl": 0.08802061044450893,
+    "pairs": [
+      {
+        "pair_label": "ROS-1938__scan9FSABQM4+scan9FSAVDQZ__lr",
+        "display_label": "1\nL-R",
+        "subject": "ROS-1938",
+        "subject_label": "Subject 1",
+        "pair_type": "lr",
+        "scan_1": "scan9FSABQM4",
+        "scan_2": "scan9FSAVDQZ",
+        "role_1": "learning",
+        "role_2": "recall",
+        "goal_port_1": 3,
+        "goal_port_2": 3,
+        "cycle_1": 1,
+        "cycle_2": 1,
+        "days_apart": 1,
+        "n_high_confidence_hd_matched_cells": 11,
+        "median_abs_delta_mvl": 0.15173150832970594,
+        "q25_abs_delta_mvl": 0.06322251497189371,
+        "q75_abs_delta_mvl": 0.16221993910603733
+      },
+      {
+        "pair_label": "ROS-2172__scan9FY9XM9H+scan9FYAG8VR__lr",
+        "display_label": "1\nL-R",
+        "subject": "ROS-2172",
+        "subject_label": "Subject 2",
+        "pair_type": "lr",
+        "scan_1": "scan9FY9XM9H",
+        "scan_2": "scan9FYAG8VR",
+        "role_1": "learning",
+        "role_2": "recall",
+        "goal_port_1": 8,
+        "goal_port_2": 8,
+        "cycle_1": 1,
+        "cycle_2": 1,
+        "days_apart": 1,
+        "n_high_confidence_hd_matched_cells": 11,
+        "median_abs_delta_mvl": 0.08556499645289772,
+        "q25_abs_delta_mvl": 0.03175414528952286,
+        "q75_abs_delta_mvl": 0.1625388570552917
+      },
+      {
+        "pair_label": "ROS-2172__scan9FYDY13E+scan9FYEJDJ6__lr",
+        "display_label": "2\nL-R",
+        "subject": "ROS-2172",
+        "subject_label": "Subject 2",
+        "pair_type": "lr",
+        "scan_1": "scan9FYDY13E",
+        "scan_2": "scan9FYEJDJ6",
+        "role_1": "learning",
+        "role_2": "recall",
+        "goal_port_1": 1,
+        "goal_port_2": 1,
+        "cycle_1": 2,
+        "cycle_2": 2,
+        "days_apart": 1,
+        "n_high_confidence_hd_matched_cells": 12,
+        "median_abs_delta_mvl": 0.05585475351411462,
+        "q25_abs_delta_mvl": 0.02656984105942778,
+        "q75_abs_delta_mvl": 0.08669370547712048
+      },
+      {
+        "pair_label": "ROS-2172__scan9FYDY13E+scan9FYF7CZS__ll",
+        "display_label": "2-3\nL-L",
+        "subject": "ROS-2172",
+        "subject_label": "Subject 2",
+        "pair_type": "ll",
+        "scan_1": "scan9FYDY13E",
+        "scan_2": "scan9FYF7CZS",
+        "role_1": "learning",
+        "role_2": "learning",
+        "goal_port_1": 1,
+        "goal_port_2": 3,
+        "cycle_1": 2,
+        "cycle_2": 3,
+        "days_apart": 2,
+        "n_high_confidence_hd_matched_cells": 14,
+        "median_abs_delta_mvl": 0.13477313710385314,
+        "q25_abs_delta_mvl": 0.09199195019887219,
+        "q75_abs_delta_mvl": 0.17599706467594223
+      },
+      {
+        "pair_label": "ROS-2172__scan9FYEJDJ6+scan9FYFQA0R__rr",
+        "display_label": "2-3\nR-R",
+        "subject": "ROS-2172",
+        "subject_label": "Subject 2",
+        "pair_type": "rr",
+        "scan_1": "scan9FYEJDJ6",
+        "scan_2": "scan9FYFQA0R",
+        "role_1": "recall",
+        "role_2": "recall",
+        "goal_port_1": 1,
+        "goal_port_2": 3,
+        "cycle_1": 2,
+        "cycle_2": 3,
+        "days_apart": 2,
+        "n_high_confidence_hd_matched_cells": 30,
+        "median_abs_delta_mvl": 0.09047622443612013,
+        "q25_abs_delta_mvl": 0.05307627709533208,
+        "q75_abs_delta_mvl": 0.1940280103080874
+      },
+      {
+        "pair_label": "ROS-2172__scan9FYF7CZS+scan9FYFQA0R__lr",
+        "display_label": "3\nL-R",
+        "subject": "ROS-2172",
+        "subject_label": "Subject 2",
+        "pair_type": "lr",
+        "scan_1": "scan9FYF7CZS",
+        "scan_2": "scan9FYFQA0R",
+        "role_1": "learning",
+        "role_2": "recall",
+        "goal_port_1": 3,
+        "goal_port_2": 3,
+        "cycle_1": 3,
+        "cycle_2": 3,
+        "days_apart": 1,
+        "n_high_confidence_hd_matched_cells": 33,
+        "median_abs_delta_mvl": 0.06904855807098564,
+        "q25_abs_delta_mvl": 0.02154031431129988,
+        "q75_abs_delta_mvl": 0.1335726493827712
+      }
+    ]
+  },
+  "role_colors": {
+    "split_half": {
+      "learning": "#0072b2",
+      "recall": "#e06c00"
+    },
+    "between_session": {
+      "lr": "#6f6f6f",
+      "rr": "#e06c00",
+      "ll": "#0072b2"
+    }
+  },
+  "limitations": [
+    "Exploratory MVL-only HD definition",
+    "No calibrated speed gate or Rayleigh/shuffle criterion",
+    "Cell observations are nested within session/pair, subject, and CellReg run"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "figure_id": "scan9FSF1ME6__top3_gallery",
+  "generated_at": "2026-06-24T15:44:46",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260624_143135_127dacf2\\03_figure3_hd_foundation\\scripts\\make_hd_candidate_gallery.py",
+  "data_source": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\aligned_datasets\\ROS-1938\\2025-01-30\\scan9FSF1ME6",
+  "subject": "ROS-1938",
+  "scan": "scan9FSF1ME6",
+  "role": "recall",
+  "selection": "top 3 exploratory all-valid-frame MVL candidates within session",
+  "candidate_figure_ids": [
+    "scan9FSF1ME6__rank01__roi0003",
+    "scan9FSF1ME6__rank02__roi0037",
+    "scan9FSF1ME6__rank03__roi0032"
+  ],
+  "final_hd_classification": false
+}

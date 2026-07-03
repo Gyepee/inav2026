@@ -1,0 +1,106 @@
+{
+  "figure_id": "fig_b_comparison",
+  "generated_by": "/home/jisooj/Workspace/iNAV_2026_poster/figures_behavior_20260625_115338/scripts/make_fig_b_comparison.py",
+  "generated_at": "2026-06-25T12:27:45",
+  "data_sources": [
+    "/home/jisooj/Workspace/iNAV_2026_poster/aligned_datasets_ps100",
+    "/home/jisooj/Workspace/iNAV_2026_poster/aligned_datasets"
+  ],
+  "exclusions": {
+    "scans": [
+      "scan9FYB58IO",
+      "scan9FYBLF7K"
+    ]
+  },
+  "note": "path efficiency available only for sessions with pose data (aligned_datasets_ps100); goal=5 pair (scan9FS66FGT/scan9FS6OJZZ) has behavior only",
+  "means": {
+    "accuracy_learning_pct": 96.4,
+    "accuracy_recall_pct": 86.9,
+    "path_eff_learning": 2.183,
+    "path_eff_recall": 2.974,
+    "latency_learning_s": 2.89,
+    "latency_recall_s": 4.2,
+    "n_pairs_total": 6,
+    "n_pairs_path_efficiency": 6
+  },
+  "pairs": [
+    {
+      "subj": "ROS-1938",
+      "goal_port": 5,
+      "scan_l": "scan9FS66FGT",
+      "scan_r": "scan9FS6OJZZ",
+      "has_pose": true,
+      "acc_l_pct": 100.0,
+      "acc_r_pct": 69.2,
+      "eff_l": 1.608,
+      "eff_r": 2.116,
+      "lat_l_s": 3.27,
+      "lat_r_s": 4.42
+    },
+    {
+      "subj": "ROS-1938",
+      "goal_port": 3,
+      "scan_l": "scan9FSABQM4",
+      "scan_r": "scan9FSAVDQZ",
+      "has_pose": true,
+      "acc_l_pct": 98.0,
+      "acc_r_pct": 97.6,
+      "eff_l": 1.526,
+      "eff_r": 3.091,
+      "lat_l_s": 1.91,
+      "lat_r_s": 4.61
+    },
+    {
+      "subj": "ROS-1938",
+      "goal_port": 6,
+      "scan_l": "scan9FSEFUQ4",
+      "scan_r": "scan9FSF1ME6",
+      "has_pose": true,
+      "acc_l_pct": 98.4,
+      "acc_r_pct": 100.0,
+      "eff_l": 1.524,
+      "eff_r": 2.24,
+      "lat_l_s": 2.13,
+      "lat_r_s": 5.47
+    },
+    {
+      "subj": "ROS-2172",
+      "goal_port": 8,
+      "scan_l": "scan9FY9XM9H",
+      "scan_r": "scan9FYAG8VR",
+      "has_pose": true,
+      "acc_l_pct": 92.9,
+      "acc_r_pct": 65.8,
+      "eff_l": 2.872,
+      "eff_r": 3.822,
+      "lat_l_s": 3.97,
+      "lat_r_s": 4.41
+    },
+    {
+      "subj": "ROS-2172",
+      "goal_port": 1,
+      "scan_l": "scan9FYDY13E",
+      "scan_r": "scan9FYEJDJ6",
+      "has_pose": true,
+      "acc_l_pct": 93.3,
+      "acc_r_pct": 91.3,
+      "eff_l": 3.654,
+      "eff_r": 4.482,
+      "lat_l_s": 3.48,
+      "lat_r_s": 3.9
+    },
+    {
+      "subj": "ROS-2172",
+      "goal_port": 3,
+      "scan_l": "scan9FYF7CZS",
+      "scan_r": "scan9FYFQA0R",
+      "has_pose": true,
+      "acc_l_pct": 95.9,
+      "acc_r_pct": 97.7,
+      "eff_l": 1.913,
+      "eff_r": 2.096,
+      "lat_l_s": 2.58,
+      "lat_r_s": 2.37
+    }
+  ]
+}

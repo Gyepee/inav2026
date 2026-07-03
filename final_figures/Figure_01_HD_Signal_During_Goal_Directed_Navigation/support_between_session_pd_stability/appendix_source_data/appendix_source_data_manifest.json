@@ -1,0 +1,20 @@
+﻿[
+    {
+        "source_key":  "split_half_cells",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd4_split_half_cells.csv",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\support_between_session_pd_stability\\appendix_source_data\\fig_hd4_split_half_cells.csv",
+        "bytes":  41068
+    },
+    {
+        "source_key":  "per_cell",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\ps100_curated_per_cell.csv",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\support_between_session_pd_stability\\appendix_source_data\\ps100_curated_per_cell.csv",
+        "bytes":  207673
+    },
+    {
+        "source_key":  "pair_summary",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\ps100_curated_pair_summary.csv",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\support_between_session_pd_stability\\appendix_source_data\\ps100_curated_pair_summary.csv",
+        "bytes":  2921
+    }
+]

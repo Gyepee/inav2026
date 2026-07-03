@@ -1,0 +1,114 @@
+﻿[
+    {
+        "bundle":  "existing_top5_behavioral_epochs_reference",
+        "note":  "Existing search-vs-goal epoch reference; only rank 5 overlaps with the poster rank 5-10 panel.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd3_cue_absent_top5_behavioral_epochs.json",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_a_example_hd_cells\\appendix_source_figures\\existing_top5_behavioral_epochs_reference\\fig_hd3_cue_absent_top5_behavioral_epochs.json",
+        "bytes":  3165
+    },
+    {
+        "bundle":  "existing_top5_behavioral_epochs_reference",
+        "note":  "Existing search-vs-goal epoch reference; only rank 5 overlaps with the poster rank 5-10 panel.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd3_cue_absent_top5_behavioral_epochs.md",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_a_example_hd_cells\\appendix_source_figures\\existing_top5_behavioral_epochs_reference\\fig_hd3_cue_absent_top5_behavioral_epochs.md",
+        "bytes":  296
+    },
+    {
+        "bundle":  "existing_top5_behavioral_epochs_reference",
+        "note":  "Existing search-vs-goal epoch reference; only rank 5 overlaps with the poster rank 5-10 panel.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd3_cue_absent_top5_behavioral_epochs.png",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_a_example_hd_cells\\appendix_source_figures\\existing_top5_behavioral_epochs_reference\\fig_hd3_cue_absent_top5_behavioral_epochs.png",
+        "bytes":  373255
+    },
+    {
+        "bundle":  "existing_top5_behavioral_epochs_reference",
+        "note":  "Existing search-vs-goal epoch reference; only rank 5 overlaps with the poster rank 5-10 panel.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd3_cue_absent_top5_behavioral_epochs.svg",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_a_example_hd_cells\\appendix_source_figures\\existing_top5_behavioral_epochs_reference\\fig_hd3_cue_absent_top5_behavioral_epochs.svg",
+        "bytes":  65318
+    },
+    {
+        "bundle":  "event_marker_method_explanation",
+        "note":  "Explains trajectory dots from deconvolved calcium-activity local peaks.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\method_explanations\\fig_hd0_inferred_event_marker_explanation.json",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_a_example_hd_cells\\appendix_source_figures\\event_marker_method_explanation\\fig_hd0_inferred_event_marker_explanation.json",
+        "bytes":  1350
+    },
+    {
+        "bundle":  "event_marker_method_explanation",
+        "note":  "Explains trajectory dots from deconvolved calcium-activity local peaks.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\method_explanations\\fig_hd0_inferred_event_marker_explanation.md",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_a_example_hd_cells\\appendix_source_figures\\event_marker_method_explanation\\fig_hd0_inferred_event_marker_explanation.md",
+        "bytes":  2671
+    },
+    {
+        "bundle":  "event_marker_method_explanation",
+        "note":  "Explains trajectory dots from deconvolved calcium-activity local peaks.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\method_explanations\\fig_hd0_inferred_event_marker_explanation.png",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_a_example_hd_cells\\appendix_source_figures\\event_marker_method_explanation\\fig_hd0_inferred_event_marker_explanation.png",
+        "bytes":  1141269
+    },
+    {
+        "bundle":  "event_marker_method_explanation",
+        "note":  "Explains trajectory dots from deconvolved calcium-activity local peaks.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\method_explanations\\fig_hd0_inferred_event_marker_explanation.svg",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_a_example_hd_cells\\appendix_source_figures\\event_marker_method_explanation\\fig_hd0_inferred_event_marker_explanation.svg",
+        "bytes":  760276
+    },
+    {
+        "bundle":  "angular_occupancy_qc",
+        "note":  "Occupancy coverage QC for head-direction bins; needed for occupancy-bias questions.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\method_explanations\\fig_hd0_angular_occupancy_qc.json",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_a_example_hd_cells\\appendix_source_figures\\angular_occupancy_qc\\fig_hd0_angular_occupancy_qc.json",
+        "bytes":  34095
+    },
+    {
+        "bundle":  "angular_occupancy_qc",
+        "note":  "Occupancy coverage QC for head-direction bins; needed for occupancy-bias questions.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\method_explanations\\fig_hd0_angular_occupancy_qc.md",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_a_example_hd_cells\\appendix_source_figures\\angular_occupancy_qc\\fig_hd0_angular_occupancy_qc.md",
+        "bytes":  932
+    },
+    {
+        "bundle":  "angular_occupancy_qc",
+        "note":  "Occupancy coverage QC for head-direction bins; needed for occupancy-bias questions.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\method_explanations\\fig_hd0_angular_occupancy_qc.png",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_a_example_hd_cells\\appendix_source_figures\\angular_occupancy_qc\\fig_hd0_angular_occupancy_qc.png",
+        "bytes":  360833
+    },
+    {
+        "bundle":  "angular_occupancy_qc",
+        "note":  "Occupancy coverage QC for head-direction bins; needed for occupancy-bias questions.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\method_explanations\\fig_hd0_angular_occupancy_qc.svg",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_a_example_hd_cells\\appendix_source_figures\\angular_occupancy_qc\\fig_hd0_angular_occupancy_qc.svg",
+        "bytes":  32647
+    },
+    {
+        "bundle":  "smoothing_display_qc",
+        "note":  "Shows smoothing changes display only; MVL/PD use unsmoothed observed-bin weights.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd_qc_sigma0_vs_sigma1_top5.json",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_a_example_hd_cells\\appendix_source_figures\\smoothing_display_qc\\fig_hd_qc_sigma0_vs_sigma1_top5.json",
+        "bytes":  2191
+    },
+    {
+        "bundle":  "smoothing_display_qc",
+        "note":  "Shows smoothing changes display only; MVL/PD use unsmoothed observed-bin weights.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd_qc_sigma0_vs_sigma1_top5.md",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_a_example_hd_cells\\appendix_source_figures\\smoothing_display_qc\\fig_hd_qc_sigma0_vs_sigma1_top5.md",
+        "bytes":  460
+    },
+    {
+        "bundle":  "smoothing_display_qc",
+        "note":  "Shows smoothing changes display only; MVL/PD use unsmoothed observed-bin weights.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd_qc_sigma0_vs_sigma1_top5.png",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_a_example_hd_cells\\appendix_source_figures\\smoothing_display_qc\\fig_hd_qc_sigma0_vs_sigma1_top5.png",
+        "bytes":  1315476
+    },
+    {
+        "bundle":  "smoothing_display_qc",
+        "note":  "Shows smoothing changes display only; MVL/PD use unsmoothed observed-bin weights.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd_qc_sigma0_vs_sigma1_top5.svg",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_a_example_hd_cells\\appendix_source_figures\\smoothing_display_qc\\fig_hd_qc_sigma0_vs_sigma1_top5.svg",
+        "bytes":  131467
+    }
+]

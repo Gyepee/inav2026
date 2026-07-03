@@ -1,0 +1,165 @@
+{
+  "data_source": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\aligned_datasets\\ROS-2172\\2026-01-27\\scan9FYEJDJ6",
+  "scan": "scan9FYEJDJ6",
+  "event_selection": {
+    "quantile": 0.97,
+    "minimum_separation_frames": 4
+  },
+  "cells": [
+    {
+      "rank": 1,
+      "roi_index": 20,
+      "cell_name": "neuron_20",
+      "peak_threshold": 74.01445632934566,
+      "n_selected_peaks": 174,
+      "modes": {
+        "Continuous amplitude": {
+          "description": "All nonnegative deconvolved-activity frames",
+          "mvl": 0.7953275250742704,
+          "pd_deg": 119.35406709636383,
+          "n_valid_bins": 60
+        },
+        "Peak amplitude": {
+          "description": "Only selected local peaks retain their amplitude",
+          "mvl": 0.884256057175711,
+          "pd_deg": 119.08557680424283,
+          "n_valid_bins": 60
+        },
+        "Peak occurrence": {
+          "description": "Selected local peaks are coded as 1",
+          "mvl": 0.8311713113269895,
+          "pd_deg": 120.91462348877383,
+          "n_valid_bins": 60
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "roi_index": 34,
+      "cell_name": "neuron_34",
+      "peak_threshold": 95.43479843139612,
+      "n_selected_peaks": 296,
+      "modes": {
+        "Continuous amplitude": {
+          "description": "All nonnegative deconvolved-activity frames",
+          "mvl": 0.7783265617389259,
+          "pd_deg": 187.04775890617898,
+          "n_valid_bins": 60
+        },
+        "Peak amplitude": {
+          "description": "Only selected local peaks retain their amplitude",
+          "mvl": 0.8918586487344918,
+          "pd_deg": 184.91258774190638,
+          "n_valid_bins": 60
+        },
+        "Peak occurrence": {
+          "description": "Selected local peaks are coded as 1",
+          "mvl": 0.8593231482036936,
+          "pd_deg": 186.6398692996355,
+          "n_valid_bins": 60
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "roi_index": 57,
+      "cell_name": "neuron_57",
+      "peak_threshold": 34.684028320312436,
+      "n_selected_peaks": 225,
+      "modes": {
+        "Continuous amplitude": {
+          "description": "All nonnegative deconvolved-activity frames",
+          "mvl": 0.7123065062260008,
+          "pd_deg": 78.8023465469007,
+          "n_valid_bins": 60
+        },
+        "Peak amplitude": {
+          "description": "Only selected local peaks retain their amplitude",
+          "mvl": 0.7417592019561536,
+          "pd_deg": 77.96626727987268,
+          "n_valid_bins": 60
+        },
+        "Peak occurrence": {
+          "description": "Selected local peaks are coded as 1",
+          "mvl": 0.547260973643725,
+          "pd_deg": 77.03808135137639,
+          "n_valid_bins": 60
+        }
+      }
+    },
+    {
+      "rank": 4,
+      "roi_index": 53,
+      "cell_name": "neuron_53",
+      "peak_threshold": 78.30655456542961,
+      "n_selected_peaks": 286,
+      "modes": {
+        "Continuous amplitude": {
+          "description": "All nonnegative deconvolved-activity frames",
+          "mvl": 0.7024028170742097,
+          "pd_deg": 182.30496807085683,
+          "n_valid_bins": 60
+        },
+        "Peak amplitude": {
+          "description": "Only selected local peaks retain their amplitude",
+          "mvl": 0.7625011051895172,
+          "pd_deg": 181.78552362206307,
+          "n_valid_bins": 60
+        },
+        "Peak occurrence": {
+          "description": "Selected local peaks are coded as 1",
+          "mvl": 0.6441553758357311,
+          "pd_deg": 185.51251896769725,
+          "n_valid_bins": 60
+        }
+      }
+    },
+    {
+      "rank": 5,
+      "roi_index": 62,
+      "cell_name": "neuron_62",
+      "peak_threshold": 38.78022006988521,
+      "n_selected_peaks": 228,
+      "modes": {
+        "Continuous amplitude": {
+          "description": "All nonnegative deconvolved-activity frames",
+          "mvl": 0.6800916611009766,
+          "pd_deg": 59.52397809411334,
+          "n_valid_bins": 60
+        },
+        "Peak amplitude": {
+          "description": "Only selected local peaks retain their amplitude",
+          "mvl": 0.6843436066904197,
+          "pd_deg": 59.822188103823144,
+          "n_valid_bins": 60
+        },
+        "Peak occurrence": {
+          "description": "Selected local peaks are coded as 1",
+          "mvl": 0.4249072841762508,
+          "pd_deg": 63.21492023030373,
+          "n_valid_bins": 60
+        }
+      }
+    }
+  ],
+  "figure_id": "fig_hd3b_top5_signal_definition_comparison",
+  "generated_at": "2026-06-24T16:38:12",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260624_143135_127dacf2\\03_figure3_hd_foundation\\scripts\\make_hd_poster_figures.py",
+  "analysis_config": {
+    "angular_bins": 60,
+    "smoothing_sigma_bins": 1.0,
+    "minimum_occupancy_frames": 50,
+    "mvl_threshold": 0.3
+  },
+  "display_style": {
+    "minimum_font_size_pt": 18,
+    "panel_title_font_size_pt": 20,
+    "figure_title_font_size_pt": 24,
+    "font_family": "Arial",
+    "axis_linewidth_pt": 1.0,
+    "normal_linewidth_pt": 1.5,
+    "thick_linewidth_pt": 2.5,
+    "background": "white",
+    "grid": false
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "sample_unit": "CellReg matched cell or session pair",
+  "outlier_scatter": {
+    "pair_label": "ROS-1938__scan9FSABQM4+scan9FSAVDQZ__lr",
+    "title": "Subject 1 | Session 1-2",
+    "subtitle": "Delta PD +132.0 deg | R 0.98 | n 18",
+    "n_hd_like_both": 18,
+    "n_hd_like_one_session_only": 22,
+    "n_non_hd_background_matches": 42,
+    "mean_delta_pd_deg": 132.03981214747623,
+    "resultant_R": 0.975807047261936,
+    "median_abs_delta_pd_deg": 131.5625279917923
+  },
+  "pair_context": [
+    {
+      "pair_label": "ROS-2172__scan9FYF7CZS+scan9FYFQA0R__lr",
+      "label": "S2 goal 3",
+      "comparison_type": "same-goal learning-recall",
+      "mean_delta_pd_deg": -3.650640058979719,
+      "resultant_R": 0.968607128783835,
+      "n_hd_like_both": 35,
+      "highlighted_outlier": false
+    },
+    {
+      "pair_label": "ROS-2172__scan9FYDY13E+scan9FYEJDJ6__lr",
+      "label": "S2 goal 1",
+      "comparison_type": "same-goal learning-recall",
+      "mean_delta_pd_deg": 5.282026134673012,
+      "resultant_R": 0.9694993153217142,
+      "n_hd_like_both": 18,
+      "highlighted_outlier": false
+    },
+    {
+      "pair_label": "ROS-2172__scan9FYDY13E+scan9FYF7CZS__ll",
+      "label": "S2 goals 1->3",
+      "comparison_type": "different-goal learning-learning",
+      "mean_delta_pd_deg": -4.651948776601053,
+      "resultant_R": 0.909625983886822,
+      "n_hd_like_both": 19,
+      "highlighted_outlier": false
+    },
+    {
+      "pair_label": "ROS-2172__scan9FYEJDJ6+scan9FYFQA0R__rr",
+      "label": "S2 goals 1->3",
+      "comparison_type": "different-goal recall-recall",
+      "mean_delta_pd_deg": -11.675482723854865,
+      "resultant_R": 0.7973037471572036,
+      "n_hd_like_both": 33,
+      "highlighted_outlier": false
+    },
+    {
+      "pair_label": "ROS-2172__scan9FY9XM9H+scan9FYAG8VR__lr",
+      "label": "S2 goal 8",
+      "comparison_type": "same-goal learning-recall",
+      "mean_delta_pd_deg": 39.58402717395808,
+      "resultant_R": 0.9277449137629818,
+      "n_hd_like_both": 16,
+      "highlighted_outlier": false
+    },
+    {
+      "pair_label": "ROS-1938__scan9FSABQM4+scan9FSAVDQZ__lr",
+      "label": "S1 goal 3",
+      "comparison_type": "same-goal learning-recall",
+      "mean_delta_pd_deg": 132.03981214747623,
+      "resultant_R": 0.975807047261936,
+      "n_hd_like_both": 18,
+      "highlighted_outlier": true
+    }
+  ],
+  "R_definition": "circular resultant length of cell-wise PD shifts; values near 1 indicate coherent shifts across matched HD-like cells",
+  "figure_id": "fig_f5_outlier_pd_alignment_with_context",
+  "generated_at": "2026-06-25T21:49:37",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\scripts\\make_figure5_stable_and_outlier_pd.py"
+}

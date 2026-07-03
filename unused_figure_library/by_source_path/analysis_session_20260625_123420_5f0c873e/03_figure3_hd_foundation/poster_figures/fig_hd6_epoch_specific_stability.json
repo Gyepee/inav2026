@@ -1,0 +1,148 @@
+{
+  "figure_id": "fig_hd6_epoch_specific_stability",
+  "generated_at": "2026-06-25T13:06:38",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\scripts\\make_hd6_epoch_specific_stability.py",
+  "data_root": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\aligned_datasets_ps100",
+  "question": "which behavioral epoch has lower within-epoch split-half PD difference?",
+  "interpretation": "smaller absolute PD difference means more stable preferred direction within that epoch",
+  "display_epoch_labels": {
+    "search": "pre-trigger search",
+    "goal_navigation": "goal navigation"
+  },
+  "display_colors": {
+    "pre_trigger_search_neon_violet": "#7f00ff",
+    "goal_navigation_shamrock_teal": "#00a676"
+  },
+  "epoch_definitions": {
+    "search_definition": "trial_start_time_s <= t < trigger_time_s",
+    "goal_navigation_definition": "trigger_time_s <= t <= reward_time_s",
+    "n_search_intervals": 43,
+    "n_goal_navigation_intervals": 43
+  },
+  "n_cell_session_observations": 412,
+  "n_sessions": 8,
+  "median_of_session_medians": {
+    "search_abs_delta_pd_deg": 14.672525135087028,
+    "goal_navigation_abs_delta_pd_deg": 24.01737801173877
+  },
+  "sessions": [
+    {
+      "scan": "scan9FSABQM4",
+      "subject": "ROS-1938",
+      "date": "2025-01-22",
+      "role": "learning",
+      "goal_port": 3,
+      "n_cell_session_observations": 41,
+      "search_median_abs_delta_pd_deg": 13.538554677509353,
+      "goal_navigation_median_abs_delta_pd_deg": 33.198868739395266,
+      "search_q25_abs_delta_pd_deg": 7.117837556161021,
+      "search_q75_abs_delta_pd_deg": 22.7330933559619,
+      "goal_navigation_q25_abs_delta_pd_deg": 15.948282034578881,
+      "goal_navigation_q75_abs_delta_pd_deg": 89.21622828331249
+    },
+    {
+      "scan": "scan9FSAVDQZ",
+      "subject": "ROS-1938",
+      "date": "2025-01-23",
+      "role": "recall",
+      "goal_port": 3,
+      "n_cell_session_observations": 40,
+      "search_median_abs_delta_pd_deg": 38.82273957603262,
+      "goal_navigation_median_abs_delta_pd_deg": 20.223328482100413,
+      "search_q25_abs_delta_pd_deg": 9.84355334896766,
+      "search_q75_abs_delta_pd_deg": 81.73003676576451,
+      "goal_navigation_q25_abs_delta_pd_deg": 13.709320583406601,
+      "goal_navigation_q75_abs_delta_pd_deg": 45.632057851193665
+    },
+    {
+      "scan": "scan9FY9XM9H",
+      "subject": "ROS-2172",
+      "date": "2026-01-19",
+      "role": "learning",
+      "goal_port": 8,
+      "n_cell_session_observations": 49,
+      "search_median_abs_delta_pd_deg": 20.898833554797278,
+      "goal_navigation_median_abs_delta_pd_deg": 31.061854541738143,
+      "search_q25_abs_delta_pd_deg": 11.870990289796993,
+      "search_q75_abs_delta_pd_deg": 31.669359678042156,
+      "goal_navigation_q25_abs_delta_pd_deg": 13.291030923317464,
+      "goal_navigation_q75_abs_delta_pd_deg": 54.37969672392529
+    },
+    {
+      "scan": "scan9FYAG8VR",
+      "subject": "ROS-2172",
+      "date": "2026-01-20",
+      "role": "recall",
+      "goal_port": 8,
+      "n_cell_session_observations": 52,
+      "search_median_abs_delta_pd_deg": 8.020489250104035,
+      "goal_navigation_median_abs_delta_pd_deg": 20.191540171186773,
+      "search_q25_abs_delta_pd_deg": 3.4011814104145017,
+      "search_q75_abs_delta_pd_deg": 17.38591323843802,
+      "goal_navigation_q25_abs_delta_pd_deg": 8.228866060829105,
+      "goal_navigation_q75_abs_delta_pd_deg": 80.21626506074176
+    },
+    {
+      "scan": "scan9FYDY13E",
+      "subject": "ROS-2172",
+      "date": "2026-01-26",
+      "role": "learning",
+      "goal_port": 1,
+      "n_cell_session_observations": 39,
+      "search_median_abs_delta_pd_deg": 8.513502941820747,
+      "goal_navigation_median_abs_delta_pd_deg": 39.3074079487933,
+      "search_q25_abs_delta_pd_deg": 3.883994186493254,
+      "search_q75_abs_delta_pd_deg": 13.338304033755591,
+      "goal_navigation_q25_abs_delta_pd_deg": 12.281107297899055,
+      "goal_navigation_q75_abs_delta_pd_deg": 124.32877396703043
+    },
+    {
+      "scan": "scan9FYEJDJ6",
+      "subject": "ROS-2172",
+      "date": "2026-01-27",
+      "role": "recall",
+      "goal_port": 1,
+      "n_cell_session_observations": 57,
+      "search_median_abs_delta_pd_deg": 15.806495592664703,
+      "goal_navigation_median_abs_delta_pd_deg": 11.955901796349139,
+      "search_q25_abs_delta_pd_deg": 5.095429471167961,
+      "search_q75_abs_delta_pd_deg": 31.51103023269434,
+      "goal_navigation_q25_abs_delta_pd_deg": 3.99578048018509,
+      "goal_navigation_q75_abs_delta_pd_deg": 23.012429597752856
+    },
+    {
+      "scan": "scan9FYF7CZS",
+      "subject": "ROS-2172",
+      "date": "2026-01-28",
+      "role": "learning",
+      "goal_port": 3,
+      "n_cell_session_observations": 65,
+      "search_median_abs_delta_pd_deg": 25.59619788121725,
+      "goal_navigation_median_abs_delta_pd_deg": 27.811427541377128,
+      "search_q25_abs_delta_pd_deg": 11.003831159460901,
+      "search_q75_abs_delta_pd_deg": 72.44132293678476,
+      "goal_navigation_q25_abs_delta_pd_deg": 15.513051602856422,
+      "goal_navigation_q75_abs_delta_pd_deg": 41.89506238771483
+    },
+    {
+      "scan": "scan9FYFQA0R",
+      "subject": "ROS-2172",
+      "date": "2026-01-29",
+      "role": "recall",
+      "goal_port": 3,
+      "n_cell_session_observations": 69,
+      "search_median_abs_delta_pd_deg": 7.7177230602934515,
+      "goal_navigation_median_abs_delta_pd_deg": 15.617830978432124,
+      "search_q25_abs_delta_pd_deg": 3.7734978120770393,
+      "search_q75_abs_delta_pd_deg": 17.88019636502662,
+      "goal_navigation_q25_abs_delta_pd_deg": 5.997866345587084,
+      "goal_navigation_q75_abs_delta_pd_deg": 36.17978441099666
+    }
+  ],
+  "limitations": [
+    "descriptive paired-session summary",
+    "cells are nested within sessions and subjects",
+    "no calibrated locomotion-speed gate",
+    "no Rayleigh or circular time-shift shuffle criterion"
+  ]
+}

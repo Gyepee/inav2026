@@ -1,0 +1,293 @@
+{
+  "figure_id": "fig_hd1_cue_absent_validated_hd_examples",
+  "generated_at": "2026-06-24T21:49:45",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260624_214601_525da0c4\\03_figure3_hd_foundation\\scripts\\make_validated_hd_examples.py",
+  "data_root": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\aligned_datasets_ps100",
+  "scan": "scan9FYEJDJ6",
+  "subject": "ROS-2172",
+  "session_role": "recall",
+  "sample_unit": "curated cell-session observation",
+  "multiple_testing_family": {
+    "scope": "all curated ps100 ROIs in target session",
+    "n_tests": 212
+  },
+  "selection": {
+    "criteria": {
+      "curated_ps100": true,
+      "minimum_mvl": 0.3,
+      "continuous_activity_time_shift_shuffle": {
+        "n_shuffles": 2000,
+        "minimum_shift_s": 60.0,
+        "seed": 20260624,
+        "bh_fdr_q_lt": 0.05
+      },
+      "selected_peak_angle_rayleigh": {
+        "bh_fdr_q_lt": 0.05
+      },
+      "split_half_tuning_curve_pearson_r_ge": 0.3,
+      "minimum_peak_rate_hz": 0.05,
+      "exclude_original_top5_mvl_rois": [
+        34,
+        52,
+        60,
+        71,
+        113
+      ]
+    },
+    "deterministic_order": "shuffle p ascending, split-half Pearson r descending, MVL descending, ROI ascending",
+    "n_eligible_after_all_criteria": 50
+  },
+  "cells": [
+    {
+      "display_rank": 1,
+      "roi_index": 54,
+      "cell_name": "roi_0054",
+      "mvl": 0.6767197558574539,
+      "pd_deg": 47.127365222851274,
+      "n_valid_bins": 60,
+      "shuffle_p": 0.0004997501249375312,
+      "shuffle_q_bh": 0.0018919111872635111,
+      "rayleigh_peak_r": 0.3622575865410745,
+      "rayleigh_peak_p": 2.303324402054328e-28,
+      "n_selected_peaks": 469,
+      "peak_threshold": 21.599107437133746,
+      "peak_rate_hz": 0.7976190476184777,
+      "split_half": {
+        "pearson_r": 0.9604335826406799,
+        "n_common_observed_bins": 60,
+        "first_mvl": 0.6854013920645277,
+        "second_mvl": 0.6901097620950918,
+        "first_pd_deg": 46.88320851473016,
+        "second_pd_deg": 47.8533862570154,
+        "abs_delta_pd_deg": 0.9701777422852444
+      },
+      "excluded_as_original_top5": false,
+      "rayleigh_peak_q_bh": 1.575176687856508e-27,
+      "passes": {
+        "curated_ps100": true,
+        "mvl_ge_0_3": true,
+        "shuffle_fdr_q_lt_0_05": true,
+        "peak_rayleigh_fdr_q_lt_0_05": true,
+        "split_half_r_ge_0_3": true,
+        "peak_rate_ge_0_05_hz": true,
+        "not_original_top5": true
+      },
+      "passes_all": true,
+      "event_display": {
+        "event_threshold": 21.599107437133746,
+        "n_events": 469,
+        "event_amplitude_p05": 23.663938522338867,
+        "event_amplitude_p95": 183.06582336425774
+      }
+    },
+    {
+      "display_rank": 2,
+      "roi_index": 68,
+      "cell_name": "roi_0068",
+      "mvl": 0.6779679590402137,
+      "pd_deg": 248.69270918020595,
+      "n_valid_bins": 60,
+      "shuffle_p": 0.0004997501249375312,
+      "shuffle_q_bh": 0.0018919111872635111,
+      "rayleigh_peak_r": 0.45051479795255395,
+      "rayleigh_peak_p": 2.2133197168691074e-45,
+      "n_selected_peaks": 480,
+      "peak_threshold": 54.048630447387644,
+      "peak_rate_hz": 0.8163265306116615,
+      "split_half": {
+        "pearson_r": 0.9250546802064552,
+        "n_common_observed_bins": 60,
+        "first_mvl": 0.5915076605475381,
+        "second_mvl": 0.7477956690021476,
+        "first_pd_deg": 243.52753109322106,
+        "second_pd_deg": 250.63528089649554,
+        "abs_delta_pd_deg": 7.107749803274487
+      },
+      "excluded_as_original_top5": false,
+      "rayleigh_peak_q_bh": 3.128158533175005e-44,
+      "passes": {
+        "curated_ps100": true,
+        "mvl_ge_0_3": true,
+        "shuffle_fdr_q_lt_0_05": true,
+        "peak_rayleigh_fdr_q_lt_0_05": true,
+        "split_half_r_ge_0_3": true,
+        "peak_rate_ge_0_05_hz": true,
+        "not_original_top5": true
+      },
+      "passes_all": true,
+      "event_display": {
+        "event_threshold": 54.048630447387644,
+        "n_events": 480,
+        "event_amplitude_p05": 58.96693172454834,
+        "event_amplitude_p95": 458.2696136474609
+      }
+    },
+    {
+      "display_rank": 3,
+      "roi_index": 59,
+      "cell_name": "roi_0059",
+      "mvl": 0.6906051619914514,
+      "pd_deg": 144.59362241074996,
+      "n_valid_bins": 60,
+      "shuffle_p": 0.0004997501249375312,
+      "shuffle_q_bh": 0.0018919111872635111,
+      "rayleigh_peak_r": 0.5926485863800278,
+      "rayleigh_peak_p": 1.8321258077449096e-74,
+      "n_selected_peaks": 437,
+      "peak_threshold": 40.49164196014379,
+      "peak_rate_hz": 0.7431972789110335,
+      "split_half": {
+        "pearson_r": 0.910729812763136,
+        "n_common_observed_bins": 60,
+        "first_mvl": 0.6999309794169645,
+        "second_mvl": 0.6834275500442495,
+        "first_pd_deg": 145.5895000146585,
+        "second_pd_deg": 144.0079660052536,
+        "abs_delta_pd_deg": 1.581534009404919
+      },
+      "excluded_as_original_top5": false,
+      "rayleigh_peak_q_bh": 6.473511187365347e-73,
+      "passes": {
+        "curated_ps100": true,
+        "mvl_ge_0_3": true,
+        "shuffle_fdr_q_lt_0_05": true,
+        "peak_rayleigh_fdr_q_lt_0_05": true,
+        "split_half_r_ge_0_3": true,
+        "peak_rate_ge_0_05_hz": true,
+        "not_original_top5": true
+      },
+      "passes_all": true,
+      "event_display": {
+        "event_threshold": 40.49164196014379,
+        "n_events": 437,
+        "event_amplitude_p05": 42.81010818481445,
+        "event_amplitude_p95": 265.58001708984375
+      }
+    },
+    {
+      "display_rank": 4,
+      "roi_index": 33,
+      "cell_name": "roi_0033",
+      "mvl": 0.6889913604062842,
+      "pd_deg": 186.82568438251437,
+      "n_valid_bins": 60,
+      "shuffle_p": 0.0004997501249375312,
+      "shuffle_q_bh": 0.0018919111872635111,
+      "rayleigh_peak_r": 0.6642793160377415,
+      "rayleigh_peak_p": 1.6181199818148402e-106,
+      "n_selected_peaks": 483,
+      "peak_threshold": 59.15320552825921,
+      "peak_rate_hz": 0.8214285714279844,
+      "split_half": {
+        "pearson_r": 0.907336796066764,
+        "n_common_observed_bins": 60,
+        "first_mvl": 0.7336477340935152,
+        "second_mvl": 0.6538860446364073,
+        "first_pd_deg": 187.0017469460785,
+        "second_pd_deg": 187.49198840593135,
+        "abs_delta_pd_deg": 0.4902414598528537
+      },
+      "excluded_as_original_top5": false,
+      "rayleigh_peak_q_bh": 8.576035903618652e-105,
+      "passes": {
+        "curated_ps100": true,
+        "mvl_ge_0_3": true,
+        "shuffle_fdr_q_lt_0_05": true,
+        "peak_rayleigh_fdr_q_lt_0_05": true,
+        "split_half_r_ge_0_3": true,
+        "peak_rate_ge_0_05_hz": true,
+        "not_original_top5": true
+      },
+      "passes_all": true,
+      "event_display": {
+        "event_threshold": 59.15320552825921,
+        "n_events": 483,
+        "event_amplitude_p05": 65.33310546875,
+        "event_amplitude_p95": 436.3524230957031
+      }
+    },
+    {
+      "display_rank": 5,
+      "roi_index": 90,
+      "cell_name": "roi_0090",
+      "mvl": 0.598658467286187,
+      "pd_deg": 321.61403954152496,
+      "n_valid_bins": 60,
+      "shuffle_p": 0.0004997501249375312,
+      "shuffle_q_bh": 0.0018919111872635111,
+      "rayleigh_peak_r": 0.3694155436806685,
+      "rayleigh_peak_p": 1.2930744944914126e-30,
+      "n_selected_peaks": 487,
+      "peak_threshold": 33.57029430389403,
+      "peak_rate_hz": 0.8282312925164149,
+      "split_half": {
+        "pearson_r": 0.8917257354291478,
+        "n_common_observed_bins": 60,
+        "first_mvl": 0.563523429042257,
+        "second_mvl": 0.6567304538979821,
+        "first_pd_deg": 317.1963756334237,
+        "second_pd_deg": 325.81736092726857,
+        "abs_delta_pd_deg": 8.620985293844853
+      },
+      "excluded_as_original_top5": false,
+      "rayleigh_peak_q_bh": 9.790421172577838e-30,
+      "passes": {
+        "curated_ps100": true,
+        "mvl_ge_0_3": true,
+        "shuffle_fdr_q_lt_0_05": true,
+        "peak_rayleigh_fdr_q_lt_0_05": true,
+        "split_half_r_ge_0_3": true,
+        "peak_rate_ge_0_05_hz": true,
+        "not_original_top5": true
+      },
+      "passes_all": true,
+      "event_display": {
+        "event_threshold": 33.57029430389403,
+        "n_events": 487,
+        "event_amplitude_p05": 35.70840492248535,
+        "event_amplitude_p95": 175.60714416503905
+      }
+    }
+  ],
+  "all_curated_cell_statistics_csv": "fig_hd1_cue_absent_validated_hd_examples_all_curated_cells.csv",
+  "analysis_config": {
+    "angular_bins": 60,
+    "smoothing_sigma_bins": 1.0,
+    "minimum_occupancy_frames": 50,
+    "mvl_threshold": 0.3
+  },
+  "marker_policy": {
+    "selection": "local maximum at or above within-cell 97th percentile; minimum 4-frame separation",
+    "area_pt2": [
+      3.0,
+      90.0
+    ],
+    "normalization": "within-cell selected-event amplitude 5th-95th percentile, square-root compression",
+    "changed_from_source_figure": false
+  },
+  "display_style": {
+    "minimum_font_size_pt": 18,
+    "panel_title_font_size_pt": 20,
+    "figure_title_font_size_pt": 24,
+    "png_dpi": 300,
+    "svg_vector": true
+  },
+  "exclusions": {
+    "original_top5_rois": [
+      34,
+      52,
+      60,
+      71,
+      113
+    ]
+  },
+  "limitations": [
+    "No calibrated pixel-to-centimetre conversion was available, so the configured 3 cm/s gate was not applied.",
+    "HD-cell terminology is operational: it refers to passing all prespecified criteria in this corrected session.",
+    "The five displayed cells come from one session and are examples, not independent population replicates."
+  ],
+  "frozen_source_sha256": {
+    "analysis_session_20260624_194732_e637e774\\03_figure3_hd_foundation\\scripts\\make_hd_candidate_gallery.py": "9536671f0b3e33e94c154b533fe310b7b07a2bbd9597e8fe414ebb75e0b1e830",
+    "analysis_session_20260624_194732_e637e774\\03_figure3_hd_foundation\\scripts\\make_hd_poster_figures.py": "97535942d0618cd2e8d13bd253b797ceb40e467df315ec9b34fbe65b50b8ca7e"
+  }
+}

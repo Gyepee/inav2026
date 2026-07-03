@@ -1,0 +1,111 @@
+{
+  "data_source": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\aligned_datasets\\ROS-2172\\2026-01-27\\scan9FYEJDJ6",
+  "epoch_definitions": {
+    "search_definition": "trial_start_time_s <= t < trigger_time_s",
+    "goal_navigation_definition": "trigger_time_s <= t <= reward_time_s",
+    "n_search_intervals": 45,
+    "n_goal_navigation_intervals": 46
+  },
+  "cells": [
+    {
+      "rank": 1,
+      "roi_index": 20,
+      "cell_name": "neuron_20",
+      "search": {
+        "mvl": 0.4887156812809987,
+        "pd_deg": 124.63553440743708,
+        "n_valid_bins": 51
+      },
+      "goal_navigation": {
+        "mvl": 0.8574874568481593,
+        "pd_deg": 121.65663807133008,
+        "n_valid_bins": 51
+      },
+      "abs_delta_pd_deg": 2.978896336106999
+    },
+    {
+      "rank": 2,
+      "roi_index": 34,
+      "cell_name": "neuron_34",
+      "search": {
+        "mvl": 0.6981046540118053,
+        "pd_deg": 192.66339955255083,
+        "n_valid_bins": 51
+      },
+      "goal_navigation": {
+        "mvl": 0.8706112551426913,
+        "pd_deg": 190.20604251139247,
+        "n_valid_bins": 51
+      },
+      "abs_delta_pd_deg": 2.4573570411583603
+    },
+    {
+      "rank": 3,
+      "roi_index": 57,
+      "cell_name": "neuron_57",
+      "search": {
+        "mvl": 0.588293816256067,
+        "pd_deg": 75.06951024828977,
+        "n_valid_bins": 51
+      },
+      "goal_navigation": {
+        "mvl": 0.6555089006888877,
+        "pd_deg": 78.92408805586314,
+        "n_valid_bins": 51
+      },
+      "abs_delta_pd_deg": 3.854577807573378
+    },
+    {
+      "rank": 4,
+      "roi_index": 53,
+      "cell_name": "neuron_53",
+      "search": {
+        "mvl": 0.6060750113311738,
+        "pd_deg": 189.32862768290994,
+        "n_valid_bins": 51
+      },
+      "goal_navigation": {
+        "mvl": 0.824456278293709,
+        "pd_deg": 188.1848909077098,
+        "n_valid_bins": 51
+      },
+      "abs_delta_pd_deg": 1.143736775200125
+    },
+    {
+      "rank": 5,
+      "roi_index": 62,
+      "cell_name": "neuron_62",
+      "search": {
+        "mvl": 0.6813718405400359,
+        "pd_deg": 57.11218457016464,
+        "n_valid_bins": 51
+      },
+      "goal_navigation": {
+        "mvl": 0.4926815561203788,
+        "pd_deg": 61.186919799531005,
+        "n_valid_bins": 51
+      },
+      "abs_delta_pd_deg": 4.074735229366354
+    }
+  ],
+  "figure_id": "fig_hd3_cue_absent_top5_behavioral_epochs",
+  "generated_at": "2026-06-24T16:38:11",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260624_143135_127dacf2\\03_figure3_hd_foundation\\scripts\\make_hd_poster_figures.py",
+  "analysis_config": {
+    "angular_bins": 60,
+    "smoothing_sigma_bins": 1.0,
+    "minimum_occupancy_frames": 50,
+    "mvl_threshold": 0.3
+  },
+  "display_style": {
+    "minimum_font_size_pt": 18,
+    "panel_title_font_size_pt": 20,
+    "figure_title_font_size_pt": 24,
+    "font_family": "Arial",
+    "axis_linewidth_pt": 1.0,
+    "normal_linewidth_pt": 1.5,
+    "thick_linewidth_pt": 2.5,
+    "background": "white",
+    "grid": false
+  }
+}

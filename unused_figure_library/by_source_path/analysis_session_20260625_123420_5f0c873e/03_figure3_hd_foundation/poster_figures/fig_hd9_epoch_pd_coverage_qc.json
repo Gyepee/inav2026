@@ -1,0 +1,17 @@
+{
+  "data_source": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd4_epoch_cells.csv",
+  "point_unit": "cell-session observation",
+  "n_cell_session_observations": 412,
+  "x_axis": "minimum of search and goal-navigation valid angular bins out of 60",
+  "role_colors": {
+    "learning": "#0072b2",
+    "recall": "#e06c00"
+  },
+  "median_abs_delta_pd_deg": 11.467125317367532,
+  "median_min_valid_bins": 50.0,
+  "n_observations_above_90_deg": 27,
+  "interpretation": "Large search-goal PD differences are shown against epoch angular coverage, helping distinguish true epoch-specific remapping from lower-coverage instability.",
+  "figure_id": "fig_hd9_epoch_pd_coverage_qc",
+  "generated_at": "2026-06-25T20:13:38",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\scripts\\make_hd8_hd9_epoch_qc.py"
+}

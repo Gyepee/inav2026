@@ -1,0 +1,54 @@
+{
+  "data_source": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\aligned_datasets_ps100\\ROS-2172\\2026-01-27\\scan9FYEJDJ6",
+  "scan": "scan9FYEJDJ6",
+  "cells": [
+    {
+      "panel": "left",
+      "mvl": 0.6906051619914514,
+      "n_valid_bins": 60,
+      "n_events": 437,
+      "significance_test": "weighted_rayleigh_framewise_deconvolved_activity_by_head_direction",
+      "rayleigh_r": 0.7282562927305303,
+      "rayleigh_z": 296.59800383046144,
+      "rayleigh_p": 2.165315031062923e-153,
+      "rayleigh_n_eff": 559.2419377481964
+    },
+    {
+      "panel": "right",
+      "mvl": 0.6767197558574539,
+      "n_valid_bins": 60,
+      "n_events": 469,
+      "significance_test": "weighted_rayleigh_framewise_deconvolved_activity_by_head_direction",
+      "rayleigh_r": 0.6298395473464202,
+      "rayleigh_z": 187.49950456895706,
+      "rayleigh_p": 2.894867183433547e-92,
+      "rayleigh_n_eff": 472.65066351106753
+    }
+  ],
+  "figure_id": "fig_hd_qc_cue_absent_ranks05_to10",
+  "generated_at": "2026-06-29T19:19:45",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\scripts\\make_hd_poster_figures.py",
+  "analysis_config": {
+    "angular_bins": 60,
+    "smoothing_sigma_bins": 1.0,
+    "minimum_occupancy_frames": 50,
+    "mvl_threshold": 0.3
+  },
+  "display_style": {
+    "minimum_font_size_pt": 18,
+    "panel_title_font_size_pt": 20,
+    "figure_title_font_size_pt": 24,
+    "font_family": "Arial",
+    "axis_linewidth_pt": 1.5,
+    "normal_linewidth_pt": 2.0,
+    "thick_linewidth_pt": 3.5,
+    "background": "white",
+    "grid": false,
+    "path_linewidth_pt": 0.55,
+    "polar_linewidth_pt": 1.8,
+    "event_marker_size_range_pt2": [
+      3.0,
+      18.0
+    ]
+  }
+}

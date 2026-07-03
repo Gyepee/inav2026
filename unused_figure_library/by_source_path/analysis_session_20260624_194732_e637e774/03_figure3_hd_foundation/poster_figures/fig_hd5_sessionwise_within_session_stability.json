@@ -1,0 +1,253 @@
+{
+  "data_root": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\aligned_datasets_ps100",
+  "candidate_label": "exploratory MVL-selected HD-like candidates",
+  "inclusion": "curated ps100 iscell and full-session occupancy-normalized MVL >= 0.3",
+  "point_unit": "cell-session observation",
+  "session_summary": "median and IQR",
+  "panels": {
+    "temporal_split_half": {
+      "median_of_session_medians_abs_delta_pd_deg": 7.490963961331261,
+      "sessions": [
+        {
+          "scan": "scan9FSABQM4",
+          "subject": "ROS-1938",
+          "date": "2025-01-22",
+          "role": "learning",
+          "goal_port": 3,
+          "n_hd_like_cell_session_observations": 41,
+          "median_abs_delta_pd_deg": 14.861081266748556,
+          "q25_abs_delta_pd_deg": 9.772876315200564,
+          "q75_abs_delta_pd_deg": 17.968243544680206,
+          "minimum_valid_angular_bins": 60,
+          "median_minimum_valid_angular_bins": 60.0
+        },
+        {
+          "scan": "scan9FSAVDQZ",
+          "subject": "ROS-1938",
+          "date": "2025-01-23",
+          "role": "recall",
+          "goal_port": 3,
+          "n_hd_like_cell_session_observations": 40,
+          "median_abs_delta_pd_deg": 5.5503822743088875,
+          "q25_abs_delta_pd_deg": 2.3552472364654453,
+          "q75_abs_delta_pd_deg": 9.606773838993703,
+          "minimum_valid_angular_bins": 60,
+          "median_minimum_valid_angular_bins": 60.0
+        },
+        {
+          "scan": "scan9FY9XM9H",
+          "subject": "ROS-2172",
+          "date": "2026-01-19",
+          "role": "learning",
+          "goal_port": 8,
+          "n_hd_like_cell_session_observations": 49,
+          "median_abs_delta_pd_deg": 10.774836796226056,
+          "q25_abs_delta_pd_deg": 2.735482532066044,
+          "q75_abs_delta_pd_deg": 19.434402987081683,
+          "minimum_valid_angular_bins": 56,
+          "median_minimum_valid_angular_bins": 56.0
+        },
+        {
+          "scan": "scan9FYAG8VR",
+          "subject": "ROS-2172",
+          "date": "2026-01-20",
+          "role": "recall",
+          "goal_port": 8,
+          "n_hd_like_cell_session_observations": 52,
+          "median_abs_delta_pd_deg": 7.712861167245193,
+          "q25_abs_delta_pd_deg": 3.84495588064454,
+          "q75_abs_delta_pd_deg": 13.37836922782843,
+          "minimum_valid_angular_bins": 60,
+          "median_minimum_valid_angular_bins": 60.0
+        },
+        {
+          "scan": "scan9FYDY13E",
+          "subject": "ROS-2172",
+          "date": "2026-01-26",
+          "role": "learning",
+          "goal_port": 1,
+          "n_hd_like_cell_session_observations": 39,
+          "median_abs_delta_pd_deg": 5.763553885058542,
+          "q25_abs_delta_pd_deg": 3.450568437369867,
+          "q75_abs_delta_pd_deg": 9.02394815436844,
+          "minimum_valid_angular_bins": 60,
+          "median_minimum_valid_angular_bins": 60.0
+        },
+        {
+          "scan": "scan9FYEJDJ6",
+          "subject": "ROS-2172",
+          "date": "2026-01-27",
+          "role": "recall",
+          "goal_port": 1,
+          "n_hd_like_cell_session_observations": 57,
+          "median_abs_delta_pd_deg": 7.269066755417327,
+          "q25_abs_delta_pd_deg": 2.496021785454218,
+          "q75_abs_delta_pd_deg": 20.42999751126598,
+          "minimum_valid_angular_bins": 60,
+          "median_minimum_valid_angular_bins": 60.0
+        },
+        {
+          "scan": "scan9FYF7CZS",
+          "subject": "ROS-2172",
+          "date": "2026-01-28",
+          "role": "learning",
+          "goal_port": 3,
+          "n_hd_like_cell_session_observations": 65,
+          "median_abs_delta_pd_deg": 9.479839488447055,
+          "q25_abs_delta_pd_deg": 4.659759547978524,
+          "q75_abs_delta_pd_deg": 20.91622450745436,
+          "minimum_valid_angular_bins": 59,
+          "median_minimum_valid_angular_bins": 59.0
+        },
+        {
+          "scan": "scan9FYFQA0R",
+          "subject": "ROS-2172",
+          "date": "2026-01-29",
+          "role": "recall",
+          "goal_port": 3,
+          "n_hd_like_cell_session_observations": 69,
+          "median_abs_delta_pd_deg": 5.441619114857872,
+          "q25_abs_delta_pd_deg": 3.749036559157787,
+          "q75_abs_delta_pd_deg": 13.656526357913547,
+          "minimum_valid_angular_bins": 59,
+          "median_minimum_valid_angular_bins": 59.0
+        }
+      ]
+    },
+    "behavioral_epoch": {
+      "median_of_session_medians_abs_delta_pd_deg": 9.999397095860061,
+      "sessions": [
+        {
+          "scan": "scan9FSABQM4",
+          "subject": "ROS-1938",
+          "date": "2025-01-22",
+          "role": "learning",
+          "goal_port": 3,
+          "n_hd_like_cell_session_observations": 41,
+          "median_abs_delta_pd_deg": 10.119667295725575,
+          "q25_abs_delta_pd_deg": 4.988282708096193,
+          "q75_abs_delta_pd_deg": 16.506680814307856,
+          "minimum_valid_angular_bins": 52,
+          "median_minimum_valid_angular_bins": 52.0
+        },
+        {
+          "scan": "scan9FSAVDQZ",
+          "subject": "ROS-1938",
+          "date": "2025-01-23",
+          "role": "recall",
+          "goal_port": 3,
+          "n_hd_like_cell_session_observations": 40,
+          "median_abs_delta_pd_deg": 6.323524191078263,
+          "q25_abs_delta_pd_deg": 3.457829971703987,
+          "q75_abs_delta_pd_deg": 11.219437676898025,
+          "minimum_valid_angular_bins": 60,
+          "median_minimum_valid_angular_bins": 60.0
+        },
+        {
+          "scan": "scan9FY9XM9H",
+          "subject": "ROS-2172",
+          "date": "2026-01-19",
+          "role": "learning",
+          "goal_port": 8,
+          "n_hd_like_cell_session_observations": 49,
+          "median_abs_delta_pd_deg": 30.007482204342864,
+          "q25_abs_delta_pd_deg": 11.605952919882952,
+          "q75_abs_delta_pd_deg": 46.14612383828222,
+          "minimum_valid_angular_bins": 38,
+          "median_minimum_valid_angular_bins": 38.0
+        },
+        {
+          "scan": "scan9FYAG8VR",
+          "subject": "ROS-2172",
+          "date": "2026-01-20",
+          "role": "recall",
+          "goal_port": 8,
+          "n_hd_like_cell_session_observations": 52,
+          "median_abs_delta_pd_deg": 7.974875507011404,
+          "q25_abs_delta_pd_deg": 5.198189546629187,
+          "q75_abs_delta_pd_deg": 19.101899186522562,
+          "minimum_valid_angular_bins": 56,
+          "median_minimum_valid_angular_bins": 56.0
+        },
+        {
+          "scan": "scan9FYDY13E",
+          "subject": "ROS-2172",
+          "date": "2026-01-26",
+          "role": "learning",
+          "goal_port": 1,
+          "n_hd_like_cell_session_observations": 39,
+          "median_abs_delta_pd_deg": 9.879126895994546,
+          "q25_abs_delta_pd_deg": 3.8223999864909786,
+          "q75_abs_delta_pd_deg": 14.108673412109425,
+          "minimum_valid_angular_bins": 50,
+          "median_minimum_valid_angular_bins": 50.0
+        },
+        {
+          "scan": "scan9FYEJDJ6",
+          "subject": "ROS-2172",
+          "date": "2026-01-27",
+          "role": "recall",
+          "goal_port": 1,
+          "n_hd_like_cell_session_observations": 57,
+          "median_abs_delta_pd_deg": 8.539548553492665,
+          "q25_abs_delta_pd_deg": 2.7301552320205644,
+          "q75_abs_delta_pd_deg": 19.096322277460843,
+          "minimum_valid_angular_bins": 60,
+          "median_minimum_valid_angular_bins": 60.0
+        },
+        {
+          "scan": "scan9FYF7CZS",
+          "subject": "ROS-2172",
+          "date": "2026-01-28",
+          "role": "learning",
+          "goal_port": 3,
+          "n_hd_like_cell_session_observations": 65,
+          "median_abs_delta_pd_deg": 33.55798146901782,
+          "q25_abs_delta_pd_deg": 7.758932287256158,
+          "q75_abs_delta_pd_deg": 65.57968898202608,
+          "minimum_valid_angular_bins": 36,
+          "median_minimum_valid_angular_bins": 36.0
+        },
+        {
+          "scan": "scan9FYFQA0R",
+          "subject": "ROS-2172",
+          "date": "2026-01-29",
+          "role": "recall",
+          "goal_port": 3,
+          "n_hd_like_cell_session_observations": 69,
+          "median_abs_delta_pd_deg": 18.034559394092923,
+          "q25_abs_delta_pd_deg": 7.29084530464587,
+          "q75_abs_delta_pd_deg": 68.06086458800377,
+          "minimum_valid_angular_bins": 38,
+          "median_minimum_valid_angular_bins": 38.0
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "No calibrated locomotion-speed gate",
+    "No Rayleigh or circular time-shift shuffle criterion",
+    "Cells nested within sessions and subjects",
+    "Unbalanced task-role and goal-port design"
+  ],
+  "figure_id": "fig_hd5_sessionwise_within_session_stability",
+  "generated_at": "2026-06-24T21:08:26",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260624_194732_e637e774\\03_figure3_hd_foundation\\scripts\\make_hd_poster_figures.py",
+  "analysis_config": {
+    "angular_bins": 60,
+    "smoothing_sigma_bins": 1.0,
+    "minimum_occupancy_frames": 50,
+    "mvl_threshold": 0.3
+  },
+  "display_style": {
+    "minimum_font_size_pt": 18,
+    "panel_title_font_size_pt": 20,
+    "figure_title_font_size_pt": 24,
+    "font_family": "Arial",
+    "axis_linewidth_pt": 1.0,
+    "normal_linewidth_pt": 1.5,
+    "thick_linewidth_pt": 2.5,
+    "background": "white",
+    "grid": false
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "data_source": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\aligned_datasets\\ROS-2172\\2026-01-27\\scan9FYEJDJ6",
+  "scan": "scan9FYEJDJ6",
+  "cells": [
+    {
+      "rank": 5,
+      "roi_index": 62,
+      "cell_name": "neuron_62",
+      "mvl": 0.6800916611009766,
+      "pd_deg": 59.52397809411334,
+      "n_valid_bins": 60,
+      "event_threshold": 38.78022006988521,
+      "n_events": 228,
+      "event_amplitude_p05": 41.937517929077146,
+      "event_amplitude_p95": 320.1621475219726
+    },
+    {
+      "rank": 6,
+      "roi_index": 72,
+      "cell_name": "neuron_72",
+      "mvl": 0.6779912504685786,
+      "pd_deg": 55.3796473760592,
+      "n_valid_bins": 60,
+      "event_threshold": 42.76369987487776,
+      "n_events": 220,
+      "event_amplitude_p05": 45.36182880401611,
+      "event_amplitude_p95": 319.360969543457
+    },
+    {
+      "rank": 7,
+      "roi_index": 61,
+      "cell_name": "neuron_61",
+      "mvl": 0.6777989868340513,
+      "pd_deg": 144.48815507037673,
+      "n_valid_bins": 60,
+      "event_threshold": 40.56102195739735,
+      "n_events": 219,
+      "event_amplitude_p05": 44.246707153320315,
+      "event_amplitude_p95": 237.90340270996091
+    },
+    {
+      "rank": 8,
+      "roi_index": 114,
+      "cell_name": "neuron_114",
+      "mvl": 0.675118299941434,
+      "pd_deg": 157.87443917471603,
+      "n_valid_bins": 60,
+      "event_threshold": 56.28468315124503,
+      "n_events": 245,
+      "event_amplitude_p05": 59.67778396606445,
+      "event_amplitude_p95": 279.3315124511719
+    },
+    {
+      "rank": 9,
+      "roi_index": 56,
+      "cell_name": "neuron_56",
+      "mvl": 0.637201172238887,
+      "pd_deg": 47.08844797068609,
+      "n_valid_bins": 60,
+      "event_threshold": 21.695334320068355,
+      "n_events": 251,
+      "event_amplitude_p05": 23.355979919433594,
+      "event_amplitude_p95": 168.7171859741211
+    },
+    {
+      "rank": 10,
+      "roi_index": 36,
+      "cell_name": "neuron_36",
+      "mvl": 0.6126975732115398,
+      "pd_deg": 87.67739398355253,
+      "n_valid_bins": 60,
+      "event_threshold": 25.65729076385474,
+      "n_events": 238,
+      "event_amplitude_p05": 27.07124900817871,
+      "event_amplitude_p95": 151.4178665161132
+    }
+  ],
+  "figure_id": "fig_hd_qc_cue_absent_ranks05_to10",
+  "generated_at": "2026-06-24T16:38:25",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260624_143135_127dacf2\\03_figure3_hd_foundation\\scripts\\make_hd_poster_figures.py",
+  "analysis_config": {
+    "angular_bins": 60,
+    "smoothing_sigma_bins": 1.0,
+    "minimum_occupancy_frames": 50,
+    "mvl_threshold": 0.3
+  },
+  "display_style": {
+    "minimum_font_size_pt": 18,
+    "panel_title_font_size_pt": 20,
+    "figure_title_font_size_pt": 24,
+    "font_family": "Arial",
+    "axis_linewidth_pt": 1.0,
+    "normal_linewidth_pt": 1.5,
+    "thick_linewidth_pt": 2.5,
+    "background": "white",
+    "grid": false
+  }
+}

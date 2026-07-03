@@ -1,0 +1,62 @@
+{
+  "figure_id": "fig_b1a_learning_preference",
+  "generated_by": "/home/jisooj/Workspace/iNAV_2026_poster/figures_post_debug_20260624_130119/scripts/make_fig_b1a_learning.py",
+  "generated_at": "2026-06-24T13:40:42",
+  "data_source": "/home/jisooj/Workspace/iNAV_2026_poster/aligned_datasets",
+  "role": "learning",
+  "stats": {
+    "n_sessions": 6,
+    "mean_pct_at_goal": 90.66345182587109,
+    "sem_pct_at_goal": 4.350928334995289,
+    "sessions": [
+      {
+        "scan": "scan9FS66FGT",
+        "subj": "ROS-1938",
+        "date": "2025-01-15",
+        "goal": 5,
+        "n_visits": 291,
+        "pct_goal": 94.15807560137456
+      },
+      {
+        "scan": "scan9FSABQM4",
+        "subj": "ROS-1938",
+        "date": "2025-01-22",
+        "goal": 3,
+        "n_visits": 150,
+        "pct_goal": 98.0
+      },
+      {
+        "scan": "scan9FSEFUQ4",
+        "subj": "ROS-1938",
+        "date": "2025-01-29",
+        "goal": 2,
+        "n_visits": 193,
+        "pct_goal": 99.48186528497409
+      },
+      {
+        "scan": "scan9FY9XM9H",
+        "subj": "ROS-2172",
+        "date": "2026-01-19",
+        "goal": 8,
+        "n_visits": 355,
+        "pct_goal": 73.23943661971832
+      },
+      {
+        "scan": "scan9FYDY13E",
+        "subj": "ROS-2172",
+        "date": "2026-01-26",
+        "goal": 1,
+        "n_visits": 182,
+        "pct_goal": 81.86813186813187
+      },
+      {
+        "scan": "scan9FYF7CZS",
+        "subj": "ROS-2172",
+        "date": "2026-01-28",
+        "goal": 3,
+        "n_visits": 253,
+        "pct_goal": 97.23320158102767
+      }
+    ]
+  }
+}

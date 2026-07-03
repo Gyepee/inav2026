@@ -1,0 +1,96 @@
+{
+  "data_source": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\aligned_datasets\\ROS-2172\\2026-01-27\\scan9FYEJDJ6",
+  "split_midpoint_s": 298.05949999999996,
+  "cells": [
+    {
+      "rank": 1,
+      "roi_index": 20,
+      "cell_name": "neuron_20",
+      "first": {
+        "mvl": 0.7373667803273863,
+        "pd_deg": 124.43147546049299
+      },
+      "second": {
+        "mvl": 0.7983076749007813,
+        "pd_deg": 115.99569173473067
+      },
+      "abs_delta_pd_deg": 8.43578372576232
+    },
+    {
+      "rank": 2,
+      "roi_index": 34,
+      "cell_name": "neuron_34",
+      "first": {
+        "mvl": 0.7880626574059921,
+        "pd_deg": 186.5276658035422
+      },
+      "second": {
+        "mvl": 0.7728244171983168,
+        "pd_deg": 192.1080255994978
+      },
+      "abs_delta_pd_deg": 5.580359795955616
+    },
+    {
+      "rank": 3,
+      "roi_index": 57,
+      "cell_name": "neuron_57",
+      "first": {
+        "mvl": 0.6218790863633695,
+        "pd_deg": 70.16829353842756
+      },
+      "second": {
+        "mvl": 0.7401918550152815,
+        "pd_deg": 81.03410141881464
+      },
+      "abs_delta_pd_deg": 10.86580788038708
+    },
+    {
+      "rank": 4,
+      "roi_index": 53,
+      "cell_name": "neuron_53",
+      "first": {
+        "mvl": 0.6936567124685803,
+        "pd_deg": 183.93237708636997
+      },
+      "second": {
+        "mvl": 0.7195866493496332,
+        "pd_deg": 186.69691596363393
+      },
+      "abs_delta_pd_deg": 2.764538877263959
+    },
+    {
+      "rank": 5,
+      "roi_index": 62,
+      "cell_name": "neuron_62",
+      "first": {
+        "mvl": 0.6750747813681058,
+        "pd_deg": 57.24570718268818
+      },
+      "second": {
+        "mvl": 0.6223737327537566,
+        "pd_deg": 63.38016581735555
+      },
+      "abs_delta_pd_deg": 6.134458634667368
+    }
+  ],
+  "figure_id": "fig_hd2_cue_absent_top5_split_half",
+  "generated_at": "2026-06-24T16:38:10",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260624_143135_127dacf2\\03_figure3_hd_foundation\\scripts\\make_hd_poster_figures.py",
+  "analysis_config": {
+    "angular_bins": 60,
+    "smoothing_sigma_bins": 1.0,
+    "minimum_occupancy_frames": 50,
+    "mvl_threshold": 0.3
+  },
+  "display_style": {
+    "minimum_font_size_pt": 18,
+    "panel_title_font_size_pt": 20,
+    "figure_title_font_size_pt": 24,
+    "font_family": "Arial",
+    "axis_linewidth_pt": 1.0,
+    "normal_linewidth_pt": 1.5,
+    "thick_linewidth_pt": 2.5,
+    "background": "white",
+    "grid": false
+  }
+}

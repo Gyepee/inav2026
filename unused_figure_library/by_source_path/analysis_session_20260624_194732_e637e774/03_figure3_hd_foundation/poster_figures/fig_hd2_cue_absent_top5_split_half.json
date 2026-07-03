@@ -1,0 +1,96 @@
+{
+  "data_source": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\aligned_datasets_ps100\\ROS-2172\\2026-01-27\\scan9FYEJDJ6",
+  "split_midpoint_s": 298.05949999999996,
+  "cells": [
+    {
+      "rank": 1,
+      "roi_index": 34,
+      "cell_name": "roi_0034",
+      "first": {
+        "mvl": 0.7887073311698778,
+        "pd_deg": 186.7973437679426
+      },
+      "second": {
+        "mvl": 0.7781659063551347,
+        "pd_deg": 187.8614100454485
+      },
+      "abs_delta_pd_deg": 1.0640662775059013
+    },
+    {
+      "rank": 2,
+      "roi_index": 52,
+      "cell_name": "roi_0052",
+      "first": {
+        "mvl": 0.6974673599619061,
+        "pd_deg": 183.77321001159922
+      },
+      "second": {
+        "mvl": 0.7050101960858965,
+        "pd_deg": 185.38933248363873
+      },
+      "abs_delta_pd_deg": 1.6161224720395069
+    },
+    {
+      "rank": 3,
+      "roi_index": 113,
+      "cell_name": "roi_0113",
+      "first": {
+        "mvl": 0.7012677049973688,
+        "pd_deg": 158.6453794479129
+      },
+      "second": {
+        "mvl": 0.6986276138353938,
+        "pd_deg": 163.45238761936452
+      },
+      "abs_delta_pd_deg": 4.807008171451628
+    },
+    {
+      "rank": 4,
+      "roi_index": 71,
+      "cell_name": "roi_0071",
+      "first": {
+        "mvl": 0.7554952371048891,
+        "pd_deg": 61.63593873269493
+      },
+      "second": {
+        "mvl": 0.6256201976151541,
+        "pd_deg": 62.83218399647861
+      },
+      "abs_delta_pd_deg": 1.1962452637836805
+    },
+    {
+      "rank": 5,
+      "roi_index": 60,
+      "cell_name": "roi_0060",
+      "first": {
+        "mvl": 0.7542153148594043,
+        "pd_deg": 63.07383431328647
+      },
+      "second": {
+        "mvl": 0.6384619717448331,
+        "pd_deg": 65.5698560987407
+      },
+      "abs_delta_pd_deg": 2.496021785454218
+    }
+  ],
+  "figure_id": "fig_hd2_cue_absent_top5_split_half",
+  "generated_at": "2026-06-24T21:08:13",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260624_194732_e637e774\\03_figure3_hd_foundation\\scripts\\make_hd_poster_figures.py",
+  "analysis_config": {
+    "angular_bins": 60,
+    "smoothing_sigma_bins": 1.0,
+    "minimum_occupancy_frames": 50,
+    "mvl_threshold": 0.3
+  },
+  "display_style": {
+    "minimum_font_size_pt": 18,
+    "panel_title_font_size_pt": 20,
+    "figure_title_font_size_pt": 24,
+    "font_family": "Arial",
+    "axis_linewidth_pt": 1.0,
+    "normal_linewidth_pt": 1.5,
+    "thick_linewidth_pt": 2.5,
+    "background": "white",
+    "grid": false
+  }
+}

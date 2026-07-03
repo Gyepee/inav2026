@@ -1,0 +1,178 @@
+﻿[
+    {
+        "figure":  "Figure 1",
+        "panel":  "panel_a_example_hd_cells",
+        "label":  "Figure 1a example HD cells",
+        "source_relative":  "analysis_session_20260624_194732_e637e774\\03_figure3_hd_foundation\\poster_figures\\fig_hd_qc_cue_absent_ranks05_to10.json",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_a_example_hd_cells\\fig_hd_qc_cue_absent_ranks05_to10.json",
+        "bytes":  3030
+    },
+    {
+        "figure":  "Figure 1",
+        "panel":  "panel_a_example_hd_cells",
+        "label":  "Figure 1a example HD cells",
+        "source_relative":  "analysis_session_20260624_194732_e637e774\\03_figure3_hd_foundation\\poster_figures\\fig_hd_qc_cue_absent_ranks05_to10.md",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_a_example_hd_cells\\fig_hd_qc_cue_absent_ranks05_to10.md",
+        "bytes":  411
+    },
+    {
+        "figure":  "Figure 1",
+        "panel":  "panel_a_example_hd_cells",
+        "label":  "Figure 1a example HD cells",
+        "source_relative":  "analysis_session_20260624_194732_e637e774\\03_figure3_hd_foundation\\poster_figures\\fig_hd_qc_cue_absent_ranks05_to10.png",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_a_example_hd_cells\\fig_hd_qc_cue_absent_ranks05_to10.png",
+        "bytes":  4292356
+    },
+    {
+        "figure":  "Figure 1",
+        "panel":  "panel_a_example_hd_cells",
+        "label":  "Figure 1a example HD cells",
+        "source_relative":  "analysis_session_20260624_194732_e637e774\\03_figure3_hd_foundation\\poster_figures\\fig_hd_qc_cue_absent_ranks05_to10.svg",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_a_example_hd_cells\\fig_hd_qc_cue_absent_ranks05_to10.svg",
+        "bytes":  4509682
+    },
+    {
+        "figure":  "Figure 1",
+        "panel":  "panel_b_matched_footprint_contours",
+        "label":  "Figure 1b matched footprint contours",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\footprint_maps\\lr_hd_footprints_ros2172_goal3.json",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_b_matched_footprint_contours\\lr_hd_footprints_ros2172_goal3.json",
+        "bytes":  23424
+    },
+    {
+        "figure":  "Figure 1",
+        "panel":  "panel_b_matched_footprint_contours",
+        "label":  "Figure 1b matched footprint contours",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\footprint_maps\\lr_hd_footprints_ros2172_goal3.md",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_b_matched_footprint_contours\\lr_hd_footprints_ros2172_goal3.md",
+        "bytes":  415
+    },
+    {
+        "figure":  "Figure 1",
+        "panel":  "panel_b_matched_footprint_contours",
+        "label":  "Figure 1b matched footprint contours",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\footprint_maps\\lr_hd_footprints_ros2172_goal3.png",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_b_matched_footprint_contours\\lr_hd_footprints_ros2172_goal3.png",
+        "bytes":  682468
+    },
+    {
+        "figure":  "Figure 1",
+        "panel":  "panel_b_matched_footprint_contours",
+        "label":  "Figure 1b matched footprint contours",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\footprint_maps\\lr_hd_footprints_ros2172_goal3.svg",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_b_matched_footprint_contours\\lr_hd_footprints_ros2172_goal3.svg",
+        "bytes":  456820
+    },
+    {
+        "figure":  "Figure 1",
+        "panel":  "support_between_session_pd_stability",
+        "label":  "Supporting between-session PD stability",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd13_between_session_stability_summary.json",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\support_between_session_pd_stability\\fig_hd13_between_session_stability_summary.json",
+        "bytes":  9483
+    },
+    {
+        "figure":  "Figure 1",
+        "panel":  "support_between_session_pd_stability",
+        "label":  "Supporting between-session PD stability",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd13_between_session_stability_summary.md",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\support_between_session_pd_stability\\fig_hd13_between_session_stability_summary.md",
+        "bytes":  372
+    },
+    {
+        "figure":  "Figure 1",
+        "panel":  "support_between_session_pd_stability",
+        "label":  "Supporting between-session PD stability",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd13_between_session_stability_summary.png",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\support_between_session_pd_stability\\fig_hd13_between_session_stability_summary.png",
+        "bytes":  319032
+    },
+    {
+        "figure":  "Figure 1",
+        "panel":  "support_between_session_pd_stability",
+        "label":  "Supporting between-session PD stability",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd13_between_session_stability_summary.svg",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\support_between_session_pd_stability\\fig_hd13_between_session_stability_summary.svg",
+        "bytes":  90097
+    },
+    {
+        "figure":  "Figure 1",
+        "panel":  "support_between_session_pd_stability",
+        "label":  "Supporting between-session PD stability",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd13_between_session_stability_summary_cells.csv",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\support_between_session_pd_stability\\fig_hd13_between_session_stability_summary_cells.csv",
+        "bytes":  30865
+    },
+    {
+        "figure":  "Figure 1",
+        "panel":  "support_between_session_mvl_stability",
+        "label":  "Supporting between-session MVL stability",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd14_between_session_mvl_stability_summary.json",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\support_between_session_mvl_stability\\fig_hd14_between_session_mvl_stability_summary.json",
+        "bytes":  9426
+    },
+    {
+        "figure":  "Figure 1",
+        "panel":  "support_between_session_mvl_stability",
+        "label":  "Supporting between-session MVL stability",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd14_between_session_mvl_stability_summary.md",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\support_between_session_mvl_stability\\fig_hd14_between_session_mvl_stability_summary.md",
+        "bytes":  264
+    },
+    {
+        "figure":  "Figure 1",
+        "panel":  "support_between_session_mvl_stability",
+        "label":  "Supporting between-session MVL stability",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd14_between_session_mvl_stability_summary.png",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\support_between_session_mvl_stability\\fig_hd14_between_session_mvl_stability_summary.png",
+        "bytes":  341160
+    },
+    {
+        "figure":  "Figure 1",
+        "panel":  "support_between_session_mvl_stability",
+        "label":  "Supporting between-session MVL stability",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd14_between_session_mvl_stability_summary.svg",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\support_between_session_mvl_stability\\fig_hd14_between_session_mvl_stability_summary.svg",
+        "bytes":  88913
+    },
+    {
+        "figure":  "Figure 1",
+        "panel":  "support_between_session_mvl_stability",
+        "label":  "Supporting between-session MVL stability",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd14_between_session_mvl_stability_summary_cells.csv",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\support_between_session_mvl_stability\\fig_hd14_between_session_mvl_stability_summary_cells.csv",
+        "bytes":  33099
+    },
+    {
+        "figure":  "Figure 1",
+        "panel":  "support_tuning_scatter_pv",
+        "label":  "Supporting tuning scatter PV panel",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\fig_f5_4_three_row_tuning_scatter_pv_panel_top_min_mvl.json",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\support_tuning_scatter_pv\\fig_f5_4_three_row_tuning_scatter_pv_panel_top_min_mvl.json",
+        "bytes":  8975
+    },
+    {
+        "figure":  "Figure 1",
+        "panel":  "support_tuning_scatter_pv",
+        "label":  "Supporting tuning scatter PV panel",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\fig_f5_4_three_row_tuning_scatter_pv_panel_top_min_mvl.md",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\support_tuning_scatter_pv\\fig_f5_4_three_row_tuning_scatter_pv_panel_top_min_mvl.md",
+        "bytes":  234
+    },
+    {
+        "figure":  "Figure 1",
+        "panel":  "support_tuning_scatter_pv",
+        "label":  "Supporting tuning scatter PV panel",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\fig_f5_4_three_row_tuning_scatter_pv_panel_top_min_mvl.png",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\support_tuning_scatter_pv\\fig_f5_4_three_row_tuning_scatter_pv_panel_top_min_mvl.png",
+        "bytes":  1674186
+    },
+    {
+        "figure":  "Figure 1",
+        "panel":  "support_tuning_scatter_pv",
+        "label":  "Supporting tuning scatter PV panel",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\fig_f5_4_three_row_tuning_scatter_pv_panel_top_min_mvl.svg",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\support_tuning_scatter_pv\\fig_f5_4_three_row_tuning_scatter_pv_panel_top_min_mvl.svg",
+        "bytes":  262225
+    }
+]

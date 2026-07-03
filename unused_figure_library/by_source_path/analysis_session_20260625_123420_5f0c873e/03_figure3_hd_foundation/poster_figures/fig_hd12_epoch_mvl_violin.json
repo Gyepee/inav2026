@@ -1,0 +1,28 @@
+{
+  "figure_id": "fig_hd12_epoch_mvl_violin",
+  "generated_at": "2026-06-25T20:25:56",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\scripts\\make_hd12_epoch_mvl_violin.py",
+  "data_source": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd4_epoch_cells.csv",
+  "point_unit": "cell-session observation; paired within observation and nested within sessions/subjects",
+  "n_cell_session_observations": 412,
+  "search_mvl": {
+    "median": 0.4339950691162173,
+    "q25": 0.349015975105533,
+    "q75": 0.561633923749422
+  },
+  "goal_navigation_mvl": {
+    "median": 0.5095584818865109,
+    "q25": 0.39693969295394016,
+    "q75": 0.6729192556322634
+  },
+  "paired_delta_goal_minus_search_mvl": {
+    "median": 0.0680888632332608,
+    "mean": 0.0718310751531965,
+    "q25": -0.024913261168930695,
+    "q75": 0.19286479008952606,
+    "n_goal_higher": 289,
+    "fraction_goal_higher": 0.7014563106796117,
+    "paired_sign_flip_p_value_mean_delta": 4.999750012499375e-05
+  },
+  "display_note": "The p-value treats cell-session observations as paired but does not model nesting; use as descriptive QC, not the final inferential test."
+}

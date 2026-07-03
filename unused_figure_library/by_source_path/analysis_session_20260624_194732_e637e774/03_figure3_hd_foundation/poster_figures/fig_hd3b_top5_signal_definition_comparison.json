@@ -1,0 +1,165 @@
+{
+  "data_source": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\aligned_datasets_ps100\\ROS-2172\\2026-01-27\\scan9FYEJDJ6",
+  "scan": "scan9FYEJDJ6",
+  "event_selection": {
+    "quantile": 0.97,
+    "minimum_separation_frames": 4
+  },
+  "cells": [
+    {
+      "rank": 1,
+      "roi_index": 34,
+      "cell_name": "roi_0034",
+      "peak_threshold": 95.31328895568821,
+      "n_selected_peaks": 403,
+      "modes": {
+        "Continuous amplitude": {
+          "description": "All nonnegative deconvolved-activity frames",
+          "mvl": 0.7830437666970338,
+          "pd_deg": 187.3290458571853,
+          "n_valid_bins": 60
+        },
+        "Peak amplitude": {
+          "description": "Only selected local peaks retain their amplitude",
+          "mvl": 0.8971694557233929,
+          "pd_deg": 184.79974678850363,
+          "n_valid_bins": 60
+        },
+        "Peak occurrence": {
+          "description": "Selected local peaks are coded as 1",
+          "mvl": 0.8528700054220699,
+          "pd_deg": 186.04630456944935,
+          "n_valid_bins": 60
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "roi_index": 52,
+      "cell_name": "roi_0052",
+      "peak_threshold": 80.04871154785141,
+      "n_selected_peaks": 413,
+      "modes": {
+        "Continuous amplitude": {
+          "description": "All nonnegative deconvolved-activity frames",
+          "mvl": 0.7066899153220778,
+          "pd_deg": 184.4765652104057,
+          "n_valid_bins": 60
+        },
+        "Peak amplitude": {
+          "description": "Only selected local peaks retain their amplitude",
+          "mvl": 0.7739146956922297,
+          "pd_deg": 183.51430883582157,
+          "n_valid_bins": 60
+        },
+        "Peak occurrence": {
+          "description": "Selected local peaks are coded as 1",
+          "mvl": 0.6598464472593192,
+          "pd_deg": 185.30876489919942,
+          "n_valid_bins": 60
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "roi_index": 113,
+      "cell_name": "roi_0113",
+      "peak_threshold": 57.80291057586661,
+      "n_selected_peaks": 462,
+      "modes": {
+        "Continuous amplitude": {
+          "description": "All nonnegative deconvolved-activity frames",
+          "mvl": 0.6980444512105751,
+          "pd_deg": 160.3931994591578,
+          "n_valid_bins": 60
+        },
+        "Peak amplitude": {
+          "description": "Only selected local peaks retain their amplitude",
+          "mvl": 0.7589561161866014,
+          "pd_deg": 159.25045136779454,
+          "n_valid_bins": 60
+        },
+        "Peak occurrence": {
+          "description": "Selected local peaks are coded as 1",
+          "mvl": 0.6613011309333318,
+          "pd_deg": 159.2982883274311,
+          "n_valid_bins": 60
+        }
+      }
+    },
+    {
+      "rank": 4,
+      "roi_index": 71,
+      "cell_name": "roi_0071",
+      "peak_threshold": 47.8987380218505,
+      "n_selected_peaks": 427,
+      "modes": {
+        "Continuous amplitude": {
+          "description": "All nonnegative deconvolved-activity frames",
+          "mvl": 0.6925979403957107,
+          "pd_deg": 62.204028241804195,
+          "n_valid_bins": 60
+        },
+        "Peak amplitude": {
+          "description": "Only selected local peaks retain their amplitude",
+          "mvl": 0.6780539591917129,
+          "pd_deg": 62.48792199866008,
+          "n_valid_bins": 60
+        },
+        "Peak occurrence": {
+          "description": "Selected local peaks are coded as 1",
+          "mvl": 0.4465238401324994,
+          "pd_deg": 60.8406400374649,
+          "n_valid_bins": 60
+        }
+      }
+    },
+    {
+      "rank": 5,
+      "roi_index": 60,
+      "cell_name": "roi_0060",
+      "peak_threshold": 39.823203277587815,
+      "n_selected_peaks": 428,
+      "modes": {
+        "Continuous amplitude": {
+          "description": "All nonnegative deconvolved-activity frames",
+          "mvl": 0.6920776004848906,
+          "pd_deg": 64.24265356641912,
+          "n_valid_bins": 60
+        },
+        "Peak amplitude": {
+          "description": "Only selected local peaks retain their amplitude",
+          "mvl": 0.6872565034601477,
+          "pd_deg": 64.85650617794558,
+          "n_valid_bins": 60
+        },
+        "Peak occurrence": {
+          "description": "Selected local peaks are coded as 1",
+          "mvl": 0.4486059839052961,
+          "pd_deg": 64.99481636285414,
+          "n_valid_bins": 60
+        }
+      }
+    }
+  ],
+  "figure_id": "fig_hd3b_top5_signal_definition_comparison",
+  "generated_at": "2026-06-24T21:08:17",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260624_194732_e637e774\\03_figure3_hd_foundation\\scripts\\make_hd_poster_figures.py",
+  "analysis_config": {
+    "angular_bins": 60,
+    "smoothing_sigma_bins": 1.0,
+    "minimum_occupancy_frames": 50,
+    "mvl_threshold": 0.3
+  },
+  "display_style": {
+    "minimum_font_size_pt": 18,
+    "panel_title_font_size_pt": 20,
+    "figure_title_font_size_pt": 24,
+    "font_family": "Arial",
+    "axis_linewidth_pt": 1.0,
+    "normal_linewidth_pt": 1.5,
+    "thick_linewidth_pt": 2.5,
+    "background": "white",
+    "grid": false
+  }
+}

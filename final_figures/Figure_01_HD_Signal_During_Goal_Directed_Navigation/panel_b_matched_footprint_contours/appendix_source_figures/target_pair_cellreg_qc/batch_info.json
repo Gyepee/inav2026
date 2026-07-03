@@ -1,0 +1,23 @@
+{
+  "batch_label": "ROS-2172__scan9FYF7CZS+scan9FYFQA0R__lr",
+  "pair_type": "lr",
+  "pair_notes": "",
+  "created": "2026-04-13T16:30:18.240078",
+  "n_sessions": 2,
+  "sessions": [
+    {
+      "tag": "01",
+      "session_id": "sess9FYF7CZS",
+      "scan_id": "scan9FYF7CZS",
+      "subject": "ROS-2172"
+    },
+    {
+      "tag": "02",
+      "session_id": "sess9FYFQA0R",
+      "scan_id": "scan9FYFQA0R",
+      "subject": "ROS-2172"
+    }
+  ],
+  "cellreg_output_dir": "cellreg_output/",
+  "usage_note": "footprints/ 폴더를 CellReg GUI에서 선택. CellReg 결과는 cellreg_output/ 에 저장. suite2p_meta/cell_idx__NN__scanID.npy: cell_idx[k] = suite2p ROI index (CellReg output은 1-indexed → 사용 시 -1)."
+}

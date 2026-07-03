@@ -1,0 +1,27 @@
+{
+  "data_source": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\aligned_datasets\\ROS-2172\\2026-01-27\\scan9FYEJDJ6",
+  "example_scan": "scan9FYEJDJ6",
+  "example_roi_index": 20,
+  "example_cell_name": "neuron_20",
+  "signal_source": "neural.h5/spike_rate (deconvolved calcium-activity amplitude)",
+  "event_quantile": 0.97,
+  "event_threshold": 74.01445632934566,
+  "minimum_separation_frames": 4,
+  "n_selected_events": 174,
+  "marker_area_pt2": [
+    3.0,
+    90.0
+  ],
+  "amplitude_normalization_quantiles": [
+    0.05,
+    0.95
+  ],
+  "amplitude_p05": 76.52582473754883,
+  "amplitude_p95": 382.5695617675781,
+  "size_gamma": 0.5,
+  "marker_outline": false,
+  "head_direction_legend": "cyclic color wheel; 0 degrees at top; clockwise positive",
+  "figure_id": "fig_hd0_inferred_event_marker_explanation",
+  "generated_at": "2026-06-24T16:41:14",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260624_143135_127dacf2\\03_figure3_hd_foundation\\scripts\\make_hd_method_explanations.py"
+}

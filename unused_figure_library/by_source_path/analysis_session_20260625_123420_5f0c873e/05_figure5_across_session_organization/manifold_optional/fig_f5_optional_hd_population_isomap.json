@@ -1,0 +1,123 @@
+{
+  "reference_notebook": "C:\\Users\\mini2\\Documents\\gRSC_Navigator\\5_analysis\\manifold\\archive\\ManifoldSweeper.ipynb",
+  "data_root": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\aligned_datasets_ps100",
+  "signal": "continuous deconvolved calcium-activity amplitude",
+  "cell_inclusion": "curated CellReg matches with occupancy-normalized MVL >= 0.3 in both sessions",
+  "config": {
+    "sigma_s": 0.1,
+    "bin_s": 0.12,
+    "zscore": "standard",
+    "rectify": true,
+    "keep_method": "population_norm_quantile",
+    "keep_quantile": 0.6,
+    "n_neighbors_main": 20,
+    "neighbor_sweep": [
+      8,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40
+    ],
+    "max_points": 600,
+    "n_circular_shift_shuffles": 200,
+    "random_seed": 20260624
+  },
+  "results": [
+    {
+      "case": "Coherent-rotation pair",
+      "subject": "ROS-1938",
+      "role": "Cue-guided learning",
+      "scan": "scan9FSABQM4",
+      "n_cells": 18,
+      "component_fraction": 1.0,
+      "mae_deg": 40.5481577503789,
+      "resultant_R": 0.6743393619983599,
+      "used_flip": true,
+      "radial_cv": 0.41411634192303776,
+      "shuffle_p": 0.004975124378109453,
+      "null_R_q95": 0.11783506063008424,
+      "preprocessing": {
+        "dt": 0.026949999999999363,
+        "frames_per_bin": 4,
+        "n_bins_before_keep": 4991,
+        "n_bins_above_norm_quantile": 1996,
+        "n_points": 600
+      }
+    },
+    {
+      "case": "Coherent-rotation pair",
+      "subject": "ROS-1938",
+      "role": "Cue-absent recall",
+      "scan": "scan9FSAVDQZ",
+      "n_cells": 18,
+      "component_fraction": 1.0,
+      "mae_deg": 24.471078215490152,
+      "resultant_R": 0.8663132434285347,
+      "used_flip": false,
+      "radial_cv": 0.3553284782612049,
+      "shuffle_p": 0.004975124378109453,
+      "null_R_q95": 0.1431159125561531,
+      "preprocessing": {
+        "dt": 0.026949999999999363,
+        "frames_per_bin": 4,
+        "n_bins_before_keep": 4693,
+        "n_bins_above_norm_quantile": 1877,
+        "n_points": 600
+      }
+    },
+    {
+      "case": "Stable-alignment pair",
+      "subject": "ROS-2172",
+      "role": "Cue-guided learning",
+      "scan": "scan9FYF7CZS",
+      "n_cells": 35,
+      "component_fraction": 1.0,
+      "mae_deg": 28.809552439954505,
+      "resultant_R": 0.8163631027709571,
+      "used_flip": true,
+      "radial_cv": 0.31966015401918374,
+      "shuffle_p": 0.004975124378109453,
+      "null_R_q95": 0.1311819117847779,
+      "preprocessing": {
+        "dt": 0.02804999999989377,
+        "frames_per_bin": 4,
+        "n_bins_before_keep": 5131,
+        "n_bins_above_norm_quantile": 2052,
+        "n_points": 600
+      }
+    },
+    {
+      "case": "Stable-alignment pair",
+      "subject": "ROS-2172",
+      "role": "Cue-absent recall",
+      "scan": "scan9FYFQA0R",
+      "n_cells": 35,
+      "component_fraction": 1.0,
+      "mae_deg": 27.61142033717328,
+      "resultant_R": 0.8282394840656202,
+      "used_flip": true,
+      "radial_cv": 0.37224768136310304,
+      "shuffle_p": 0.004975124378109453,
+      "null_R_q95": 0.1128300399563593,
+      "preprocessing": {
+        "dt": 0.02804999999989377,
+        "frames_per_bin": 4,
+        "n_bins_before_keep": 5148,
+        "n_bins_above_norm_quantile": 2059,
+        "n_points": 600
+      }
+    }
+  ],
+  "limitations": [
+    "Independent Isomap orientation is arbitrary",
+    "Radial CV is descriptive, not persistent-homology evidence",
+    "Matched HD-like cells remain exploratory MVL-only classifications",
+    "No calibrated locomotion-speed gate"
+  ],
+  "figure_id": "fig_f5_optional_hd_population_isomap",
+  "generated_at": "2026-06-25T00:03:50",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260624_194732_e637e774\\05_figure5_across_session_organization\\scripts\\make_hd_manifold_optional.py",
+  "minimum_font_size_pt": 18
+}

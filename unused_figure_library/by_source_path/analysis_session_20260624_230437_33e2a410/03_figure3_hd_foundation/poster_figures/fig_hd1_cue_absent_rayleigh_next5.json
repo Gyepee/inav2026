@@ -1,0 +1,254 @@
+{
+  "figure_id": "fig_hd1_cue_absent_rayleigh_next5",
+  "generated_at": "2026-06-24T23:05:58",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260624_230437_33e2a410\\03_figure3_hd_foundation\\scripts\\make_rayleigh_next5.py",
+  "data_root": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\aligned_datasets_ps100",
+  "scan": "scan9FYEJDJ6",
+  "subject": "ROS-2172",
+  "session_role": "recall",
+  "sample_unit": "curated cell-session observation",
+  "single_inferential_test": {
+    "name": "one-sample Rayleigh test",
+    "samples": "head-direction angles at selected local high-activity peaks",
+    "multiple_testing": "Benjamini-Hochberg FDR across all 212 curated cells",
+    "threshold": "q < 0.05"
+  },
+  "non_inferential_classification_requirements": {
+    "minimum_mvl": 0.3,
+    "minimum_split_half_tuning_curve_pearson_r": 0.3,
+    "minimum_peak_rate_hz": 0.05
+  },
+  "excluded_rois": {
+    "original_top_mvl_five": [
+      34,
+      52,
+      60,
+      71,
+      113
+    ],
+    "previous_validated_examples": [
+      33,
+      54,
+      59,
+      68,
+      90
+    ]
+  },
+  "selection_order": "Rayleigh BH-FDR q ascending, split-half r descending, MVL descending, ROI ascending",
+  "n_eligible_after_exclusions": 45,
+  "cells": [
+    {
+      "display_rank": 6,
+      "roi_index": 92,
+      "cell_name": "roi_0092",
+      "mvl": 0.41258991491608016,
+      "pd_deg": 232.17904791004247,
+      "n_valid_bins": 60,
+      "rayleigh_peak_r": 0.5724594081552175,
+      "rayleigh_peak_p": 1.734714591955604e-76,
+      "n_selected_peaks": 485,
+      "peak_threshold": 63.29905040740962,
+      "peak_rate_hz": 0.8248299319721997,
+      "split_half": {
+        "pearson_r": 0.8831980676236111,
+        "n_common_observed_bins": 60,
+        "first_mvl": 0.37879426645425424,
+        "second_mvl": 0.45552654607328846,
+        "first_pd_deg": 232.945928598721,
+        "second_pd_deg": 231.0321846713575,
+        "abs_delta_pd_deg": 1.9137439273634982
+      },
+      "excluded_previous_example": false,
+      "rayleigh_peak_q_bh": 7.35518986989176e-75,
+      "passes": {
+        "curated_ps100": true,
+        "mvl_ge_0_3": true,
+        "rayleigh_bh_fdr_q_lt_0_05": true,
+        "split_half_r_ge_0_3": true,
+        "peak_rate_ge_0_05_hz": true,
+        "not_in_previous_ten_examples": true
+      },
+      "passes_all": true,
+      "event_display": {
+        "event_threshold": 63.29905040740962,
+        "n_events": 485,
+        "event_amplitude_p05": 66.83191528320313,
+        "event_amplitude_p95": 288.5998291015624
+      }
+    },
+    {
+      "display_rank": 7,
+      "roi_index": 193,
+      "cell_name": "roi_0193",
+      "mvl": 0.4288603535052639,
+      "pd_deg": 213.79391286758096,
+      "n_valid_bins": 60,
+      "rayleigh_peak_r": 0.4971186613327305,
+      "rayleigh_peak_p": 4.5651416511822886e-63,
+      "n_selected_peaks": 543,
+      "peak_threshold": 31.987030372619618,
+      "peak_rate_hz": 0.9234693877544421,
+      "split_half": {
+        "pearson_r": 0.8020256729511077,
+        "n_common_observed_bins": 60,
+        "first_mvl": 0.5101232297510416,
+        "second_mvl": 0.38338947247953326,
+        "first_pd_deg": 207.61449804195928,
+        "second_pd_deg": 222.44553784344433,
+        "abs_delta_pd_deg": 14.831039801485048
+      },
+      "excluded_previous_example": false,
+      "rayleigh_peak_q_bh": 1.3825857572152072e-61,
+      "passes": {
+        "curated_ps100": true,
+        "mvl_ge_0_3": true,
+        "rayleigh_bh_fdr_q_lt_0_05": true,
+        "split_half_r_ge_0_3": true,
+        "peak_rate_ge_0_05_hz": true,
+        "not_in_previous_ten_examples": true
+      },
+      "passes_all": true,
+      "event_display": {
+        "event_threshold": 31.987030372619618,
+        "n_events": 543,
+        "event_amplitude_p05": 34.48486251831055,
+        "event_amplitude_p95": 165.7548889160156
+      }
+    },
+    {
+      "display_rank": 8,
+      "roi_index": 122,
+      "cell_name": "roi_0122",
+      "mvl": 0.5972721837401839,
+      "pd_deg": 251.27300593620492,
+      "n_valid_bins": 60,
+      "rayleigh_peak_r": 0.5187803720110692,
+      "rayleigh_peak_p": 8.936092337721583e-62,
+      "n_selected_peaks": 485,
+      "peak_threshold": 41.438093681335175,
+      "peak_rate_hz": 0.8248299319721997,
+      "split_half": {
+        "pearson_r": 0.8133963622480008,
+        "n_common_observed_bins": 60,
+        "first_mvl": 0.5414652688975009,
+        "second_mvl": 0.6495084139124372,
+        "first_pd_deg": 250.25266212697392,
+        "second_pd_deg": 251.31523828201765,
+        "abs_delta_pd_deg": 1.062576155043729
+      },
+      "excluded_previous_example": false,
+      "rayleigh_peak_q_bh": 2.3680644694962193e-60,
+      "passes": {
+        "curated_ps100": true,
+        "mvl_ge_0_3": true,
+        "rayleigh_bh_fdr_q_lt_0_05": true,
+        "split_half_r_ge_0_3": true,
+        "peak_rate_ge_0_05_hz": true,
+        "not_in_previous_ten_examples": true
+      },
+      "passes_all": true,
+      "event_display": {
+        "event_threshold": 41.438093681335175,
+        "n_events": 485,
+        "event_amplitude_p05": 45.24832458496094,
+        "event_amplitude_p95": 253.99768676757807
+      }
+    },
+    {
+      "display_rank": 9,
+      "roi_index": 38,
+      "cell_name": "roi_0038",
+      "mvl": 0.6220940321525027,
+      "pd_deg": 89.74644064135511,
+      "n_valid_bins": 60,
+      "rayleigh_peak_r": 0.500655131594118,
+      "rayleigh_peak_p": 1.7200836347913632e-57,
+      "n_selected_peaks": 487,
+      "peak_threshold": 24.91096811294553,
+      "peak_rate_hz": 0.8282312925164149,
+      "split_half": {
+        "pearson_r": 0.8906734669580879,
+        "n_common_observed_bins": 60,
+        "first_mvl": 0.6580041458802026,
+        "second_mvl": 0.607585884681572,
+        "first_pd_deg": 85.20776333557083,
+        "second_pd_deg": 92.68498585493442,
+        "abs_delta_pd_deg": 7.477222519363579
+      },
+      "excluded_previous_example": false,
+      "rayleigh_peak_q_bh": 4.051752561952989e-56,
+      "passes": {
+        "curated_ps100": true,
+        "mvl_ge_0_3": true,
+        "rayleigh_bh_fdr_q_lt_0_05": true,
+        "split_half_r_ge_0_3": true,
+        "peak_rate_ge_0_05_hz": true,
+        "not_in_previous_ten_examples": true
+      },
+      "passes_all": true,
+      "event_display": {
+        "event_threshold": 24.91096811294553,
+        "n_events": 487,
+        "event_amplitude_p05": 26.655788612365722,
+        "event_amplitude_p95": 167.70934600830077
+      }
+    },
+    {
+      "display_rank": 10,
+      "roi_index": 40,
+      "cell_name": "roi_0040",
+      "mvl": 0.4555843289220309,
+      "pd_deg": 97.97081767066629,
+      "n_valid_bins": 60,
+      "rayleigh_peak_r": 0.5099286195736317,
+      "rayleigh_peak_p": 5.07682812758261e-56,
+      "n_selected_peaks": 456,
+      "peak_threshold": 165.69739624023367,
+      "peak_rate_hz": 0.7755102040810785,
+      "split_half": {
+        "pearson_r": 0.7573855632305673,
+        "n_common_observed_bins": 60,
+        "first_mvl": 0.5008533680813679,
+        "second_mvl": 0.4150875725783494,
+        "first_pd_deg": 98.01778659439157,
+        "second_pd_deg": 96.08798910703207,
+        "abs_delta_pd_deg": 1.929797487359508
+      },
+      "excluded_previous_example": false,
+      "rayleigh_peak_q_bh": 1.0762875630475132e-54,
+      "passes": {
+        "curated_ps100": true,
+        "mvl_ge_0_3": true,
+        "rayleigh_bh_fdr_q_lt_0_05": true,
+        "split_half_r_ge_0_3": true,
+        "peak_rate_ge_0_05_hz": true,
+        "not_in_previous_ten_examples": true
+      },
+      "passes_all": true,
+      "event_display": {
+        "event_threshold": 165.69739624023367,
+        "n_events": 456,
+        "event_amplitude_p05": 175.06441497802734,
+        "event_amplitude_p95": 618.1349029541016
+      }
+    }
+  ],
+  "analysis_config": {
+    "angular_bins": 60,
+    "smoothing_sigma_bins": 1.0,
+    "minimum_occupancy_frames": 50
+  },
+  "marker_policy": {
+    "area_pt2": [
+      3.0,
+      90.0
+    ],
+    "normalization": "within-cell peak amplitude 5th-95th percentile, square-root compression",
+    "changed_from_source_figure": false
+  },
+  "limitations": [
+    "Rayleigh tests non-uniformity of peak directions; it does not by itself exclude position or behavioral-state covariation.",
+    "The configured 3 cm/s gate could not be applied because pixel-to-centimetre calibration is unavailable.",
+    "The five panels are examples from one session, not independent population replicates."
+  ]
+}

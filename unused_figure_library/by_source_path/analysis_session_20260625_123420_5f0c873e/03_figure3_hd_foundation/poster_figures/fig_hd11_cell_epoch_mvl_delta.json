@@ -1,0 +1,102 @@
+{
+  "figure_id": "fig_hd11_cell_epoch_mvl_delta",
+  "generated_at": "2026-06-25T20:21:48",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\scripts\\make_hd11_cell_epoch_mvl_delta.py",
+  "data_source": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd4_epoch_cells.csv",
+  "point_unit": "cell-session observation; cells are nested within sessions and subjects",
+  "n_cell_session_observations": 412,
+  "median_goal_minus_search_mvl": 0.0680888632332608,
+  "iqr_goal_minus_search_mvl": [
+    -0.024913261168930695,
+    0.19286479008952606
+  ],
+  "n_goal_navigation_mvl_higher_than_search": 289,
+  "fraction_goal_navigation_mvl_higher_than_search": 0.7014563106796117,
+  "role_colors": {
+    "learning": "#0072b2",
+    "recall": "#e06c00"
+  },
+  "sessions": [
+    {
+      "scan": "scan9FSABQM4",
+      "subject": "ROS-1938",
+      "date": "2025-01-22",
+      "role": "learning",
+      "goal_port": 3,
+      "n_cell_session_observations": 41,
+      "median_goal_minus_search_mvl": 0.014713781404232185,
+      "fraction_goal_higher": 0.5853658536585366
+    },
+    {
+      "scan": "scan9FSAVDQZ",
+      "subject": "ROS-1938",
+      "date": "2025-01-23",
+      "role": "recall",
+      "goal_port": 3,
+      "n_cell_session_observations": 40,
+      "median_goal_minus_search_mvl": 0.022597776286355148,
+      "fraction_goal_higher": 0.575
+    },
+    {
+      "scan": "scan9FY9XM9H",
+      "subject": "ROS-2172",
+      "date": "2026-01-19",
+      "role": "learning",
+      "goal_port": 8,
+      "n_cell_session_observations": 49,
+      "median_goal_minus_search_mvl": 0.08357702113565435,
+      "fraction_goal_higher": 0.6122448979591837
+    },
+    {
+      "scan": "scan9FYAG8VR",
+      "subject": "ROS-2172",
+      "date": "2026-01-20",
+      "role": "recall",
+      "goal_port": 8,
+      "n_cell_session_observations": 52,
+      "median_goal_minus_search_mvl": 0.058162256571436005,
+      "fraction_goal_higher": 0.7115384615384616
+    },
+    {
+      "scan": "scan9FYDY13E",
+      "subject": "ROS-2172",
+      "date": "2026-01-26",
+      "role": "learning",
+      "goal_port": 1,
+      "n_cell_session_observations": 39,
+      "median_goal_minus_search_mvl": 0.06273530109940306,
+      "fraction_goal_higher": 0.6153846153846154
+    },
+    {
+      "scan": "scan9FYEJDJ6",
+      "subject": "ROS-2172",
+      "date": "2026-01-27",
+      "role": "recall",
+      "goal_port": 1,
+      "n_cell_session_observations": 57,
+      "median_goal_minus_search_mvl": 0.0675745443650988,
+      "fraction_goal_higher": 0.7192982456140351
+    },
+    {
+      "scan": "scan9FYF7CZS",
+      "subject": "ROS-2172",
+      "date": "2026-01-28",
+      "role": "learning",
+      "goal_port": 3,
+      "n_cell_session_observations": 65,
+      "median_goal_minus_search_mvl": 0.2261586111494321,
+      "fraction_goal_higher": 0.9076923076923077
+    },
+    {
+      "scan": "scan9FYFQA0R",
+      "subject": "ROS-2172",
+      "date": "2026-01-29",
+      "role": "recall",
+      "goal_port": 3,
+      "n_cell_session_observations": 69,
+      "median_goal_minus_search_mvl": 0.12678606918672042,
+      "fraction_goal_higher": 0.7391304347826086
+    }
+  ],
+  "interpretation": "Positive values indicate stronger occupancy-normalized directional tuning during goal navigation than during pre-trigger search."
+}

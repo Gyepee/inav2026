@@ -1,0 +1,49 @@
+Sessions list:
+-----------------
+Session 1 - C:\Users\Jisoo\Desktop\_전처리_파이프라인\CellRegPrepV2_Curated\ROS-2172__scan9FYF7CZS+scan9FYFQA0R__lr\footprints\finalFiltersMat_01__scan9FYF7CZS__curated.mat
+Session 2 - C:\Users\Jisoo\Desktop\_전처리_파이프라인\CellRegPrepV2_Curated\ROS-2172__scan9FYF7CZS+scan9FYFQA0R__lr\footprints\finalFiltersMat_02__scan9FYFQA0R__curated.mat
+
+
+General data parameters:
+------------------------
+Number of sessions - 2
+FOV size - 412.16X412.16 [microns] ; (x,y)
+Image size - 256X256 [pixels] ; (x,y)
+
+
+Session alignment parameters:
+----------------------------------
+Reference session - 1
+Alignment Type - Translations and Rotations
+
+
+Cell registration parameters:
+-----------------------------
+Model maximal distance - 14 [microns]
+Number of bins - 40
+Initial registration type - Spatial correlation
+Initial threshold - 0.64
+Registration approach - Probabilistic modeling
+Final registration type - Spatial correlations
+P_same threshold - 0.5 
+
+
+General results:
+----------------
+Final number of cells - 273
+Average fraction of active cells - 0.78
+
+Fraction of false positives - 0.02
+Fraction of false negatives - 0.02
+Fraction of uncertain cell-pairs - 0.09
+
+Average register score - 0.97
+Average true positive score - 0.99
+Average true negative score - 0.96
+Average exclusivity score - 0.99
+
+Discrepancy of the model - 0.14
+
+
+Comments:
+---------

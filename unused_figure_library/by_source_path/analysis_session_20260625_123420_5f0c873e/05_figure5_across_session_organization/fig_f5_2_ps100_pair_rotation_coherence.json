@@ -1,0 +1,65 @@
+{
+  "figure_id": "fig_f5_2_ps100_pair_rotation_coherence",
+  "generated_at": "2026-06-25T14:25:09",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\scripts\\make_figure5_pair_shift_context.py",
+  "sample_unit": "session pair",
+  "plot_type": "compact horizontal pair mean PD shift context",
+  "marker_encoding": "identical marker size for all pairs; blue highlights the coherent LR outlier",
+  "pairs": [
+    {
+      "pair_label": "ROS-2172__scan9FYF7CZS+scan9FYFQA0R__lr",
+      "short_label": "stable lr a2 g3",
+      "pair_type": "lr",
+      "mean_delta_pd_deg": -3.650640058979719,
+      "resultant_R": 0.968607128783835,
+      "n_hd_like_both": 35,
+      "highlighted_outlier": false
+    },
+    {
+      "pair_label": "ROS-2172__scan9FYDY13E+scan9FYEJDJ6__lr",
+      "short_label": "stable lr a2 g1",
+      "pair_type": "lr",
+      "mean_delta_pd_deg": 5.282026134673012,
+      "resultant_R": 0.9694993153217142,
+      "n_hd_like_both": 18,
+      "highlighted_outlier": false
+    },
+    {
+      "pair_label": "ROS-2172__scan9FYDY13E+scan9FYF7CZS__ll",
+      "short_label": "learning-learning a2",
+      "pair_type": "ll",
+      "mean_delta_pd_deg": -4.651948776601053,
+      "resultant_R": 0.909625983886822,
+      "n_hd_like_both": 19,
+      "highlighted_outlier": false
+    },
+    {
+      "pair_label": "ROS-2172__scan9FYEJDJ6+scan9FYFQA0R__rr",
+      "short_label": "recall-recall a2",
+      "pair_type": "rr",
+      "mean_delta_pd_deg": -11.675482723854865,
+      "resultant_R": 0.7973037471572036,
+      "n_hd_like_both": 33,
+      "highlighted_outlier": false
+    },
+    {
+      "pair_label": "ROS-2172__scan9FY9XM9H+scan9FYAG8VR__lr",
+      "short_label": "moderate lr a2 g8",
+      "pair_type": "lr",
+      "mean_delta_pd_deg": 39.58402717395808,
+      "resultant_R": 0.9277449137629818,
+      "n_hd_like_both": 16,
+      "highlighted_outlier": false
+    },
+    {
+      "pair_label": "ROS-1938__scan9FSABQM4+scan9FSAVDQZ__lr",
+      "short_label": "outlier lr a1 g3",
+      "pair_type": "lr",
+      "mean_delta_pd_deg": 132.03981214747623,
+      "resultant_R": 0.975807047261936,
+      "n_hd_like_both": 18,
+      "highlighted_outlier": true
+    }
+  ],
+  "interpretation": "most selected pairs cluster near zero mean PD shift; the ROS-1938 LR pair is a coherent large-shift outlier"
+}

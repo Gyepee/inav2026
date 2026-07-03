@@ -1,0 +1,3 @@
+# Within-session stability summary
+
+Full-session candidates are restricted to the visually curated ps100 iscell sets supplied to CellReg and defined by occupancy-normalized MVL ≥0.3. Temporal split-half and Search-vs-Goal-directed-navigation PD differences are then recomputed independently. The ROS-2172 goal-4 learning/recall cycle (`scan9FYB58IO`, `scan9FYBLF7K`) is excluded globally because learning behavior was ineligible and the user reported cable damage during imaging. Sessions without a supplied curated map are also excluded. This remains exploratory because the 3 cm/s locomotion gate and Rayleigh/shuffle validation are pending; cell-session observations are nested within sessions/subjects.

@@ -1,0 +1,77 @@
+{
+  "data_root": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\aligned_datasets_ps100",
+  "roi_scope": "visually curated ps100 iscell maps supplied to CellReg",
+  "sessions_with_candidates": [
+    "scan9FSABQM4",
+    "scan9FSAVDQZ",
+    "scan9FY9XM9H",
+    "scan9FYAG8VR",
+    "scan9FYDY13E",
+    "scan9FYEJDJ6",
+    "scan9FYF7CZS",
+    "scan9FYFQA0R"
+  ],
+  "globally_excluded_scans": {
+    "scan9FYB58IO": "ROS-2172 goal-4 learning; behavior ineligible and user-reported cable damage during imaging",
+    "scan9FYBLF7K": "ROS-2172 goal-4 recall; entire affected goal-4 cycle excluded"
+  },
+  "excluded_sessions_without_curated_map": [
+    "scan9FSEFUQ4",
+    "scan9FSF1ME6"
+  ],
+  "split_half": {
+    "n_cell_session_observations": 412,
+    "n_sessions_with_candidates": 8,
+    "median_abs_delta_pd_deg": 7.896320684656587,
+    "session_medians_deg": {
+      "scan9FSABQM4": 14.861081266748556,
+      "scan9FSAVDQZ": 5.5503822743088875,
+      "scan9FY9XM9H": 10.774836796226055,
+      "scan9FYAG8VR": 7.712861167245194,
+      "scan9FYDY13E": 5.763553885058542,
+      "scan9FYEJDJ6": 7.269066755417327,
+      "scan9FYF7CZS": 9.479839488447055,
+      "scan9FYFQA0R": 5.441619114857872
+    }
+  },
+  "behavioral_epoch": {
+    "n_cell_session_observations": 412,
+    "n_sessions_with_candidates": 8,
+    "median_abs_delta_pd_deg": 11.467125317367532,
+    "session_medians_deg": {
+      "scan9FSABQM4": 10.119667295725577,
+      "scan9FSAVDQZ": 6.323524191078263,
+      "scan9FY9XM9H": 30.007482204342864,
+      "scan9FYAG8VR": 7.974875507011404,
+      "scan9FYDY13E": 9.879126895994546,
+      "scan9FYEJDJ6": 8.539548553492665,
+      "scan9FYF7CZS": 33.55798146901782,
+      "scan9FYFQA0R": 18.034559394092923
+    }
+  },
+  "limitations": [
+    "No calibrated 3 cm/s gate",
+    "No Rayleigh/shuffle criterion",
+    "Cell-session observations nested within sessions and subjects"
+  ],
+  "figure_id": "fig_hd4_within_session_stability_summary",
+  "generated_at": "2026-06-24T21:08:25",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260624_194732_e637e774\\03_figure3_hd_foundation\\scripts\\make_hd_poster_figures.py",
+  "analysis_config": {
+    "angular_bins": 60,
+    "smoothing_sigma_bins": 1.0,
+    "minimum_occupancy_frames": 50,
+    "mvl_threshold": 0.3
+  },
+  "display_style": {
+    "minimum_font_size_pt": 18,
+    "panel_title_font_size_pt": 20,
+    "figure_title_font_size_pt": 24,
+    "font_family": "Arial",
+    "axis_linewidth_pt": 1.0,
+    "normal_linewidth_pt": 1.5,
+    "thick_linewidth_pt": 2.5,
+    "background": "white",
+    "grid": false
+  }
+}

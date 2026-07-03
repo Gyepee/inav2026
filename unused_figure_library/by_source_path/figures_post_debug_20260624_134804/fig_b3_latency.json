@@ -1,0 +1,74 @@
+{
+  "figure_id": "fig_b3_latency",
+  "generated_by": "/home/jisooj/Workspace/iNAV_2026_poster/figures_post_debug_20260624_134804/scripts/make_fig_b3_latency.py",
+  "generated_at": "2026-06-24T13:52:40",
+  "data_source": "/home/jisooj/Workspace/iNAV_2026_poster/aligned_datasets",
+  "note": "Latency = trigger_zone_entry \u2192 first port_entry. Median per session. Gray lines = same goal-cycle pair.",
+  "stats": {
+    "n_pairs": 6,
+    "mean_lat_learning_s": 2.89,
+    "mean_lat_recall_s": 4.2,
+    "pairs": [
+      {
+        "subj": "ROS-1938",
+        "goal_port": 5,
+        "scan_l": "scan9FS66FGT",
+        "scan_r": "scan9FS6OJZZ",
+        "lat_l_s": 3.27,
+        "lat_r_s": 4.41,
+        "n_l": 32,
+        "n_r": 13
+      },
+      {
+        "subj": "ROS-1938",
+        "goal_port": 3,
+        "scan_l": "scan9FSABQM4",
+        "scan_r": "scan9FSAVDQZ",
+        "lat_l_s": 1.91,
+        "lat_r_s": 4.61,
+        "n_l": 51,
+        "n_r": 41
+      },
+      {
+        "subj": "ROS-1938",
+        "goal_port": 6,
+        "scan_l": "scan9FSEFUQ4",
+        "scan_r": "scan9FSF1ME6",
+        "lat_l_s": 2.13,
+        "lat_r_s": 5.47,
+        "n_l": 61,
+        "n_r": 23
+      },
+      {
+        "subj": "ROS-2172",
+        "goal_port": 8,
+        "scan_l": "scan9FY9XM9H",
+        "scan_r": "scan9FYAG8VR",
+        "lat_l_s": 3.97,
+        "lat_r_s": 4.41,
+        "n_l": 28,
+        "n_r": 38
+      },
+      {
+        "subj": "ROS-2172",
+        "goal_port": 1,
+        "scan_l": "scan9FYDY13E",
+        "scan_r": "scan9FYEJDJ6",
+        "lat_l_s": 3.48,
+        "lat_r_s": 3.9,
+        "n_l": 45,
+        "n_r": 46
+      },
+      {
+        "subj": "ROS-2172",
+        "goal_port": 3,
+        "scan_l": "scan9FYF7CZS",
+        "scan_r": "scan9FYFQA0R",
+        "lat_l_s": 2.58,
+        "lat_r_s": 2.37,
+        "n_l": 49,
+        "n_r": 44
+      }
+    ]
+  }
+}

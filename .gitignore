@@ -1,0 +1,45 @@
+# Default: keep the repository as a lightweight poster/appendix handoff.
+*
+
+# Root documentation and configuration
+!.gitignore
+!README.md
+!PROJECT_README_KO.md
+!CLAUDE.md
+!analysis_config.json
+!CLEANUP_REVIEW.md
+!DATA_ONTOLOGY_AND_CELLREG_GUIDE.md
+!FIGURE_STYLE_GUIDE.md
+!POSTER_ANALYSIS_CONSTITUTION.md
+!iNAV_2026_poster_redesign_handoff.md
+!iNAV_2026_submitted_abstract.md
+!iNAV_2026_today_figure_plan.md
+!natrev-figure-guidelines-v1.pdf
+
+# Final poster/appendix figure package and unused figure library
+!final_figures/
+!final_figures/**
+!unused_figure_library/
+!unused_figure_library/**
+
+# Regeneration scripts needed for the included appendix figures
+!analysis_session_20260625_123420_5f0c873e/
+!analysis_session_20260625_123420_5f0c873e/03_figure3_hd_foundation/
+!analysis_session_20260625_123420_5f0c873e/03_figure3_hd_foundation/scripts/
+!analysis_session_20260625_123420_5f0c873e/03_figure3_hd_foundation/scripts/**
+!analysis_session_20260625_123420_5f0c873e/05_figure5_across_session_organization/
+!analysis_session_20260625_123420_5f0c873e/05_figure5_across_session_organization/scripts/
+!analysis_session_20260625_123420_5f0c873e/05_figure5_across_session_organization/scripts/**
+!analysis_session_20260624_194732_e637e774/
+!analysis_session_20260624_194732_e637e774/03_figure3_hd_foundation/
+!analysis_session_20260624_194732_e637e774/03_figure3_hd_foundation/scripts/
+!analysis_session_20260624_194732_e637e774/03_figure3_hd_foundation/scripts/**
+!analysis_session_20260624_194732_e637e774/05_figure5_across_session_organization/
+!analysis_session_20260624_194732_e637e774/05_figure5_across_session_organization/scripts/
+!analysis_session_20260624_194732_e637e774/05_figure5_across_session_organization/scripts/**
+
+# Keep caches and local runtime artifacts out even under whitelisted folders.
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

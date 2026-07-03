@@ -1,0 +1,81 @@
+{
+  "figure_id": "fig_b2_accuracy",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260624_143135_127dacf2\\02_figure2_behavior\\scripts\\make_fig_b2_accuracy.py",
+  "generated_at": "2026-06-24T16:39:09",
+  "data_source": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\aligned_datasets",
+  "note": "Gray lines = same goal-cycle pair (same subject + goal port). Six analyzed pairs are shown.",
+  "exclusions": {
+    "scans": [
+      "scan9FYB58IO",
+      "scan9FYBLF7K"
+    ],
+    "eligibility_rule": "Exclude the full cycle when cue-guided learning first-choice accuracy is <60%; learned-goal memory cannot be interpreted for that cycle"
+  },
+  "stats": {
+    "n_pairs": 6,
+    "mean_acc_learning_pct": 96.4,
+    "mean_acc_recall_pct": 86.9,
+    "pairs": [
+      {
+        "subj": "ROS-1938",
+        "goal_port": 5,
+        "scan_l": "scan9FS66FGT",
+        "scan_r": "scan9FS6OJZZ",
+        "acc_l_pct": 100.0,
+        "acc_r_pct": 69.2,
+        "n_l": 32,
+        "n_r": 13
+      },
+      {
+        "subj": "ROS-1938",
+        "goal_port": 3,
+        "scan_l": "scan9FSABQM4",
+        "scan_r": "scan9FSAVDQZ",
+        "acc_l_pct": 98.0,
+        "acc_r_pct": 97.6,
+        "n_l": 51,
+        "n_r": 41
+      },
+      {
+        "subj": "ROS-1938",
+        "goal_port": 6,
+        "scan_l": "scan9FSEFUQ4",
+        "scan_r": "scan9FSF1ME6",
+        "acc_l_pct": 98.4,
+        "acc_r_pct": 100.0,
+        "n_l": 61,
+        "n_r": 23
+      },
+      {
+        "subj": "ROS-2172",
+        "goal_port": 8,
+        "scan_l": "scan9FY9XM9H",
+        "scan_r": "scan9FYAG8VR",
+        "acc_l_pct": 92.9,
+        "acc_r_pct": 65.8,
+        "n_l": 28,
+        "n_r": 38
+      },
+      {
+        "subj": "ROS-2172",
+        "goal_port": 1,
+        "scan_l": "scan9FYDY13E",
+        "scan_r": "scan9FYEJDJ6",
+        "acc_l_pct": 93.3,
+        "acc_r_pct": 91.3,
+        "n_l": 45,
+        "n_r": 46
+      },
+      {
+        "subj": "ROS-2172",
+        "goal_port": 3,
+        "scan_l": "scan9FYF7CZS",
+        "scan_r": "scan9FYFQA0R",
+        "acc_l_pct": 95.9,
+        "acc_r_pct": 97.7,
+        "n_l": 49,
+        "n_r": 44
+      }
+    ]
+  }
+}

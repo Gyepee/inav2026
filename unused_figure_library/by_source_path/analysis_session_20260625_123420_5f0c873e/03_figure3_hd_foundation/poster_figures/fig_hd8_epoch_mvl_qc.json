@@ -1,0 +1,14 @@
+{
+  "data_source": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\poster_figures\\fig_hd4_epoch_cells.csv",
+  "point_unit": "cell-session observation",
+  "n_cell_session_observations": 412,
+  "mvl_threshold_reference": 0.3,
+  "median_search_mvl": 0.4339950691162173,
+  "median_goal_navigation_mvl": 0.5095584818865109,
+  "median_abs_delta_mvl": 0.12568099333994784,
+  "display_color": "#6f6f6f",
+  "interpretation": "A companion to split-half MVL QC, testing whether tuning strength is retained across behavioral epochs.",
+  "figure_id": "fig_hd8_epoch_mvl_qc",
+  "generated_at": "2026-06-25T20:13:37",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\03_figure3_hd_foundation\\scripts\\make_hd8_hd9_epoch_qc.py"
+}

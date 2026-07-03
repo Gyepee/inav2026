@@ -1,0 +1,73 @@
+{
+  "figure_id": "fig_f4_compact_four_day_registry",
+  "generated_at": "2026-06-25T13:23:17",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\04_figure4_longitudinal_registration\\scripts\\make_figure4_compact_registry.py",
+  "cellreg_file": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\cellreg\\CellRegPrepV2_Curated_ps100\\ROS-2172__scan9FYDY13E+scan9FYEJDJ6+scan9FYF7CZS+scan9FYFQA0R__multi\\cellreg_output\\cellRegistered_20260420_152413.mat",
+  "sessions": [
+    {
+      "day": 1,
+      "scan": "scan9FYDY13E",
+      "date": "01-26",
+      "role": "learning",
+      "goal_port": 1,
+      "curated_cells": 238
+    },
+    {
+      "day": 2,
+      "scan": "scan9FYEJDJ6",
+      "date": "01-27",
+      "role": "recall",
+      "goal_port": 1,
+      "curated_cells": 212
+    },
+    {
+      "day": 3,
+      "scan": "scan9FYF7CZS",
+      "date": "01-28",
+      "role": "learning",
+      "goal_port": 3,
+      "curated_cells": 211
+    },
+    {
+      "day": 4,
+      "scan": "scan9FYFQA0R",
+      "date": "01-29",
+      "role": "recall",
+      "goal_port": 3,
+      "curated_cells": 213
+    }
+  ],
+  "anchor_session": {
+    "day": 1,
+    "scan": "scan9FYDY13E",
+    "date": "01-26",
+    "role": "learning",
+    "goal_port": 1,
+    "reason": "zero rotation and translation in cellreg alignment transform"
+  },
+  "n_registry_rows": 385,
+  "n_present_all_four": 105,
+  "n_all_four_minimum_pairwise_p_same_ge_095": 65,
+  "n_all_four_minimum_pairwise_p_same_lt_095": 40,
+  "alignment_transform": {
+    "rotation_deg": [
+      0.0,
+      -0.21725050869656287,
+      0.0811248470304303,
+      -0.6764621386685534
+    ],
+    "x_translation_px": [
+      0.0,
+      16.78536407057049,
+      3.1105977803075318,
+      6.2605531700243
+    ],
+    "y_translation_px": [
+      0.0,
+      -20.66006938414933,
+      -17.08560644827224,
+      -20.36000723618334
+    ]
+  },
+  "main_display_message": "single registered FOV with the high-confidence four-day identities highlighted"
+}

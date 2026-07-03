@@ -1,0 +1,64 @@
+{
+  "reference_notebook": "C:\\Users\\mini2\\Documents\\gRSC_Navigator\\5_analysis\\manifold\\archive\\ManifoldSweeper.ipynb",
+  "cell_inclusion": "all curated session cells with occupancy-normalized MVL >= 0.3",
+  "n_neighbors": 20,
+  "results": [
+    {
+      "case": "Coherent-rotation pair",
+      "role": "Cue-guided learning",
+      "scan": "scan9FSABQM4",
+      "n_cells": 41,
+      "component_fraction": 1.0,
+      "mae_deg": 24.939106874028703,
+      "resultant_R": 0.8593225837621322,
+      "used_flip": false,
+      "radial_cv": 0.31400501672096753,
+      "shuffle_p": 0.004975124378109453,
+      "null_R_q95": 0.11839227846303374
+    },
+    {
+      "case": "Coherent-rotation pair",
+      "role": "Cue-absent recall",
+      "scan": "scan9FSAVDQZ",
+      "n_cells": 40,
+      "component_fraction": 1.0,
+      "mae_deg": 30.136851470839307,
+      "resultant_R": 0.7838600641397346,
+      "used_flip": true,
+      "radial_cv": 0.434920265245931,
+      "shuffle_p": 0.004975124378109453,
+      "null_R_q95": 0.11831659348658015
+    },
+    {
+      "case": "Stable-alignment pair",
+      "role": "Cue-guided learning",
+      "scan": "scan9FYF7CZS",
+      "n_cells": 65,
+      "component_fraction": 1.0,
+      "mae_deg": 31.308826917824646,
+      "resultant_R": 0.7741395140248548,
+      "used_flip": false,
+      "radial_cv": 0.39552667946350695,
+      "shuffle_p": 0.004975124378109453,
+      "null_R_q95": 0.12106964724847621
+    },
+    {
+      "case": "Stable-alignment pair",
+      "role": "Cue-absent recall",
+      "scan": "scan9FYFQA0R",
+      "n_cells": 69,
+      "component_fraction": 1.0,
+      "mae_deg": 25.57670098814912,
+      "resultant_R": 0.8402166619683566,
+      "used_flip": false,
+      "radial_cv": 0.3466975370396036,
+      "shuffle_p": 0.004975124378109453,
+      "null_R_q95": 0.10585627901909468
+    }
+  ],
+  "placement_recommendation": "appendix_or_QA",
+  "figure_id": "fig_f5_optional_hd_population_isomap_all_session_hd_like",
+  "generated_at": "2026-06-25T00:30:33",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260624_194732_e637e774\\05_figure5_across_session_organization\\scripts\\make_hd_manifold_optional.py",
+  "minimum_font_size_pt": 18
+}

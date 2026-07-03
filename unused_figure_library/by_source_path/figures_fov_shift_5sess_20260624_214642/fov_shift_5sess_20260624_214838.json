@@ -1,0 +1,112 @@
+{
+  "script": "/home/jisooj/Workspace/iNAV_2026_poster/figures_fov_shift_5sess_20260624_214642/scripts/make_fov_shift_figure.py",
+  "created": "2026-06-24T21:48:39.646131",
+  "image_key": "meanImg",
+  "anchor": "scan9FY4JZUO",
+  "sessions": [
+    {
+      "tag": "01",
+      "scan_id": "scan9FY4JZUO",
+      "date": "2026-01-10",
+      "label": "Jan 10\n(anchor)",
+      "role": "trigger",
+      "plane0_dir": "/datajoint-data/data/jisooj/JJ_ROS-2172_2026-01-10_scan9FY4JZUO_sess9FY4JZUO/suite2p/plane0"
+    },
+    {
+      "tag": "02",
+      "scan_id": "scan9FY7IPRB",
+      "date": "2026-01-15",
+      "label": "Jan 15",
+      "role": "trigger",
+      "plane0_dir": "/datajoint-data/data/jisooj/JJ_ROS-2172_2026-01-15_scan9FY7IPRB_sess9FY7IPRB/suite2p/plane0"
+    },
+    {
+      "tag": "03",
+      "scan_id": "scan9FYAG8VR",
+      "date": "2026-01-20",
+      "label": "Jan 20",
+      "role": "recall",
+      "plane0_dir": "/datajoint-data/data/jisooj/JJ_ROS-2172_2026-01-20_scan9FYAG8VR_sess9FYAG8VR/suite2p/plane0"
+    },
+    {
+      "tag": "04",
+      "scan_id": "scan9FYDY13E",
+      "date": "2026-01-26",
+      "label": "Jan 26",
+      "role": "learning",
+      "plane0_dir": "/datajoint-data/data/jisooj/JJ_ROS-2172_2026-01-26_scan9FYDY13E_sess9FYDY13E/suite2p/plane0"
+    },
+    {
+      "tag": "05",
+      "scan_id": "scan9FYFQA0R",
+      "date": "2026-01-29",
+      "label": "Jan 29",
+      "role": "recall",
+      "plane0_dir": "/datajoint-data/data/jisooj/JJ_ROS-2172_2026-01-29_scan9FYFQA0R_sess9FYFQA0R/suite2p/plane0"
+    }
+  ],
+  "metrics": [
+    {
+      "scan_id": "scan9FY4JZUO",
+      "date": "2026-01-10",
+      "role": "trigger",
+      "dx": 0.0,
+      "dy": 0.0,
+      "shift_mag_px": 0.0,
+      "phasecorr_resp": 0.9999999997516597,
+      "pearson_r": 0.9999999974493127,
+      "is_anchor": true
+    },
+    {
+      "scan_id": "scan9FY7IPRB",
+      "date": "2026-01-15",
+      "role": "trigger",
+      "dx": 3.0,
+      "dy": -8.0,
+      "shift_mag_px": 8.54400374531753,
+      "phasecorr_resp": 0.1564180128679723,
+      "pearson_r": 0.8534702145658051,
+      "is_anchor": false
+    },
+    {
+      "scan_id": "scan9FYAG8VR",
+      "date": "2026-01-20",
+      "role": "recall",
+      "dx": 3.0,
+      "dy": 2.0,
+      "shift_mag_px": 3.605551275463989,
+      "phasecorr_resp": 0.04986643997617002,
+      "pearson_r": 0.7684435620332217,
+      "is_anchor": false
+    },
+    {
+      "scan_id": "scan9FYDY13E",
+      "date": "2026-01-26",
+      "role": "learning",
+      "dx": -18.0,
+      "dy": -7.0,
+      "shift_mag_px": 19.313207915827967,
+      "phasecorr_resp": 0.05083392130001592,
+      "pearson_r": 0.6825514948505904,
+      "is_anchor": false
+    },
+    {
+      "scan_id": "scan9FYFQA0R",
+      "date": "2026-01-29",
+      "role": "recall",
+      "dx": -22.0,
+      "dy": 5.0,
+      "shift_mag_px": 22.561028345356956,
+      "phasecorr_resp": 0.03995417203461456,
+      "pearson_r": 0.7001460405739218,
+      "is_anchor": false
+    }
+  ],
+  "layout": {
+    "PANEL_SIZE_IN": 2.0,
+    "H_GAP_IN": 0.2,
+    "V_GAP_IN": 0.6,
+    "METRIC_BAR_H": 0.5,
+    "BORDER_PX": 6
+  }
+}

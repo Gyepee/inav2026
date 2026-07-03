@@ -1,0 +1,111 @@
+{
+  "data_source": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\aligned_datasets_ps100\\ROS-2172\\2026-01-27\\scan9FYEJDJ6",
+  "epoch_definitions": {
+    "search_definition": "trial_start_time_s <= t < trigger_time_s",
+    "goal_navigation_definition": "trigger_time_s <= t <= reward_time_s",
+    "n_search_intervals": 45,
+    "n_goal_navigation_intervals": 46
+  },
+  "cells": [
+    {
+      "rank": 1,
+      "roi_index": 34,
+      "cell_name": "roi_0034",
+      "search": {
+        "mvl": 0.7149760887835436,
+        "pd_deg": 185.75637844749122,
+        "n_valid_bins": 60
+      },
+      "goal_navigation": {
+        "mvl": 0.8369547706431942,
+        "pd_deg": 190.92350278834732,
+        "n_valid_bins": 60
+      },
+      "abs_delta_pd_deg": 5.167124340856105
+    },
+    {
+      "rank": 2,
+      "roi_index": 52,
+      "cell_name": "roi_0052",
+      "search": {
+        "mvl": 0.6032968090803059,
+        "pd_deg": 180.96219424922248,
+        "n_valid_bins": 60
+      },
+      "goal_navigation": {
+        "mvl": 0.7878585090592644,
+        "pd_deg": 188.72507328501683,
+        "n_valid_bins": 60
+      },
+      "abs_delta_pd_deg": 7.762879035794356
+    },
+    {
+      "rank": 3,
+      "roi_index": 113,
+      "cell_name": "roi_0113",
+      "search": {
+        "mvl": 0.6873787397803356,
+        "pd_deg": 159.7205145716775,
+        "n_valid_bins": 60
+      },
+      "goal_navigation": {
+        "mvl": 0.6842687299531337,
+        "pd_deg": 162.2622489115926,
+        "n_valid_bins": 60
+      },
+      "abs_delta_pd_deg": 2.541734339915081
+    },
+    {
+      "rank": 4,
+      "roi_index": 71,
+      "cell_name": "roi_0071",
+      "search": {
+        "mvl": 0.6828049602832784,
+        "pd_deg": 64.97304362750037,
+        "n_valid_bins": 60
+      },
+      "goal_navigation": {
+        "mvl": 0.7084661887350685,
+        "pd_deg": 61.25700921783006,
+        "n_valid_bins": 60
+      },
+      "abs_delta_pd_deg": 3.7160344096703284
+    },
+    {
+      "rank": 5,
+      "roi_index": 60,
+      "cell_name": "roi_0060",
+      "search": {
+        "mvl": 0.6876674022047715,
+        "pd_deg": 68.69284962092544,
+        "n_valid_bins": 60
+      },
+      "goal_navigation": {
+        "mvl": 0.6923659199626763,
+        "pd_deg": 61.23337013086359,
+        "n_valid_bins": 60
+      },
+      "abs_delta_pd_deg": 7.459479490061852
+    }
+  ],
+  "figure_id": "fig_hd3_cue_absent_top5_behavioral_epochs",
+  "generated_at": "2026-06-24T21:08:14",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260624_194732_e637e774\\03_figure3_hd_foundation\\scripts\\make_hd_poster_figures.py",
+  "analysis_config": {
+    "angular_bins": 60,
+    "smoothing_sigma_bins": 1.0,
+    "minimum_occupancy_frames": 50,
+    "mvl_threshold": 0.3
+  },
+  "display_style": {
+    "minimum_font_size_pt": 18,
+    "panel_title_font_size_pt": 20,
+    "figure_title_font_size_pt": 24,
+    "font_family": "Arial",
+    "axis_linewidth_pt": 1.0,
+    "normal_linewidth_pt": 1.5,
+    "thick_linewidth_pt": 2.5,
+    "background": "white",
+    "grid": false
+  }
+}

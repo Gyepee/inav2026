@@ -1,0 +1,142 @@
+﻿[
+    {
+        "bundle":  "four_day_registered_fov_reference",
+        "note":  "Technical FOV and CellReg-corrected coordinate-system reference.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\04_figure4_longitudinal_registration\\poster_figures\\fig_f4_1_four_day_registered_fov.json",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_b_matched_footprint_contours\\appendix_source_figures\\four_day_registered_fov_reference\\fig_f4_1_four_day_registered_fov.json",
+        "bytes":  21674
+    },
+    {
+        "bundle":  "four_day_registered_fov_reference",
+        "note":  "Technical FOV and CellReg-corrected coordinate-system reference.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\04_figure4_longitudinal_registration\\poster_figures\\fig_f4_1_four_day_registered_fov.md",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_b_matched_footprint_contours\\appendix_source_figures\\four_day_registered_fov_reference\\fig_f4_1_four_day_registered_fov.md",
+        "bytes":  702
+    },
+    {
+        "bundle":  "four_day_registered_fov_reference",
+        "note":  "Technical FOV and CellReg-corrected coordinate-system reference.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\04_figure4_longitudinal_registration\\poster_figures\\fig_f4_1_four_day_registered_fov.png",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_b_matched_footprint_contours\\appendix_source_figures\\four_day_registered_fov_reference\\fig_f4_1_four_day_registered_fov.png",
+        "bytes":  1535023
+    },
+    {
+        "bundle":  "four_day_registered_fov_reference",
+        "note":  "Technical FOV and CellReg-corrected coordinate-system reference.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\04_figure4_longitudinal_registration\\poster_figures\\fig_f4_1_four_day_registered_fov.svg",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_b_matched_footprint_contours\\appendix_source_figures\\four_day_registered_fov_reference\\fig_f4_1_four_day_registered_fov.svg",
+        "bytes":  1130385
+    },
+    {
+        "bundle":  "four_day_registration_summary_reference",
+        "note":  "Registration persistence and P_same sensitivity reference.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\04_figure4_longitudinal_registration\\poster_figures\\fig_f4_2_four_day_registration_summary.json",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_b_matched_footprint_contours\\appendix_source_figures\\four_day_registration_summary_reference\\fig_f4_2_four_day_registration_summary.json",
+        "bytes":  5429
+    },
+    {
+        "bundle":  "four_day_registration_summary_reference",
+        "note":  "Registration persistence and P_same sensitivity reference.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\04_figure4_longitudinal_registration\\poster_figures\\fig_f4_2_four_day_registration_summary.md",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_b_matched_footprint_contours\\appendix_source_figures\\four_day_registration_summary_reference\\fig_f4_2_four_day_registration_summary.md",
+        "bytes":  1002
+    },
+    {
+        "bundle":  "four_day_registration_summary_reference",
+        "note":  "Registration persistence and P_same sensitivity reference.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\04_figure4_longitudinal_registration\\poster_figures\\fig_f4_2_four_day_registration_summary.png",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_b_matched_footprint_contours\\appendix_source_figures\\four_day_registration_summary_reference\\fig_f4_2_four_day_registration_summary.png",
+        "bytes":  721195
+    },
+    {
+        "bundle":  "four_day_registration_summary_reference",
+        "note":  "Registration persistence and P_same sensitivity reference.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\04_figure4_longitudinal_registration\\poster_figures\\fig_f4_2_four_day_registration_summary.svg",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_b_matched_footprint_contours\\appendix_source_figures\\four_day_registration_summary_reference\\fig_f4_2_four_day_registration_summary.svg",
+        "bytes":  49957
+    },
+    {
+        "bundle":  "lr_pair_hd_like_footprint_map_context",
+        "note":  "All learning-recall pair footprint context; panel b is the ROS-2172 goal-3 subset.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\footprint_maps\\fig_f5_0_lr_pair_hd_like_footprint_maps.json",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_b_matched_footprint_contours\\appendix_source_figures\\lr_pair_hd_like_footprint_map_context\\fig_f5_0_lr_pair_hd_like_footprint_maps.json",
+        "bytes":  67751
+    },
+    {
+        "bundle":  "lr_pair_hd_like_footprint_map_context",
+        "note":  "All learning-recall pair footprint context; panel b is the ROS-2172 goal-3 subset.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\footprint_maps\\fig_f5_0_lr_pair_hd_like_footprint_maps.md",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_b_matched_footprint_contours\\appendix_source_figures\\lr_pair_hd_like_footprint_map_context\\fig_f5_0_lr_pair_hd_like_footprint_maps.md",
+        "bytes":  767
+    },
+    {
+        "bundle":  "lr_pair_hd_like_footprint_map_context",
+        "note":  "All learning-recall pair footprint context; panel b is the ROS-2172 goal-3 subset.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\footprint_maps\\fig_f5_0_lr_pair_hd_like_footprint_maps.png",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_b_matched_footprint_contours\\appendix_source_figures\\lr_pair_hd_like_footprint_map_context\\fig_f5_0_lr_pair_hd_like_footprint_maps.png",
+        "bytes":  2075714
+    },
+    {
+        "bundle":  "lr_pair_hd_like_footprint_map_context",
+        "note":  "All learning-recall pair footprint context; panel b is the ROS-2172 goal-3 subset.",
+        "source_relative":  "analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\footprint_maps\\fig_f5_0_lr_pair_hd_like_footprint_maps.svg",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_b_matched_footprint_contours\\appendix_source_figures\\lr_pair_hd_like_footprint_map_context\\fig_f5_0_lr_pair_hd_like_footprint_maps.svg",
+        "bytes":  1496898
+    },
+    {
+        "bundle":  "target_pair_cellreg_qc",
+        "note":  "Direct CellReg QC/log source for ROS-2172 goal-3 learning-recall pair.",
+        "source_relative":  "cellreg\\CellRegPrepV2_Curated_ps100\\ROS-2172__scan9FYF7CZS+scan9FYFQA0R__lr\\batch_info.json",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_b_matched_footprint_contours\\appendix_source_figures\\target_pair_cellreg_qc\\batch_info.json",
+        "bytes":  719
+    },
+    {
+        "bundle":  "target_pair_cellreg_qc",
+        "note":  "Direct CellReg QC/log source for ROS-2172 goal-3 learning-recall pair.",
+        "source_relative":  "cellreg\\CellRegPrepV2_Curated_ps100\\ROS-2172__scan9FYF7CZS+scan9FYFQA0R__lr\\manifest.tsv",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_b_matched_footprint_contours\\appendix_source_figures\\target_pair_cellreg_qc\\manifest.tsv",
+        "bytes":  914
+    },
+    {
+        "bundle":  "target_pair_cellreg_qc",
+        "note":  "Direct CellReg QC/log source for ROS-2172 goal-3 learning-recall pair.",
+        "source_relative":  "cellreg\\CellRegPrepV2_Curated_ps100\\ROS-2172__scan9FYF7CZS+scan9FYFQA0R__lr\\cellreg_output\\logFile_20260414_121317.txt",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_b_matched_footprint_contours\\appendix_source_figures\\target_pair_cellreg_qc\\cellreg_output__logFile_20260414_121317.txt",
+        "bytes":  1448
+    },
+    {
+        "bundle":  "target_pair_cellreg_qc",
+        "note":  "Direct CellReg QC/log source for ROS-2172 goal-3 learning-recall pair.",
+        "source_relative":  "cellreg\\CellRegPrepV2_Curated_ps100\\ROS-2172__scan9FYF7CZS+scan9FYFQA0R__lr\\cellreg_output\\Figures\\Stage 1 - spatial footprints projections.png",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_b_matched_footprint_contours\\appendix_source_figures\\target_pair_cellreg_qc\\cellreg_output__Figures__Stage 1 - spatial footprints projections.png",
+        "bytes":  96122
+    },
+    {
+        "bundle":  "target_pair_cellreg_qc",
+        "note":  "Direct CellReg QC/log source for ROS-2172 goal-3 learning-recall pair.",
+        "source_relative":  "cellreg\\CellRegPrepV2_Curated_ps100\\ROS-2172__scan9FYF7CZS+scan9FYFQA0R__lr\\cellreg_output\\Figures\\Stage 2 - pre vs post alignment.png",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_b_matched_footprint_contours\\appendix_source_figures\\target_pair_cellreg_qc\\cellreg_output__Figures__Stage 2 - pre vs post alignment.png",
+        "bytes":  268421
+    },
+    {
+        "bundle":  "target_pair_cellreg_qc",
+        "note":  "Direct CellReg QC/log source for ROS-2172 goal-3 learning-recall pair.",
+        "source_relative":  "cellreg\\CellRegPrepV2_Curated_ps100\\ROS-2172__scan9FYF7CZS+scan9FYFQA0R__lr\\cellreg_output\\Figures\\Stage 3 - registration certainty.png",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_b_matched_footprint_contours\\appendix_source_figures\\target_pair_cellreg_qc\\cellreg_output__Figures__Stage 3 - registration certainty.png",
+        "bytes":  115296
+    },
+    {
+        "bundle":  "target_pair_cellreg_qc",
+        "note":  "Direct CellReg QC/log source for ROS-2172 goal-3 learning-recall pair.",
+        "source_relative":  "cellreg\\CellRegPrepV2_Curated_ps100\\ROS-2172__scan9FYF7CZS+scan9FYFQA0R__lr\\cellreg_output\\Figures\\Stage 5 - Registered pairs P_same.png",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_b_matched_footprint_contours\\appendix_source_figures\\target_pair_cellreg_qc\\cellreg_output__Figures__Stage 5 - Registered pairs P_same.png",
+        "bytes":  37723
+    },
+    {
+        "bundle":  "target_pair_cellreg_qc",
+        "note":  "Direct CellReg QC/log source for ROS-2172 goal-3 learning-recall pair.",
+        "source_relative":  "cellreg\\CellRegPrepV2_Curated_ps100\\ROS-2172__scan9FYF7CZS+scan9FYFQA0R__lr\\cellreg_output\\Figures\\Stage 5 - cell scores.png",
+        "copied_relative":  "final_figures\\Figure_01_HD_Signal_During_Goal_Directed_Navigation\\panel_b_matched_footprint_contours\\appendix_source_figures\\target_pair_cellreg_qc\\cellreg_output__Figures__Stage 5 - cell scores.png",
+        "bytes":  77394
+    }
+]

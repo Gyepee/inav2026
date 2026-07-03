@@ -1,0 +1,95 @@
+{
+  "figure_id": "fig_f5_6_roi8_goal_bearing_ratemap_ps100",
+  "generated_at": "2026-06-29T13:16:57",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\scripts\\make_figure5_roi8_goal_bearing_ratemap.py",
+  "source_notebook": "C:\\Users\\mini2\\Documents\\gRSC_Navigator\\5_analysis\\cell_explorer\\archive\\SpatialTuningExplorerV4.ipynb",
+  "cellreg_file": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\cellreg\\CellRegPrepV2_Curated_ps100\\ROS-2172__scan9FYDY13E+scan9FYEJDJ6+scan9FYF7CZS+scan9FYFQA0R__multi\\cellreg_output\\cellRegistered_20260420_152413.mat",
+  "suite2p_parameter_set": "ps100",
+  "registry_row_zero_based": 8,
+  "critical_mapping": "CellReg 1-based filtered index -> suite2p_meta cell_idx -> original aligned-database ROI index",
+  "goal_bearing_definition": "phi_plot = -(atan2(goal_y-neck_y, goal_x-neck_x) - head_direction), wrapped to [-pi, pi]",
+  "goal_estimate": "mean nose position at reward_time_s frames after likelihood filtering and 2%-98% trimming",
+  "ratemap": {
+    "bins": 28,
+    "minimum_occupancy_seconds": 0.1,
+    "gaussian_sigma_bins": 1.0,
+    "spatial_information": "computed from Gaussian-smoothed rate map with unsmoothed occupancy weights",
+    "common_extent_xy": [
+      27.50318537541254,
+      787.9471837116481,
+      29.142220781723513,
+      788.4466576770993
+    ]
+  },
+  "mvl_threshold_reference": 0.3,
+  "sessions": [
+    {
+      "session_label": "day 1 | learning",
+      "scan": "scan9FYDY13E",
+      "filtered_index_zero_based": 8,
+      "original_roi_zero_based": 8,
+      "goal_xy": [
+        118.29682538385086,
+        631.368970945827
+      ],
+      "n_reward_positions_for_goal_estimate": 40,
+      "goal_bearing_mvl": 0.4859747443441575,
+      "goal_bearing_pd_deg": 357.6108531124581,
+      "goal_bearing_peak": 13.943274904066227,
+      "ratemap_peak": 63.885776095920136,
+      "ratemap_spatial_information": 1.064671623725626,
+      "ratemap_n_valid_frames": 20641
+    },
+    {
+      "session_label": "day 2 | recall",
+      "scan": "scan9FYEJDJ6",
+      "filtered_index_zero_based": 15,
+      "original_roi_zero_based": 15,
+      "goal_xy": [
+        110.36721034405352,
+        622.8528383353083
+      ],
+      "n_reward_positions_for_goal_estimate": 41,
+      "goal_bearing_mvl": 0.40513776483667335,
+      "goal_bearing_pd_deg": 5.697525114470591,
+      "goal_bearing_peak": 8.944918970032589,
+      "ratemap_peak": 74.13585829734804,
+      "ratemap_spatial_information": 0.7258876083601568,
+      "ratemap_n_valid_frames": 20675
+    },
+    {
+      "session_label": "day 3 | learning",
+      "scan": "scan9FYF7CZS",
+      "filtered_index_zero_based": 30,
+      "original_roi_zero_based": 30,
+      "goal_xy": [
+        158.03128825572583,
+        121.50785942269668
+      ],
+      "n_reward_positions_for_goal_estimate": 44,
+      "goal_bearing_mvl": 0.37738466662883713,
+      "goal_bearing_pd_deg": 7.141580402853307,
+      "goal_bearing_peak": 5.78221423471007,
+      "ratemap_peak": 28.603228022070493,
+      "ratemap_spatial_information": 0.8467360188976975,
+      "ratemap_n_valid_frames": 20526
+    },
+    {
+      "session_label": "day 4 | recall",
+      "scan": "scan9FYFQA0R",
+      "filtered_index_zero_based": 68,
+      "original_roi_zero_based": 70,
+      "goal_xy": [
+        173.10347984010497,
+        120.14919783094841
+      ],
+      "n_reward_positions_for_goal_estimate": 38,
+      "goal_bearing_mvl": 0.3917823865016703,
+      "goal_bearing_pd_deg": 1.5412623164307917,
+      "goal_bearing_peak": 7.631703821533651,
+      "ratemap_peak": 24.59077215194702,
+      "ratemap_spatial_information": 0.6585744924667961,
+      "ratemap_n_valid_frames": 20594
+    }
+  ]
+}

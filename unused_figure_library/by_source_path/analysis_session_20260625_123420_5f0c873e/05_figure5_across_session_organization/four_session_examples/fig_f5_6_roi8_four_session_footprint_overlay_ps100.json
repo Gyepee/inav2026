@@ -1,0 +1,52 @@
+{
+  "figure_id": "fig_f5_6_roi8_four_session_footprint_overlay_ps100",
+  "generated_at": "2026-06-29T14:06:03",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\scripts\\make_figure5_four_session_roi8_footprint_overlay.py",
+  "cellreg_file": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\cellreg\\CellRegPrepV2_Curated_ps100\\ROS-2172__scan9FYDY13E+scan9FYEJDJ6+scan9FYF7CZS+scan9FYFQA0R__multi\\cellreg_output\\cellRegistered_20260420_152413.mat",
+  "suite2p_parameter_set": "ps100",
+  "critical_mapping": "CellReg 1-based filtered index -> suite2p_meta cell_idx -> original aligned-database ROI index",
+  "registry_row_zero_based": 8,
+  "filtered_indices_zero_based": [
+    8,
+    15,
+    30,
+    68
+  ],
+  "original_roi_indices_zero_based": [
+    8,
+    15,
+    30,
+    70
+  ],
+  "p_same_registered_pairs": [
+    [
+      NaN,
+      0.9976224641278663,
+      0.9997638054429766,
+      0.9620821186421802
+    ],
+    [
+      0.9976224641278663,
+      NaN,
+      0.9994241196232035,
+      0.9928539161421387
+    ],
+    [
+      0.9997638054429766,
+      0.9994241196232035,
+      NaN,
+      0.9823625189797095
+    ],
+    [
+      0.9620821186421802,
+      0.9928539161421387,
+      0.9823625189797095,
+      NaN
+    ]
+  ],
+  "registered_centroid_xy": [
+    75.98313196177119,
+    77.95225389052504
+  ],
+  "context_contours": "other identities present in all four sessions, shown as thin yellow contours"
+}

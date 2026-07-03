@@ -1,0 +1,75 @@
+{
+  "data_source": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\aligned_datasets_ps100\\ROS-2172\\2026-01-27\\scan9FYEJDJ6",
+  "scan": "scan9FYEJDJ6",
+  "comparison": [
+    "sigma_0",
+    "sigma_1_bin_6deg"
+  ],
+  "cells": [
+    {
+      "rank": 1,
+      "roi_index": 34,
+      "cell_name": "roi_0034",
+      "mvl": 0.7830437666970338,
+      "pd_deg": 187.3290458571853,
+      "normalized_curve_rms_change": 0.05729066724358834,
+      "n_valid_bins": 60
+    },
+    {
+      "rank": 2,
+      "roi_index": 52,
+      "cell_name": "roi_0052",
+      "mvl": 0.7066899153220778,
+      "pd_deg": 184.4765652104057,
+      "normalized_curve_rms_change": 0.0404841855581645,
+      "n_valid_bins": 60
+    },
+    {
+      "rank": 3,
+      "roi_index": 113,
+      "cell_name": "roi_0113",
+      "mvl": 0.6980444512105751,
+      "pd_deg": 160.3931994591578,
+      "normalized_curve_rms_change": 0.042432090606973755,
+      "n_valid_bins": 60
+    },
+    {
+      "rank": 4,
+      "roi_index": 71,
+      "cell_name": "roi_0071",
+      "mvl": 0.6925979403957107,
+      "pd_deg": 62.204028241804195,
+      "normalized_curve_rms_change": 0.06701920624155082,
+      "n_valid_bins": 60
+    },
+    {
+      "rank": 5,
+      "roi_index": 60,
+      "cell_name": "roi_0060",
+      "mvl": 0.6920776004848906,
+      "pd_deg": 64.24265356641912,
+      "normalized_curve_rms_change": 0.03477985107818368,
+      "n_valid_bins": 60
+    }
+  ],
+  "figure_id": "fig_hd_qc_sigma0_vs_sigma1_top5",
+  "generated_at": "2026-06-24T19:57:36",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260624_194732_e637e774\\03_figure3_hd_foundation\\scripts\\make_hd_poster_figures.py",
+  "analysis_config": {
+    "angular_bins": 60,
+    "smoothing_sigma_bins": 1.0,
+    "minimum_occupancy_frames": 50,
+    "mvl_threshold": 0.3
+  },
+  "display_style": {
+    "minimum_font_size_pt": 18,
+    "panel_title_font_size_pt": 20,
+    "figure_title_font_size_pt": 24,
+    "font_family": "Arial",
+    "axis_linewidth_pt": 1.0,
+    "normal_linewidth_pt": 1.5,
+    "thick_linewidth_pt": 2.5,
+    "background": "white",
+    "grid": false
+  }
+}

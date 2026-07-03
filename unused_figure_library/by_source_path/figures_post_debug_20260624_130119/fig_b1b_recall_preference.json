@@ -1,0 +1,62 @@
+{
+  "figure_id": "fig_b1b_recall_preference",
+  "generated_by": "/home/jisooj/Workspace/iNAV_2026_poster/figures_post_debug_20260624_130119/scripts/make_fig_b1b_recall.py",
+  "generated_at": "2026-06-24T13:40:43",
+  "data_source": "/home/jisooj/Workspace/iNAV_2026_poster/aligned_datasets",
+  "role": "recall",
+  "stats": {
+    "n_sessions": 6,
+    "mean_pct_at_goal": 90.05235932888517,
+    "sem_pct_at_goal": 4.23479425315842,
+    "sessions": [
+      {
+        "scan": "scan9FS6OJZZ",
+        "subj": "ROS-1938",
+        "date": "2025-01-16",
+        "goal": 5,
+        "n_visits": 141,
+        "pct_goal": 72.3404255319149
+      },
+      {
+        "scan": "scan9FSAVDQZ",
+        "subj": "ROS-1938",
+        "date": "2025-01-23",
+        "goal": 3,
+        "n_visits": 187,
+        "pct_goal": 97.86096256684492
+      },
+      {
+        "scan": "scan9FSF1ME6",
+        "subj": "ROS-1938",
+        "date": "2025-01-30",
+        "goal": 2,
+        "n_visits": 145,
+        "pct_goal": 100.0
+      },
+      {
+        "scan": "scan9FYAG8VR",
+        "subj": "ROS-2172",
+        "date": "2026-01-20",
+        "goal": 8,
+        "n_visits": 247,
+        "pct_goal": 83.80566801619433
+      },
+      {
+        "scan": "scan9FYEJDJ6",
+        "subj": "ROS-2172",
+        "date": "2026-01-27",
+        "goal": 1,
+        "n_visits": 256,
+        "pct_goal": 91.40625
+      },
+      {
+        "scan": "scan9FYFQA0R",
+        "subj": "ROS-2172",
+        "date": "2026-01-29",
+        "goal": 3,
+        "n_visits": 353,
+        "pct_goal": 94.90084985835693
+      }
+    ]
+  }
+}

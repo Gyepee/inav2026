@@ -1,0 +1,220 @@
+{
+  "figure_id": "fig_f5_4_three_row_tuning_scatter_pv_panel_top_min_mvl",
+  "generated_at": "2026-06-30T12:35:10",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\scripts\\make_figure5_three_row_tuning_scatter_pv_panel.py",
+  "source_examples_json": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\fig_f5_4_three_row_tuning_scatter_panel_top_min_mvl.json",
+  "layout": "three rows; three matched-cell polar tuning examples, one PD alignment scatter, and one population-vector correlation matrix per row",
+  "critical_mapping": "CellReg 1-based curated/iscell-filtered position -> cell_idx.npy -> original_roi_* full aligned ROI; polar/PV curves are computed from original_roi_*, not filtered_index_*",
+  "population_vector_correlation": "For each pair, the same HD-like-in-both matched-cell population summarized in the PD scatter title is used. Each cell's smoothed tuning curve is peak-normalized within session; each matrix pixel is the Pearson correlation between the session-1 population vector at one angular bin and the session-2 population vector at another angular bin.",
+  "population_vector_shuffle_test": {
+    "method": "Within each shuffle, every matched cell's session-2 tuning curve is circularly shifted by an independently sampled random angle-bin offset. The observed statistic is the mean PV correlation along the fitted PV shift line. The p-value is (1 + number of shuffled statistics >= observed) / (1 + number of valid shuffles).",
+    "n_shuffle": 1000,
+    "seed_base": 20260629
+  },
+  "rows": [
+    {
+      "pair_label": "ROS-2172__scan9FYDY13E+scan9FYEJDJ6__lr",
+      "row_label": "Subject 2 | same goal | 1 day apart",
+      "detail": "stable alignment",
+      "scan_1": "scan9FYDY13E",
+      "scan_2": "scan9FYEJDJ6",
+      "mean_delta_pd_deg": 5.282026134673012,
+      "resultant_R": 0.9694993153217142,
+      "n_hd_like_both": 18,
+      "polar_examples": [
+        {
+          "cellreg_registered_row": 34,
+          "filtered_index_1": 34,
+          "filtered_index_2": 33,
+          "original_roi_1": 34,
+          "original_roi_2": 34,
+          "cell_name_1": "roi_0034",
+          "cell_name_2": "roi_0034",
+          "delta_pd_deg": 2.7076747778961874,
+          "mvl_1": 0.7564344215492989,
+          "mvl_2": 0.7830437666970338,
+          "p_same": 0.9933838620967084
+        },
+        {
+          "cellreg_registered_row": 69,
+          "filtered_index_1": 69,
+          "filtered_index_2": 57,
+          "original_roi_1": 69,
+          "original_roi_2": 59,
+          "cell_name_1": "roi_0069",
+          "cell_name_2": "roi_0059",
+          "delta_pd_deg": 0.7481405510175136,
+          "mvl_1": 0.6239150452566731,
+          "mvl_2": 0.6906051619914514,
+          "p_same": 0.9992696872600704
+        },
+        {
+          "cellreg_registered_row": 41,
+          "filtered_index_1": 41,
+          "filtered_index_2": 65,
+          "original_roi_1": 41,
+          "original_roi_2": 67,
+          "cell_name_1": "roi_0041",
+          "cell_name_2": "roi_0067",
+          "delta_pd_deg": 3.537843250506313,
+          "mvl_1": 0.7242565633597117,
+          "mvl_2": 0.6036564341831502,
+          "p_same": 0.9965726589542364
+        }
+      ],
+      "population_vector_correlation": {
+        "n_cells": 18,
+        "pv_shift_deg": 4.308596817774018,
+        "pv_resultant_R": 0.9921051200028913,
+        "peak_correlation": 0.9870525428050415,
+        "shift_line_mean_correlation": 0.8866771983801452,
+        "circular_shift_shuffle": {
+          "p_value": 0.000999000999000999,
+          "n_shuffle": 1000,
+          "observed_shift_line_mean_correlation": 0.8866771983801452,
+          "shuffle_mean": 0.10479926143501435,
+          "shuffle_sd": 0.09264380380423143,
+          "shuffle_ge_observed": 0
+        },
+        "matrix_min": -0.44409848187057305,
+        "matrix_max": 0.9870525428050415
+      }
+    },
+    {
+      "pair_label": "ROS-2172__scan9FYEJDJ6+scan9FYFQA0R__rr",
+      "row_label": "Subject 2 | different goals | 2 days apart",
+      "detail": "changed-goal alignment",
+      "scan_1": "scan9FYEJDJ6",
+      "scan_2": "scan9FYFQA0R",
+      "mean_delta_pd_deg": -11.675482723854865,
+      "resultant_R": 0.7973037471572036,
+      "n_hd_like_both": 33,
+      "polar_examples": [
+        {
+          "cellreg_registered_row": 108,
+          "filtered_index_1": 109,
+          "filtered_index_2": 133,
+          "original_roi_1": 113,
+          "original_roi_2": 139,
+          "cell_name_1": "roi_0113",
+          "cell_name_2": "roi_0139",
+          "delta_pd_deg": -17.284855931382282,
+          "mvl_1": 0.6980444512105751,
+          "mvl_2": 0.73190761789096,
+          "p_same": 0.9986925429225412
+        },
+        {
+          "cellreg_registered_row": 68,
+          "filtered_index_1": 69,
+          "filtered_index_2": 70,
+          "original_roi_1": 71,
+          "original_roi_2": 72,
+          "cell_name_1": "roi_0071",
+          "cell_name_2": "roi_0072",
+          "delta_pd_deg": -14.14961434379768,
+          "mvl_1": 0.6925979403957107,
+          "mvl_2": 0.8611857741633444,
+          "p_same": 0.9994884332673784
+        },
+        {
+          "cellreg_registered_row": 65,
+          "filtered_index_1": 66,
+          "filtered_index_2": 71,
+          "original_roi_1": 68,
+          "original_roi_2": 73,
+          "cell_name_1": "roi_0068",
+          "cell_name_2": "roi_0073",
+          "delta_pd_deg": -21.751843939059118,
+          "mvl_1": 0.6779679590402137,
+          "mvl_2": 0.7894561560647679,
+          "p_same": 0.9939036207795952
+        }
+      ],
+      "population_vector_correlation": {
+        "n_cells": 33,
+        "pv_shift_deg": -17.596189944811407,
+        "pv_resultant_R": 0.9925800927581048,
+        "peak_correlation": 0.9133147238802717,
+        "shift_line_mean_correlation": 0.7364567107710889,
+        "circular_shift_shuffle": {
+          "p_value": 0.000999000999000999,
+          "n_shuffle": 1000,
+          "observed_shift_line_mean_correlation": 0.7364567107710889,
+          "shuffle_mean": 0.05851735287042875,
+          "shuffle_sd": 0.06414490403590406,
+          "shuffle_ge_observed": 0
+        },
+        "matrix_min": -0.4354820158821731,
+        "matrix_max": 0.9133147238802717
+      }
+    },
+    {
+      "pair_label": "ROS-1938__scan9FSABQM4+scan9FSAVDQZ__lr",
+      "row_label": "Subject 1 | same goal | 1 day apart",
+      "detail": "coherent rotation",
+      "scan_1": "scan9FSABQM4",
+      "scan_2": "scan9FSAVDQZ",
+      "mean_delta_pd_deg": 132.03981214747623,
+      "resultant_R": 0.975807047261936,
+      "n_hd_like_both": 18,
+      "polar_examples": [
+        {
+          "cellreg_registered_row": 26,
+          "filtered_index_1": 26,
+          "filtered_index_2": 12,
+          "original_roi_1": 26,
+          "original_roi_2": 12,
+          "cell_name_1": "roi_0026",
+          "cell_name_2": "roi_0012",
+          "delta_pd_deg": 147.0403142666903,
+          "mvl_1": 0.5670882226593507,
+          "mvl_2": 0.7306479073727212,
+          "p_same": 0.9867236693572548
+        },
+        {
+          "cellreg_registered_row": 117,
+          "filtered_index_1": 117,
+          "filtered_index_2": 29,
+          "original_roi_1": 123,
+          "original_roi_2": 33,
+          "cell_name_1": "roi_0123",
+          "cell_name_2": "roi_0033",
+          "delta_pd_deg": 118.98397659767318,
+          "mvl_1": 0.5571592122870568,
+          "mvl_2": 0.5507617371455732,
+          "p_same": 0.9867236693572548
+        },
+        {
+          "cellreg_registered_row": 6,
+          "filtered_index_1": 6,
+          "filtered_index_2": 74,
+          "original_roi_1": 6,
+          "original_roi_2": 91,
+          "cell_name_1": "roi_0006",
+          "cell_name_2": "roi_0091",
+          "delta_pd_deg": 134.91042165810035,
+          "mvl_1": 0.6899891607481072,
+          "mvl_2": 0.5291089672494032,
+          "p_same": 0.9867236693572548
+        }
+      ],
+      "population_vector_correlation": {
+        "n_cells": 18,
+        "pv_shift_deg": 134.54932008004116,
+        "pv_resultant_R": 0.9756264319631647,
+        "peak_correlation": 0.9778614641126939,
+        "shift_line_mean_correlation": 0.86311492410775,
+        "circular_shift_shuffle": {
+          "p_value": 0.000999000999000999,
+          "n_shuffle": 1000,
+          "observed_shift_line_mean_correlation": 0.86311492410775,
+          "shuffle_mean": -0.004714516834135345,
+          "shuffle_sd": 0.09428129498825158,
+          "shuffle_ge_observed": 0
+        },
+        "matrix_min": -0.5447328410948584,
+        "matrix_max": 0.9778614641126939
+      }
+    }
+  ]
+}

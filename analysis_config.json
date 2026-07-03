@@ -1,0 +1,84 @@
+{
+  "_comment": "Shared analysis parameters for the iNAV 2026 poster. Scripts should read from this file when possible so figures remain traceable to one parameter set.",
+  "version": "2",
+  "updated": "2026-06-26",
+  "_version_note": "v2: min_mvl raised from 0.2 to 0.3 following HumanReview. Figures made with v1 config are legacy.",
+
+  "hd_tuning": {
+    "angular_bin_deg": 6,
+    "n_bins": 60,
+    "smoothing_kernel_bins": 1,
+    "smoothing_type": "gaussian",
+    "smoothing_policy": "Poster-wide fixed value: circular Gaussian sigma = 1 angular bin = 6 degrees. Supersedes sigma = 2 outputs.",
+    "min_occupancy_frames": 50,
+    "min_speed_cm_s": 3.0,
+
+    "hd_cell_criteria": {
+      "min_mvl": 0.3,
+      "min_peak_event_rate_hz": 0.05,
+      "rayleigh_test": true,
+      "comment": "MVL >= 0.3 is the primary exploratory HD-like criterion. Rayleigh/shuffle validation should be treated as figure-specific QC until finalized."
+    },
+
+    "stability": {
+      "split_half_min_r": 0.3,
+      "comment": "Split-half tuning curve Pearson r is used as a within-session stability QC readout."
+    }
+  },
+
+  "cellreg": {
+    "microns_per_pixel": 1.640625,
+    "sufficient_correlation_footprints": 0.2,
+    "sufficient_correlation_centroids": 0.2,
+    "maximal_distance_um": 12,
+    "p_same_threshold": 0.5,
+    "p_same_certainty_threshold": 0.95,
+    "alignment_type": "Translations and Rotations",
+    "maximal_rotation_deg": 30,
+    "final_curated_root": "cellreg/CellRegPrepV2_Curated_ps100",
+    "registry": "cellreg/registry.json",
+    "index_policy": "CellReg output indices refer to curated CellReg input rows, not full aligned ROI indices. Map through suite2p_meta/cell_idx__*.npy before indexing aligned ROI tables."
+  },
+
+  "circular_stats": {
+    "pd_stability_threshold_deg": 45,
+    "comment": "Cells with absolute delta PD < 45 degrees can be described as near-stable when the analysis context supports it."
+  },
+
+  "behavior": {
+    "min_trials_per_session": 10,
+    "first_choice_window": 1,
+    "comment": "first_choice_window=1 means only the first port visit in a trial counts."
+  },
+
+  "style": {
+    "font": "Arial",
+    "svg_fonttype": "none",
+    "fontsize": 18,
+    "fontsize_small": 14,
+    "panel_label_fontsize": 18,
+    "panel_label_weight": "bold",
+    "linewidth_axis": 1.5,
+    "linewidth_thin": 1.5,
+    "linewidth_normal": 2.0,
+    "linewidth_thick": 3.5,
+    "tick_length": 4,
+    "tick_width": 1.5,
+    "markersize": 8,
+    "markersize_small": 6,
+    "figure_dpi": 300,
+    "colors": {
+      "learning": "#0072b2",
+      "recall": "#e06c00",
+      "green": "#009e73",
+      "red_orange": "#d55e00",
+      "purple": "#cc79a7",
+      "sky_blue": "#56b4e9",
+      "yellow": "#f0e442",
+      "black": "#000000",
+      "reference_line": "#DDDDDD",
+      "paired_line": "#BBBBBB"
+    },
+    "style_rules": "White background, no grid, no shadows, no decorative gradients, outward ticks, top and right spines off, SVG/PNG/JSON output bundle per figure."
+  }
+}

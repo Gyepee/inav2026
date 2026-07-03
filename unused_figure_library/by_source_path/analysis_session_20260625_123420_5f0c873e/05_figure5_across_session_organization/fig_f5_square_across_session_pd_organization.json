@@ -1,0 +1,82 @@
+{
+  "figure_id": "fig_f5_square_across_session_pd_organization",
+  "generated_at": "2026-06-25T21:08:07",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\scripts\\make_figure5_square_pd_organization.py",
+  "sample_unit": "CellReg matched cell nested within session pair",
+  "inclusion": "exploratory MVL >= 0.3 in both sessions; selected LR, LL, and RR examples",
+  "display": {
+    "figure_size_in": [
+      7.2,
+      7.2
+    ],
+    "panel_title_font_size_pt": 14,
+    "point_color": "#0072b2",
+    "mean_shift_line_color": "#4d4d4d",
+    "no_shift_line_color": "#BDBDBD",
+    "labels": "Subject labels and behavioral-context labels are written out; LR/LL/RR abbreviations are omitted from visible text."
+  },
+  "pairs": [
+    {
+      "pair_label": "ROS-2172__scan9FYF7CZS+scan9FYFQA0R__lr",
+      "subject": "ROS-2172",
+      "subject_label": "Subject 2",
+      "context_label": "Learning -> recall",
+      "goal_context_label": "same goal, within cycle",
+      "goal_label": "goal 3",
+      "pair_type": "lr",
+      "n_hd_like_both": 35,
+      "n_high_confidence_p_same_ge_095": 33,
+      "mean_delta_pd_deg": -3.650640058979719,
+      "resultant_R": 0.968607128783835,
+      "median_abs_delta_pd_deg": 7.422642429250402
+    },
+    {
+      "pair_label": "ROS-2172__scan9FYDY13E+scan9FYF7CZS__ll",
+      "subject": "ROS-2172",
+      "subject_label": "Subject 2",
+      "context_label": "Learning sessions",
+      "goal_context_label": "different goals, across cycles",
+      "goal_label": "goals 1 to 3",
+      "pair_type": "ll",
+      "n_hd_like_both": 19,
+      "n_high_confidence_p_same_ge_095": 14,
+      "mean_delta_pd_deg": -4.651948776601053,
+      "resultant_R": 0.909625983886822,
+      "median_abs_delta_pd_deg": 14.371414049819862
+    },
+    {
+      "pair_label": "ROS-2172__scan9FYEJDJ6+scan9FYFQA0R__rr",
+      "subject": "ROS-2172",
+      "subject_label": "Subject 2",
+      "context_label": "Recall sessions",
+      "goal_context_label": "different goals, across cycles",
+      "goal_label": "goals 1 to 3",
+      "pair_type": "rr",
+      "n_hd_like_both": 33,
+      "n_high_confidence_p_same_ge_095": 30,
+      "mean_delta_pd_deg": -11.675482723854865,
+      "resultant_R": 0.7973037471572036,
+      "median_abs_delta_pd_deg": 17.284855931382282
+    },
+    {
+      "pair_label": "ROS-1938__scan9FSABQM4+scan9FSAVDQZ__lr",
+      "subject": "ROS-1938",
+      "subject_label": "Subject 1",
+      "context_label": "Learning -> recall",
+      "goal_context_label": "same goal, within cycle",
+      "goal_label": "goal 3",
+      "pair_type": "lr",
+      "n_hd_like_both": 18,
+      "n_high_confidence_p_same_ge_095": 11,
+      "mean_delta_pd_deg": 132.03981214747623,
+      "resultant_R": 0.975807047261936,
+      "median_abs_delta_pd_deg": 131.5625279917923
+    }
+  ],
+  "interpretation": "Selected examples show near-stable across-session PD organization in most comparisons and one coherent learning-to-recall rotation in Subject 1.",
+  "limitations": [
+    "exploratory HD-like definition based on MVL threshold",
+    "no calibrated locomotion-speed gate or shuffle validation",
+    "cells are nested within session pairs"
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "figure_id": "fig_f5_4_three_row_tuning_scatter_panel_mvl045_near_shiftline",
+  "generated_at": "2026-06-26T00:20:10",
+  "generated_by": "C:\\Users\\mini2\\Documents\\iNAV_2026_poster\\analysis_session_20260625_123420_5f0c873e\\05_figure5_across_session_organization\\scripts\\make_figure5_three_row_tuning_scatter_panel.py",
+  "layout": "three rows; three matched-cell polar tuning examples plus one PD alignment scatter per row",
+  "critical_mapping": "CellReg 1-based curated/iscell-filtered position -> cell_idx.npy -> original_roi_* full aligned ROI; polar curves are plotted from original_roi_*, not filtered_index_*",
+  "bug_note": "Earlier draft versions of this script accidentally used filtered_index_* for polar plotting, which could draw a different ROI than the selected matched cell.",
+  "selection": "high-confidence HD-like-in-both matches closest to the pair-level mean dPD; ties favor stronger minimum MVL and P_same",
+  "selection_mode": "near_shiftline",
+  "rank_offset": 0,
+  "min_mvl_display": 0.45,
+  "rows": [
+    {
+      "pair_label": "ROS-2172__scan9FYDY13E+scan9FYEJDJ6__lr",
+      "row_label": "Subject 2 | same goal | 1 day apart",
+      "detail": "stable alignment",
+      "scan_1": "scan9FYDY13E",
+      "scan_2": "scan9FYEJDJ6",
+      "mean_delta_pd_deg": 5.282026134673012,
+      "resultant_R": 0.9694993153217142,
+      "n_hd_like_both": 18,
+      "polar_examples": [
+        {
+          "cellreg_registered_row": 41,
+          "filtered_index_1": 41,
+          "filtered_index_2": 65,
+          "original_roi_1": 41,
+          "original_roi_2": 67,
+          "cell_name_1": "roi_0041",
+          "cell_name_2": "roi_0067",
+          "delta_pd_deg": 3.537843250506313,
+          "mvl_1": 0.7242565633597117,
+          "mvl_2": 0.6036564341831502,
+          "p_same": 0.9965726589542364,
+          "target_error_deg": 1.7441828841666904
+        },
+        {
+          "cellreg_registered_row": 34,
+          "filtered_index_1": 34,
+          "filtered_index_2": 33,
+          "original_roi_1": 34,
+          "original_roi_2": 34,
+          "cell_name_1": "roi_0034",
+          "cell_name_2": "roi_0034",
+          "delta_pd_deg": 2.7076747778961874,
+          "mvl_1": 0.7564344215492989,
+          "mvl_2": 0.7830437666970338,
+          "p_same": 0.9933838620967084,
+          "target_error_deg": 2.574351356776816
+        },
+        {
+          "cellreg_registered_row": 69,
+          "filtered_index_1": 69,
+          "filtered_index_2": 57,
+          "original_roi_1": 69,
+          "original_roi_2": 59,
+          "cell_name_1": "roi_0069",
+          "cell_name_2": "roi_0059",
+          "delta_pd_deg": 0.7481405510175136,
+          "mvl_1": 0.6239150452566731,
+          "mvl_2": 0.6906051619914514,
+          "p_same": 0.9992696872600704,
+          "target_error_deg": 4.53388558365549
+        }
+      ]
+    },
+    {
+      "pair_label": "ROS-2172__scan9FYEJDJ6+scan9FYFQA0R__rr",
+      "row_label": "Subject 2 | different goals | 2 days apart",
+      "detail": "changed-goal alignment",
+      "scan_1": "scan9FYEJDJ6",
+      "scan_2": "scan9FYFQA0R",
+      "mean_delta_pd_deg": -11.675482723854865,
+      "resultant_R": 0.7973037471572036,
+      "n_hd_like_both": 33,
+      "polar_examples": [
+        {
+          "cellreg_registered_row": 68,
+          "filtered_index_1": 69,
+          "filtered_index_2": 70,
+          "original_roi_1": 71,
+          "original_roi_2": 72,
+          "cell_name_1": "roi_0071",
+          "cell_name_2": "roi_0072",
+          "delta_pd_deg": -14.14961434379768,
+          "mvl_1": 0.6925979403957107,
+          "mvl_2": 0.8611857741633444,
+          "p_same": 0.9994884332673784,
+          "target_error_deg": 2.474131619942824
+        },
+        {
+          "cellreg_registered_row": 113,
+          "filtered_index_1": 114,
+          "filtered_index_2": 146,
+          "original_roi_1": 119,
+          "original_roi_2": 154,
+          "cell_name_1": "roi_0119",
+          "cell_name_2": "roi_0154",
+          "delta_pd_deg": -14.181175206120116,
+          "mvl_1": 0.4746291831677004,
+          "mvl_2": 0.6771372523226057,
+          "p_same": 0.9998316102930912,
+          "target_error_deg": 2.5056924822652604
+        },
+        {
+          "cellreg_registered_row": 64,
+          "filtered_index_1": 65,
+          "filtered_index_2": 110,
+          "original_roi_1": 67,
+          "original_roi_2": 114,
+          "cell_name_1": "roi_0067",
+          "cell_name_2": "roi_0114",
+          "delta_pd_deg": -14.500794321231863,
+          "mvl_1": 0.6036564341831502,
+          "mvl_2": 0.5239862534985741,
+          "p_same": 0.9883084277704004,
+          "target_error_deg": 2.8253115973770093
+        }
+      ]
+    },
+    {
+      "pair_label": "ROS-1938__scan9FSABQM4+scan9FSAVDQZ__lr",
+      "row_label": "Subject 1 | same goal | 1 day apart",
+      "detail": "coherent rotation",
+      "scan_1": "scan9FSABQM4",
+      "scan_2": "scan9FSAVDQZ",
+      "mean_delta_pd_deg": 132.03981214747623,
+      "resultant_R": 0.975807047261936,
+      "n_hd_like_both": 18,
+      "polar_examples": [
+        {
+          "cellreg_registered_row": 6,
+          "filtered_index_1": 6,
+          "filtered_index_2": 74,
+          "original_roi_1": 6,
+          "original_roi_2": 91,
+          "cell_name_1": "roi_0006",
+          "cell_name_2": "roi_0091",
+          "delta_pd_deg": 134.91042165810035,
+          "mvl_1": 0.6899891607481072,
+          "mvl_2": 0.5291089672494032,
+          "p_same": 0.9867236693572548,
+          "target_error_deg": 2.8706095106241207
+        },
+        {
+          "cellreg_registered_row": 95,
+          "filtered_index_1": 95,
+          "filtered_index_2": 20,
+          "original_roi_1": 99,
+          "original_roi_2": 20,
+          "cell_name_1": "roi_0099",
+          "cell_name_2": "roi_0020",
+          "delta_pd_deg": 127.86670172268224,
+          "mvl_1": 0.5323846346896969,
+          "mvl_2": 0.4695969970233638,
+          "p_same": 0.98254777586319,
+          "target_error_deg": 4.173110424794004
+        },
+        {
+          "cellreg_registered_row": 79,
+          "filtered_index_1": 79,
+          "filtered_index_2": 13,
+          "original_roi_1": 82,
+          "original_roi_2": 13,
+          "cell_name_1": "roi_0082",
+          "cell_name_2": "roi_0013",
+          "delta_pd_deg": 123.5553320979248,
+          "mvl_1": 0.4720571712986224,
+          "mvl_2": 0.545102922896076,
+          "p_same": 0.98254777586319,
+          "target_error_deg": 8.484480049551422
+        }
+      ]
+    }
+  ]
+}
